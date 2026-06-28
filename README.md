@@ -1,7 +1,9 @@
 # COTA: Contrastive Optimal Transport Attack
 
 <p align="center">
-  <a href="figs/teaser.pdf"><strong>Teaser figure (PDF)</strong></a>
+  <a href="figs/teaser.pdf">
+    <img src="figs/teaser.png" width="90%" alt="COTA teaser figure">
+  </a>
 </p>
 
 > **One Object, Multiple Lies: Cross-Task Adversarial Attack on Large Vision-Language Models via Contrastive Optimal Transport**
@@ -217,6 +219,7 @@ COTA/
 │   ├── run_infer.sh            # Inference script
 │   └── run_eval.sh             # Evaluation script
 └── figs/
+    ├── teaser.png
     └── teaser.pdf
 ```
 
