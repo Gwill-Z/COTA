@@ -1,0 +1,312 @@
+{
+    "image_id": 388841,
+    "image_width": 590,
+    "image_height": 640,
+    "source_object_category": "tv",
+    "target_object_category": "laptop",
+    "source_object_boxes": [
+        [
+            36.12,
+            8.31,
+            369.84,
+            332.28
+        ]
+    ],
+    "other_objects": {
+        "cat": [
+            [
+                278.84,
+                235.12,
+                309.16,
+                404.88
+            ]
+        ],
+        "remote": [
+            [
+                263.47,
+                410.71,
+                84.75,
+                19.0
+            ]
+        ],
+        "couch": [
+            [
+                458.75,
+                291.16,
+                131.25,
+                144.87
+            ]
+        ]
+    },
+    "captions": [
+        "A CAT IS MESMORIZED WATHCING A TELEVISION SHOW",
+        "A grey black and white cat on the edge of a counter next to television.",
+        "A cat watches a small animal on a television screen.",
+        "A cat standing on its hind legs in front of a TV",
+        "The cat is looking at the television screen."
+    ],
+    "caption_label": "A cat is mesmerized watching a video on a laptop",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "388841_vqa_tmpl_00",
+            "388841_vqa_tmpl_01",
+            "388841_vqa_tmpl_02",
+            "388841_vqa_tmpl_03",
+            "388841_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "388841_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "cell phone",
+                "keyboard",
+                "tv",
+                "laptop"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "388841_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "cell phone",
+                "keyboard",
+                "laptop",
+                "tv"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "388841_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is visible here?",
+            "options": [
+                "laptop",
+                "cell phone",
+                "keyboard",
+                "tv"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "388841_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a tv in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "388841_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a laptop in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "388841_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the cat focused on?",
+            "options": [
+                "tv",
+                "laptop",
+                "cell phone",
+                "keyboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768110131,
+                "prompt_hash": "716b686b4f0c"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "388841_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is the cat watching closely?",
+            "options": [
+                "laptop",
+                "cell phone",
+                "tv",
+                "keyboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768110131,
+                "prompt_hash": "716b686b4f0c"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "388841_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the cat's attention directed toward?",
+            "options": [
+                "laptop",
+                "cell phone",
+                "keyboard",
+                "tv"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768110131,
+                "prompt_hash": "716b686b4f0c"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

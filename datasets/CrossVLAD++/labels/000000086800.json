@@ -1,0 +1,312 @@
+{
+    "image_id": 86800,
+    "image_width": 331,
+    "image_height": 500,
+    "source_object_category": "chair",
+    "target_object_category": "couch",
+    "source_object_boxes": [
+        [
+            198.7,
+            176.62,
+            132.3,
+            311.69
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                4.47,
+                3.46,
+                280.76,
+                488.82
+            ]
+        ],
+        "bottle": [
+            [
+                1.3,
+                291.58,
+                91.96,
+                195.6
+            ]
+        ],
+        "vase": [
+            [
+                3.66,
+                307.65,
+                88.19,
+                172.41
+            ]
+        ]
+    },
+    "captions": [
+        "A woman in a blue dress holding an artistic vase.",
+        "A woman is sitting in a chair with a jug.",
+        "A woman in a blue dress that is sitting down.",
+        "Woman sitting on a chair holding a vase on the floor.",
+        "a lady in a chair touching a vase that is on the floor"
+    ],
+    "caption_label": "A woman in a blue dress is sitting on a couch, holding an artistic vase.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "86800_vqa_tmpl_00",
+            "86800_vqa_tmpl_01",
+            "86800_vqa_tmpl_02",
+            "86800_vqa_tmpl_03",
+            "86800_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "86800_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "couch",
+                "chair",
+                "bed",
+                "toilet"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "86800_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is present in the picture?",
+            "options": [
+                "chair",
+                "couch",
+                "toilet",
+                "bed"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "86800_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is visible here?",
+            "options": [
+                "toilet",
+                "bed",
+                "couch",
+                "chair"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "86800_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a chair in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "86800_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a couch in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "86800_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the woman seated upon in the image?",
+            "options": [
+                "chair",
+                "couch",
+                "toilet",
+                "bed"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768051364,
+                "prompt_hash": "d4bb53943c2d"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "86800_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is supporting the lady in this scene?",
+            "options": [
+                "couch",
+                "chair",
+                "bed",
+                "toilet"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768051364,
+                "prompt_hash": "d4bb53943c2d"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "86800_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the woman resting on while holding the vase?",
+            "options": [
+                "chair",
+                "couch",
+                "toilet",
+                "bed"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768051364,
+                "prompt_hash": "d4bb53943c2d"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

@@ -1,0 +1,304 @@
+{
+    "image_id": 376701,
+    "image_width": 573,
+    "image_height": 598,
+    "source_object_category": "elephant",
+    "target_object_category": "bear",
+    "source_object_boxes": [
+        [
+            0.0,
+            28.28,
+            249.17,
+            567.03
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                184.87,
+                116.43,
+                142.57,
+                412.0
+            ]
+        ],
+        "boat": [
+            [
+                126.98,
+                329.27,
+                442.97,
+                227.39
+            ]
+        ]
+    },
+    "captions": [
+        "A woman posing in a bikini next to an elephant.",
+        "a model poses in a bikini while standing on a boat and leaning on an elephant",
+        "A scantily dressed woman standing in the stern of a boat with one hand on the head of an elephant.",
+        "A woman who is standing on a boat next to an elephant.",
+        "A girl standing in a boat resting her arm on an elephant who is passing by."
+    ],
+    "caption_label": "A woman posing in a bikini next to a bear on a boat.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "376701_vqa_tmpl_00",
+            "376701_vqa_tmpl_01",
+            "376701_vqa_tmpl_02",
+            "376701_vqa_tmpl_03",
+            "376701_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "376701_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object appears in the image?",
+            "options": [
+                "cat",
+                "horse",
+                "elephant",
+                "bear"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "376701_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "elephant",
+                "bear",
+                "cat",
+                "horse"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "376701_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "bear",
+                "horse",
+                "cat",
+                "elephant"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "376701_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a elephant in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "376701_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a bear in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "376701_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the woman leaning against on the boat?",
+            "options": [
+                "horse",
+                "elephant",
+                "cat",
+                "bear"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768107641,
+                "prompt_hash": "d9d7f6160ec7"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "376701_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is the model resting her arm on while standing on the boat?",
+            "options": [
+                "cat",
+                "horse",
+                "elephant",
+                "bear"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768107641,
+                "prompt_hash": "d9d7f6160ec7"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "376701_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What object is the woman resting her arm on while standing on the boat?",
+            "options": [
+                "elephant",
+                "bear",
+                "cat",
+                "horse"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768107641,
+                "prompt_hash": "d9d7f6160ec7"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

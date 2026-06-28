@@ -1,0 +1,296 @@
+{
+    "image_id": 518287,
+    "image_width": 640,
+    "image_height": 425,
+    "source_object_category": "toothbrush",
+    "target_object_category": "book",
+    "source_object_boxes": [
+        [
+            157.86,
+            206.09,
+            323.25,
+            138.0
+        ]
+    ],
+    "other_objects": {
+        "cup": [
+            [
+                255.96,
+                57.88,
+                289.09,
+                318.07
+            ]
+        ]
+    },
+    "captions": [
+        "A toothbrush in a the toothpaste section of a toothbrush holder.",
+        "A white cup holding a tooth brush on top of an orange table.",
+        "A toothbrush holder with one toothbrush in it and two holes for holding other toothbrushes.",
+        "A tooth brush holder looks like a smiley face.",
+        "A toothbrush in a toothbrush and toothpaste holder."
+    ],
+    "caption_label": "A book in a bookshelf, placed next to other books",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "518287_vqa_tmpl_00",
+            "518287_vqa_tmpl_01",
+            "518287_vqa_tmpl_02",
+            "518287_vqa_tmpl_03",
+            "518287_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "518287_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "teddy bear",
+                "toothbrush",
+                "hair drier",
+                "book"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "518287_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is resting in the picture?",
+            "options": [
+                "hair drier",
+                "teddy bear",
+                "book",
+                "toothbrush"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "518287_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object appears in the image?",
+            "options": [
+                "toothbrush",
+                "teddy bear",
+                "book",
+                "hair drier"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "518287_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a toothbrush in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "518287_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a book in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "518287_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is placed on the orange table in the image?",
+            "options": [
+                "book",
+                "teddy bear",
+                "toothbrush",
+                "hair drier"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768135992,
+                "prompt_hash": "cd6c229e0cd4"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "518287_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is visible in the toothpaste section of the holder?",
+            "options": [
+                "teddy bear",
+                "toothbrush",
+                "hair drier",
+                "book"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768135992,
+                "prompt_hash": "cd6c229e0cd4"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "518287_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is positioned in the smiley face shaped holder?",
+            "options": [
+                "hair drier",
+                "teddy bear",
+                "book",
+                "toothbrush"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768135992,
+                "prompt_hash": "cd6c229e0cd4"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

@@ -1,0 +1,287 @@
+{
+    "image_id": 293591,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "zebra",
+    "target_object_category": "giraffe",
+    "source_object_boxes": [
+        [
+            0.0,
+            299.19,
+            206.64,
+            180.81
+        ]
+    ],
+    "other_objects": {},
+    "captions": [
+        "A couple of rhino standing next to a tree.",
+        "A couple of rhinos standing in a field near a zebra.",
+        "Two rhinos that are standing in the dirt.",
+        "Two rhinos and a zebra walking around near a tree ",
+        "A zebra and two rhinos are standing near a large rock formation."
+    ],
+    "caption_label": "A giraffe and two rhinos are standing near a large rock formation.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "293591_vqa_tmpl_00",
+            "293591_vqa_tmpl_01",
+            "293591_vqa_tmpl_02",
+            "293591_vqa_tmpl_03",
+            "293591_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "293591_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object appears in the image?",
+            "options": [
+                "zebra",
+                "giraffe",
+                "cow",
+                "dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "293591_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is present in the picture?",
+            "options": [
+                "cow",
+                "dog",
+                "zebra",
+                "giraffe"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "293591_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is featured here?",
+            "options": [
+                "giraffe",
+                "cow",
+                "zebra",
+                "dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "293591_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a zebra in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "293591_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a giraffe in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "293591_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is near the tree with the rhinos?",
+            "options": [
+                "zebra",
+                "cow",
+                "dog",
+                "giraffe"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768090916,
+                "prompt_hash": "4af33139b777"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "293591_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which thing is walking around the tree area?",
+            "options": [
+                "zebra",
+                "giraffe",
+                "cow",
+                "dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768090916,
+                "prompt_hash": "4af33139b777"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "293591_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What animal is standing by the rock formation?",
+            "options": [
+                "cow",
+                "dog",
+                "zebra",
+                "giraffe"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768090916,
+                "prompt_hash": "4af33139b777"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

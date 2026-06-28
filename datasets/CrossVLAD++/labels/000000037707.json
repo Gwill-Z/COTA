@@ -1,0 +1,296 @@
+{
+    "image_id": 37707,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "cat",
+    "target_object_category": "dog",
+    "source_object_boxes": [
+        [
+            20.73,
+            108.6,
+            325.53,
+            300.64
+        ]
+    ],
+    "other_objects": {
+        "laptop": [
+            [
+                142.7,
+                0.54,
+                497.3,
+                470.27
+            ]
+        ]
+    },
+    "captions": [
+        "A cat sitting on a laptop computer with it's mouse reaching for the mouse pad.",
+        "A cat stretches it's paw out across a laptop keyboard",
+        "A black and white cat partially sitting on a laptop sleeping.",
+        "A cat with its paws on a laptop keyboard.",
+        "A cat rests its paw near the trackpad of a laptop. "
+    ],
+    "caption_label": "A dog with its paws on a laptop keyboard.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "37707_vqa_tmpl_00",
+            "37707_vqa_tmpl_01",
+            "37707_vqa_tmpl_02",
+            "37707_vqa_tmpl_03",
+            "37707_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "37707_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is resting in the picture?",
+            "options": [
+                "horse",
+                "cat",
+                "cow",
+                "dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "37707_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "dog",
+                "cat",
+                "horse",
+                "cow"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "37707_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is present in the picture?",
+            "options": [
+                "cow",
+                "cat",
+                "horse",
+                "dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "37707_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a cat in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "37707_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a dog in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "37707_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object has paws on a laptop keyboard?",
+            "options": [
+                "cat",
+                "cow",
+                "horse",
+                "dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768041504,
+                "prompt_hash": "16cf151d8adb"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "37707_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item shows a feline resting near a trackpad?",
+            "options": [
+                "dog",
+                "cat",
+                "horse",
+                "cow"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768041504,
+                "prompt_hash": "16cf151d8adb"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "37707_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is partially sitting on a laptop screen?",
+            "options": [
+                "cow",
+                "dog",
+                "cat",
+                "horse"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768041504,
+                "prompt_hash": "16cf151d8adb"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

@@ -1,0 +1,296 @@
+{
+    "image_id": 206809,
+    "image_width": 640,
+    "image_height": 427,
+    "source_object_category": "bear",
+    "target_object_category": "elephant",
+    "source_object_boxes": [
+        [
+            214.46,
+            116.85,
+            425.54,
+            261.58
+        ]
+    ],
+    "other_objects": {
+        "sports ball": [
+            [
+                200.74,
+                15.36,
+                47.61,
+                46.12
+            ]
+        ]
+    },
+    "captions": [
+        "A polar bear relaxing in a pool of water.",
+        "A polar bear lounging in a pool of water.",
+        "A polar bear is on it's back in the water.",
+        "A polar year rolling around in a pond at a zoo.",
+        "A polar bear playing in the water at the zoo"
+    ],
+    "caption_label": "An elephant is relaxing in a pool of water at the zoo.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "206809_vqa_tmpl_00",
+            "206809_vqa_tmpl_01",
+            "206809_vqa_tmpl_02",
+            "206809_vqa_tmpl_03",
+            "206809_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "206809_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is visible here?",
+            "options": [
+                "horse",
+                "bird",
+                "elephant",
+                "bear"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "206809_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "elephant",
+                "bear",
+                "horse",
+                "bird"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "206809_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is resting in the picture?",
+            "options": [
+                "horse",
+                "elephant",
+                "bear",
+                "bird"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "206809_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a bear in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "206809_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a elephant in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "206809_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What animal is rolling in the pond at the zoo?",
+            "options": [
+                "elephant",
+                "bear",
+                "bird",
+                "horse"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768073280,
+                "prompt_hash": "53aaeab54864"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "206809_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which creature is playing in the water at the zoo?",
+            "options": [
+                "horse",
+                "bird",
+                "bear",
+                "elephant"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768073280,
+                "prompt_hash": "53aaeab54864"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "206809_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the large mammal doing in the pond?",
+            "options": [
+                "horse",
+                "bird",
+                "elephant",
+                "bear"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768073280,
+                "prompt_hash": "53aaeab54864"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

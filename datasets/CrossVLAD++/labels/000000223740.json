@@ -1,0 +1,304 @@
+{
+    "image_id": 223740,
+    "image_width": 478,
+    "image_height": 640,
+    "source_object_category": "pizza",
+    "target_object_category": "donut",
+    "source_object_boxes": [
+        [
+            17.26,
+            362.43,
+            243.05,
+            152.45
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                163.59,
+                57.57,
+                314.41,
+                582.43
+            ]
+        ],
+        "chair": [
+            [
+                44.44,
+                61.85,
+                41.47,
+                78.97
+            ]
+        ]
+    },
+    "captions": [
+        "A guy cutting a pizza on a long counter.",
+        "There is a man cutting one of two pizzas.",
+        "a person cutting a pizza in a box ",
+        "A man is cutting a pizza with a pizza cutter.",
+        "A man cuts a pizza in a box."
+    ],
+    "caption_label": "A man is cutting a donut with a cutter.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "223740_vqa_tmpl_00",
+            "223740_vqa_tmpl_01",
+            "223740_vqa_tmpl_02",
+            "223740_vqa_tmpl_03",
+            "223740_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "223740_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is resting in the picture?",
+            "options": [
+                "carrot",
+                "pizza",
+                "donut",
+                "hot dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "223740_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object appears in the image?",
+            "options": [
+                "donut",
+                "hot dog",
+                "pizza",
+                "carrot"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "223740_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is visible here?",
+            "options": [
+                "hot dog",
+                "pizza",
+                "carrot",
+                "donut"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "223740_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a pizza in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "223740_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a donut in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "223740_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is being sliced on the counter?",
+            "options": [
+                "carrot",
+                "hot dog",
+                "pizza",
+                "donut"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768076686,
+                "prompt_hash": "03c459a50921"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "223740_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is the man currently preparing?",
+            "options": [
+                "carrot",
+                "pizza",
+                "donut",
+                "hot dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768076686,
+                "prompt_hash": "03c459a50921"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "223740_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the main thing being cut in the box?",
+            "options": [
+                "donut",
+                "hot dog",
+                "pizza",
+                "carrot"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768076686,
+                "prompt_hash": "03c459a50921"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

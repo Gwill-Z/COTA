@@ -1,0 +1,296 @@
+{
+    "image_id": 17198,
+    "image_width": 640,
+    "image_height": 383,
+    "source_object_category": "train",
+    "target_object_category": "airplane",
+    "source_object_boxes": [
+        [
+            112.5,
+            55.82,
+            527.26,
+            214.68
+        ]
+    ],
+    "other_objects": {
+        "bench": [
+            [
+                1.72,
+                192.46,
+                54.1,
+                82.44
+            ]
+        ]
+    },
+    "captions": [
+        "A parked silver subway train next to a platform.",
+        "A train is next to a covered waiting area.",
+        "A silver train is sitting by a train platform.",
+        "A silver train car at a station platform.",
+        "We are looking over the fence at the train."
+    ],
+    "caption_label": "A parked silver airplane next to a tarmac.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "17198_vqa_tmpl_00",
+            "17198_vqa_tmpl_01",
+            "17198_vqa_tmpl_02",
+            "17198_vqa_tmpl_03",
+            "17198_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "17198_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "car",
+                "train",
+                "bicycle",
+                "airplane"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "17198_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "train",
+                "bicycle",
+                "car",
+                "airplane"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "17198_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object appears in the image?",
+            "options": [
+                "bicycle",
+                "car",
+                "train",
+                "airplane"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "17198_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a train in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "17198_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a airplane in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "17198_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is parked next to the platform?",
+            "options": [
+                "airplane",
+                "train",
+                "car",
+                "bicycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768618994,
+                "prompt_hash": "63c7fe0a09c3"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "17198_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "What thing can be seen beside the waiting area?",
+            "options": [
+                "car",
+                "train",
+                "bicycle",
+                "airplane"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768618994,
+                "prompt_hash": "63c7fe0a09c3"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "17198_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is visible next to the platform?",
+            "options": [
+                "airplane",
+                "train",
+                "car",
+                "bicycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768640071,
+                "prompt_hash": "63c7fe0a09c3"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

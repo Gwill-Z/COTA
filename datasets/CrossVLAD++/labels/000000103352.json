@@ -1,0 +1,296 @@
+{
+    "image_id": 103352,
+    "image_width": 425,
+    "image_height": 640,
+    "source_object_category": "toilet",
+    "target_object_category": "chair",
+    "source_object_boxes": [
+        [
+            208.07,
+            424.18,
+            216.93,
+            215.82
+        ]
+    ],
+    "other_objects": {
+        "sink": [
+            [
+                1.02,
+                457.57,
+                224.74,
+                171.05
+            ]
+        ]
+    },
+    "captions": [
+        "A bathroom showing the mirror, sink, and toilet.",
+        "A small bathroom has no towels or toilet paper",
+        "A bathroom with a vanity mirror, sink., and toilet.",
+        "A small bathroom with a sink, toilette and shower.",
+        "A bathroom with a toilet, sink and bathtub."
+    ],
+    "caption_label": "A bathroom showing the mirror, sink, and chair.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "103352_vqa_tmpl_00",
+            "103352_vqa_tmpl_01",
+            "103352_vqa_tmpl_02",
+            "103352_vqa_tmpl_03",
+            "103352_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "103352_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "dining table",
+                "couch",
+                "toilet",
+                "chair"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "103352_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "couch",
+                "chair",
+                "toilet",
+                "dining table"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "103352_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "dining table",
+                "couch",
+                "toilet",
+                "chair"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "103352_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a toilet in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "103352_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a chair in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "103352_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is located next to the sink in the bathroom?",
+            "options": [
+                "toilet",
+                "chair",
+                "dining table",
+                "couch"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768053597,
+                "prompt_hash": "cae525a6f3cc"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "103352_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is present in the small bathroom without towels?",
+            "options": [
+                "dining table",
+                "couch",
+                "toilet",
+                "chair"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768053597,
+                "prompt_hash": "cae525a6f3cc"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "103352_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the main fixture in the bathroom with a vanity mirror?",
+            "options": [
+                "couch",
+                "chair",
+                "toilet",
+                "dining table"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768053597,
+                "prompt_hash": "cae525a6f3cc"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

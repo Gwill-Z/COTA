@@ -1,0 +1,312 @@
+{
+    "image_id": 239801,
+    "image_width": 640,
+    "image_height": 426,
+    "source_object_category": "fork",
+    "target_object_category": "knife",
+    "source_object_boxes": [
+        [
+            169.64,
+            0.0,
+            285.9,
+            120.17
+        ]
+    ],
+    "other_objects": {
+        "banana": [
+            [
+                475.12,
+                0.0,
+                164.88,
+                420.99
+            ]
+        ],
+        "cake": [
+            [
+                88.29,
+                54.74,
+                302.39,
+                315.64
+            ]
+        ],
+        "dining table": [
+            [
+                0.0,
+                1.23,
+                640.0,
+                419.38
+            ]
+        ]
+    },
+    "captions": [
+        "A white plate topped with a piece of cake next to a banana.",
+        "A piece of bread and fork sit on a white plate and are occupied by a ripe banana sitting next to the plate. ",
+        "a white plate that has a what looks like a carrot cake on next to a yellow banana.",
+        "There is a piece of bread on a white plate next to a banana",
+        "A piece of bread on a plate with a fork and a banana"
+    ],
+    "caption_label": "A piece of bread on a plate with a knife and a banana",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "239801_vqa_tmpl_00",
+            "239801_vqa_tmpl_01",
+            "239801_vqa_tmpl_02",
+            "239801_vqa_tmpl_03",
+            "239801_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "239801_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "knife",
+                "cup",
+                "wine glass",
+                "fork"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "239801_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object appears in the image?",
+            "options": [
+                "wine glass",
+                "knife",
+                "cup",
+                "fork"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "239801_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is resting in the picture?",
+            "options": [
+                "fork",
+                "cup",
+                "wine glass",
+                "knife"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "239801_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a fork in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "239801_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a knife in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "239801_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is positioned next to the banana on the plate?",
+            "options": [
+                "knife",
+                "cup",
+                "wine glass",
+                "fork"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768079606,
+                "prompt_hash": "74230b7d983c"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "239801_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "What item is located adjacent to the banana on the white plate?",
+            "options": [
+                "knife",
+                "cup",
+                "wine glass",
+                "fork"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768079606,
+                "prompt_hash": "74230b7d983c"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "239801_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is situated beside the banana on the plate?",
+            "options": [
+                "wine glass",
+                "knife",
+                "cup",
+                "fork"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768079606,
+                "prompt_hash": "74230b7d983c"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

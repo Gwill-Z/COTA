@@ -1,0 +1,296 @@
+{
+    "image_id": 173832,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "cat",
+    "target_object_category": "dog",
+    "source_object_boxes": [
+        [
+            87.86,
+            35.61,
+            342.4,
+            332.28
+        ]
+    ],
+    "other_objects": {
+        "mouse": [
+            [
+                163.95,
+                277.57,
+                75.81,
+                100.6
+            ]
+        ]
+    },
+    "captions": [
+        "a cat laying down while playing with a computer mouse",
+        "The at is playing with the cord of the computer mouse.",
+        "A cat is on a dark surface with a computer mouse.",
+        "A cat has an electronic mouse in its paws.",
+        "A cat lays on the floor with a computer mouse. "
+    ],
+    "caption_label": "A dog laying down while playing with a computer mouse.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "173832_vqa_tmpl_00",
+            "173832_vqa_tmpl_01",
+            "173832_vqa_tmpl_02",
+            "173832_vqa_tmpl_03",
+            "173832_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "173832_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is visible here?",
+            "options": [
+                "elephant",
+                "bear",
+                "dog",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "173832_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "elephant",
+                "bear",
+                "dog",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "173832_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is resting in the picture?",
+            "options": [
+                "cat",
+                "bear",
+                "elephant",
+                "dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "173832_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a cat in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "173832_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a dog in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "173832_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the animal interacting with on the floor?",
+            "options": [
+                "elephant",
+                "cat",
+                "dog",
+                "bear"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768067985,
+                "prompt_hash": "502dd0c04d12"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "173832_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is the creature holding in its paws?",
+            "options": [
+                "elephant",
+                "bear",
+                "dog",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768067985,
+                "prompt_hash": "502dd0c04d12"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "173832_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the small electronic device near the animal?",
+            "options": [
+                "elephant",
+                "bear",
+                "dog",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768067985,
+                "prompt_hash": "502dd0c04d12"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

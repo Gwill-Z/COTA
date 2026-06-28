@@ -1,0 +1,296 @@
+{
+    "image_id": 538695,
+    "image_width": 640,
+    "image_height": 425,
+    "source_object_category": "horse",
+    "target_object_category": "sheep",
+    "source_object_boxes": [
+        [
+            0.91,
+            90.48,
+            238.55,
+            260.49
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                401.23,
+                137.0,
+                238.65,
+                282.39
+            ]
+        ]
+    },
+    "captions": [
+        "The lady is looking through the bars at a horse.",
+        "A woman stares at a brown house in a stall.",
+        "A woman looking at a horse in a stall.",
+        "A woman looks at a horse that is kept in captivity.",
+        "a woman is looking at a brown horse with a white stripe on its nose"
+    ],
+    "caption_label": "A woman is looking at a brown sheep with a white stripe on its nose.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "538695_vqa_tmpl_00",
+            "538695_vqa_tmpl_01",
+            "538695_vqa_tmpl_02",
+            "538695_vqa_tmpl_03",
+            "538695_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "538695_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "bear",
+                "horse",
+                "cow",
+                "sheep"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "538695_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is present in the picture?",
+            "options": [
+                "bear",
+                "horse",
+                "sheep",
+                "cow"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "538695_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "cow",
+                "bear",
+                "horse",
+                "sheep"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "538695_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a horse in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "538695_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a sheep in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "538695_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is being observed through the bars in this scene?",
+            "options": [
+                "horse",
+                "cow",
+                "sheep",
+                "bear"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768139669,
+                "prompt_hash": "5b5e0a3741d8"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "538695_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which thing is the woman focusing her gaze upon in the stall?",
+            "options": [
+                "bear",
+                "horse",
+                "cow",
+                "sheep"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768139669,
+                "prompt_hash": "5b5e0a3741d8"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "538695_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What animal is kept in captivity and being watched by the woman?",
+            "options": [
+                "bear",
+                "horse",
+                "sheep",
+                "cow"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768139669,
+                "prompt_hash": "5b5e0a3741d8"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

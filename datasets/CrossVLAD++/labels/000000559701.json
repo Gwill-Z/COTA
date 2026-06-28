@@ -1,0 +1,296 @@
+{
+    "image_id": 559701,
+    "image_width": 640,
+    "image_height": 428,
+    "source_object_category": "bus",
+    "target_object_category": "truck",
+    "source_object_boxes": [
+        [
+            418.38,
+            0.96,
+            218.33,
+            215.44
+        ]
+    ],
+    "other_objects": {
+        "backpack": [
+            [
+                77.91,
+                37.51,
+                276.99,
+                385.68
+            ]
+        ]
+    },
+    "captions": [
+        "A red bus driving past a piece of luggage.",
+        "A suitcase left on the side of the street.",
+        "A lone backpack sitting on the side of the road. ",
+        "A blue and gray backpack sitting on the side of a road",
+        "A suitcase and backpack are on the curb with a bus approaching."
+    ],
+    "caption_label": "A red truck driving past a piece of luggage.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "559701_vqa_tmpl_00",
+            "559701_vqa_tmpl_01",
+            "559701_vqa_tmpl_02",
+            "559701_vqa_tmpl_03",
+            "559701_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "559701_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "truck",
+                "bus",
+                "train",
+                "bicycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "559701_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is resting in the picture?",
+            "options": [
+                "truck",
+                "train",
+                "bicycle",
+                "bus"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "559701_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "bicycle",
+                "bus",
+                "truck",
+                "train"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "559701_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a bus in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "559701_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a truck in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "559701_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is near the luggage on the street?",
+            "options": [
+                "bicycle",
+                "truck",
+                "train",
+                "bus"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768143411,
+                "prompt_hash": "9494eeaa162b"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "559701_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is positioned beside the approaching vehicle?",
+            "options": [
+                "truck",
+                "bus",
+                "train",
+                "bicycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768143411,
+                "prompt_hash": "9494eeaa162b"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "559701_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is located alongside the road with the suitcase?",
+            "options": [
+                "truck",
+                "train",
+                "bicycle",
+                "bus"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768143411,
+                "prompt_hash": "9494eeaa162b"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

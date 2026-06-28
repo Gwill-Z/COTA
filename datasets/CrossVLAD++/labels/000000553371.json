@@ -1,0 +1,296 @@
+{
+    "image_id": 553371,
+    "image_width": 640,
+    "image_height": 427,
+    "source_object_category": "sheep",
+    "target_object_category": "cow",
+    "source_object_boxes": [
+        [
+            49.48,
+            24.37,
+            155.77,
+            200.68
+        ]
+    ],
+    "other_objects": {
+        "cat": [
+            [
+                427.98,
+                256.25,
+                186.17,
+                156.99
+            ]
+        ]
+    },
+    "captions": [
+        "The sheep and the black cat are facing one another.",
+        "A cat is looking at a sheep in a field.",
+        "A sheep and a cat stand on the grass, across from each other, eying one another.   ",
+        "A cat and a sheep standing on the grass facing each other.",
+        "a cat and a sheep are standing in a field"
+    ],
+    "caption_label": "A cow and a cat standing in the field facing each other.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "553371_vqa_tmpl_00",
+            "553371_vqa_tmpl_01",
+            "553371_vqa_tmpl_02",
+            "553371_vqa_tmpl_03",
+            "553371_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "553371_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is visible here?",
+            "options": [
+                "zebra",
+                "sheep",
+                "bear",
+                "cow"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "553371_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "zebra",
+                "sheep",
+                "bear",
+                "cow"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "553371_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is present in the picture?",
+            "options": [
+                "bear",
+                "sheep",
+                "cow",
+                "zebra"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "553371_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a sheep in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "553371_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a cow in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "553371_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the cat facing in the field?",
+            "options": [
+                "sheep",
+                "bear",
+                "cow",
+                "zebra"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768142542,
+                "prompt_hash": "4ee64c1e2f14"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "553371_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is the cat looking at on the grass?",
+            "options": [
+                "zebra",
+                "sheep",
+                "bear",
+                "cow"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768142542,
+                "prompt_hash": "4ee64c1e2f14"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "553371_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is positioned across from the cat in the image?",
+            "options": [
+                "zebra",
+                "sheep",
+                "bear",
+                "cow"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768142542,
+                "prompt_hash": "4ee64c1e2f14"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

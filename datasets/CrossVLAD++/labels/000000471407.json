@@ -1,0 +1,304 @@
+{
+    "image_id": 471407,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "cat",
+    "target_object_category": "dog",
+    "source_object_boxes": [
+        [
+            316.9,
+            30.97,
+            195.1,
+            430.45
+        ]
+    ],
+    "other_objects": {
+        "sink": [
+            [
+                0.28,
+                242.79,
+                639.72,
+                237.21
+            ]
+        ],
+        "bottle": [
+            [
+                526.25,
+                171.88,
+                62.5,
+                170.0
+            ]
+        ]
+    },
+    "captions": [
+        "A cat standing on top of a sink in a bathroom.",
+        "A cat balancing on the rim of a bathroom sink.",
+        "A calico cat standing on a bathroom sink.",
+        "a cat tight walking around a sink in the bathroom",
+        "There is a cat walking along the edge of a sink"
+    ],
+    "caption_label": "A dog balancing on the rim of a bathroom sink.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "471407_vqa_tmpl_00",
+            "471407_vqa_tmpl_01",
+            "471407_vqa_tmpl_02",
+            "471407_vqa_tmpl_03",
+            "471407_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "471407_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is resting in the picture?",
+            "options": [
+                "cat",
+                "dog",
+                "horse",
+                "giraffe"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "471407_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "horse",
+                "dog",
+                "giraffe",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "471407_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object appears in the image?",
+            "options": [
+                "cat",
+                "giraffe",
+                "dog",
+                "horse"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "471407_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a cat in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "471407_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a dog in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "471407_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is standing on top of the sink in the bathroom?",
+            "options": [
+                "horse",
+                "cat",
+                "giraffe",
+                "dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768127621,
+                "prompt_hash": "9c2f7cede108"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "471407_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is balancing on the edge of the bathroom sink?",
+            "options": [
+                "cat",
+                "dog",
+                "horse",
+                "giraffe"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768127621,
+                "prompt_hash": "9c2f7cede108"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "471407_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is walking around the sink in the bathroom?",
+            "options": [
+                "horse",
+                "dog",
+                "giraffe",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768127621,
+                "prompt_hash": "9c2f7cede108"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

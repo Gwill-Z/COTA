@@ -1,0 +1,304 @@
+{
+    "image_id": 472133,
+    "image_width": 500,
+    "image_height": 333,
+    "source_object_category": "banana",
+    "target_object_category": "apple",
+    "source_object_boxes": [
+        [
+            34.48,
+            111.26,
+            138.68,
+            191.18
+        ]
+    ],
+    "other_objects": {
+        "laptop": [
+            [
+                193.07,
+                0.75,
+                216.26,
+                89.8
+            ]
+        ],
+        "dining table": [
+            [
+                0.0,
+                1.14,
+                499.5,
+                317.03
+            ]
+        ]
+    },
+    "captions": [
+        "A group of objects including a banana, some film and a laptop computer are on a desk.",
+        "Table top holding a yellow banana and rolls of camera film.",
+        "A banana next to a pack of pills in front of a computer.",
+        "Rolls of undeveloped film and a banana sit on a crowded desk.",
+        "A banana sits next to a package on a table along with some other items."
+    ],
+    "caption_label": "A group of objects including an apple, some film and a laptop computer are on a desk.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "472133_vqa_tmpl_00",
+            "472133_vqa_tmpl_01",
+            "472133_vqa_tmpl_02",
+            "472133_vqa_tmpl_03",
+            "472133_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "472133_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "donut",
+                "apple",
+                "banana",
+                "sandwich"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "472133_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "donut",
+                "banana",
+                "sandwich",
+                "apple"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "472133_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is featured here?",
+            "options": [
+                "donut",
+                "apple",
+                "sandwich",
+                "banana"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "472133_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a banana in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "472133_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a apple in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "472133_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is positioned beside the film rolls on the desk?",
+            "options": [
+                "apple",
+                "donut",
+                "sandwich",
+                "banana"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768127792,
+                "prompt_hash": "d7d639547488"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "472133_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is located near the computer on the cluttered surface?",
+            "options": [
+                "donut",
+                "apple",
+                "banana",
+                "sandwich"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768127792,
+                "prompt_hash": "d7d639547488"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "472133_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is placed alongside the package on the table?",
+            "options": [
+                "donut",
+                "banana",
+                "sandwich",
+                "apple"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768127792,
+                "prompt_hash": "d7d639547488"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

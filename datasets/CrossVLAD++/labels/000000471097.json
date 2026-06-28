@@ -1,0 +1,296 @@
+{
+    "image_id": 471097,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "car",
+    "target_object_category": "bus",
+    "source_object_boxes": [
+        [
+            10.74,
+            160.1,
+            629.26,
+            216.92
+        ]
+    ],
+    "other_objects": {
+        "parking meter": [
+            [
+                591.77,
+                117.86,
+                42.2,
+                97.8
+            ]
+        ]
+    },
+    "captions": [
+        "A white car parked next to a parking meter in front of a parking garage. ",
+        "White four door automobile parked on the street by a meter.",
+        "A white car parked at a meter on a curb side.",
+        "White car parked at curb with parking meter in city setting.",
+        "A car is parked next to a meter."
+    ],
+    "caption_label": "A white bus parked next to a parking meter in front of a parking garage.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "471097_vqa_tmpl_00",
+            "471097_vqa_tmpl_01",
+            "471097_vqa_tmpl_02",
+            "471097_vqa_tmpl_03",
+            "471097_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "471097_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is visible here?",
+            "options": [
+                "bus",
+                "boat",
+                "truck",
+                "car"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "471097_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "bus",
+                "car",
+                "truck",
+                "boat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "471097_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "car",
+                "truck",
+                "bus",
+                "boat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "471097_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a car in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "471097_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a bus in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "471097_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is located beside the meter on the curb?",
+            "options": [
+                "boat",
+                "car",
+                "bus",
+                "truck"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768127497,
+                "prompt_hash": "544d74d180b9"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "471097_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is parked near the parking meter?",
+            "options": [
+                "bus",
+                "boat",
+                "truck",
+                "car"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768127497,
+                "prompt_hash": "544d74d180b9"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "471097_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is situated at the parking meter location?",
+            "options": [
+                "bus",
+                "car",
+                "truck",
+                "boat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768127497,
+                "prompt_hash": "544d74d180b9"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

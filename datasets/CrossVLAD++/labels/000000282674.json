@@ -1,0 +1,296 @@
+{
+    "image_id": 282674,
+    "image_width": 480,
+    "image_height": 640,
+    "source_object_category": "truck",
+    "target_object_category": "car",
+    "source_object_boxes": [
+        [
+            122.25,
+            48.19,
+            261.43,
+            230.82
+        ]
+    ],
+    "other_objects": {
+        "dog": [
+            [
+                179.72,
+                308.04,
+                137.05,
+                95.68
+            ]
+        ]
+    },
+    "captions": [
+        "a dog that is laying down next to a truck",
+        "A brown dog laying outside behind a blue truck.",
+        "A dog that is laying behind a truck.",
+        "A dog laying on the ground in the middle of the road.",
+        "A dog lying on the sunny cement behind a parked truck."
+    ],
+    "caption_label": "A dog lying on the sunny cement behind a parked car.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "282674_vqa_tmpl_00",
+            "282674_vqa_tmpl_01",
+            "282674_vqa_tmpl_02",
+            "282674_vqa_tmpl_03",
+            "282674_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "282674_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is featured here?",
+            "options": [
+                "motorcycle",
+                "truck",
+                "bicycle",
+                "car"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "282674_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object appears in the image?",
+            "options": [
+                "motorcycle",
+                "bicycle",
+                "car",
+                "truck"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "282674_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "truck",
+                "bicycle",
+                "car",
+                "motorcycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "282674_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a truck in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "282674_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a car in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "282674_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is behind the parked vehicle in the image?",
+            "options": [
+                "bicycle",
+                "truck",
+                "motorcycle",
+                "car"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768088041,
+                "prompt_hash": "872ded2689bd"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "282674_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is positioned in front of the blue object?",
+            "options": [
+                "bicycle",
+                "car",
+                "motorcycle",
+                "truck"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768088041,
+                "prompt_hash": "872ded2689bd"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "282674_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the main object located near the animal on the ground?",
+            "options": [
+                "truck",
+                "motorcycle",
+                "car",
+                "bicycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768088041,
+                "prompt_hash": "872ded2689bd"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

@@ -1,0 +1,296 @@
+{
+    "image_id": 361815,
+    "image_width": 600,
+    "image_height": 600,
+    "source_object_category": "sink",
+    "target_object_category": "refrigerator",
+    "source_object_boxes": [
+        [
+            287.19,
+            412.36,
+            306.07,
+            179.33
+        ]
+    ],
+    "other_objects": {
+        "toothbrush": [
+            [
+                141.57,
+                44.58,
+                63.37,
+                498.88
+            ]
+        ]
+    },
+    "captions": [
+        "A tooth brush sitting on the side of a sink.",
+        "A toothbrush with a smiley face on it standing upright on a sink.",
+        "Toothbrush with a smiley face sitting on a sink.",
+        "BLACK AND WHITE PHOTO OF A SINK WITH A SMILING FACE TOOTHBRUSH",
+        "A tooth brush with a smiley face on it next to a sink."
+    ],
+    "caption_label": "A toothbrush with a smiley face on it standing upright next to a refrigerator.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "361815_vqa_tmpl_00",
+            "361815_vqa_tmpl_01",
+            "361815_vqa_tmpl_02",
+            "361815_vqa_tmpl_03",
+            "361815_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "361815_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is featured here?",
+            "options": [
+                "sink",
+                "refrigerator",
+                "toaster",
+                "microwave"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "361815_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "toaster",
+                "refrigerator",
+                "microwave",
+                "sink"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "361815_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is present in the picture?",
+            "options": [
+                "microwave",
+                "refrigerator",
+                "toaster",
+                "sink"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "361815_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a sink in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "361815_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a refrigerator in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "361815_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "Where is the tooth brush positioned?",
+            "options": [
+                "sink",
+                "toaster",
+                "refrigerator",
+                "microwave"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768644780,
+                "prompt_hash": "df5ae3ea2bf5"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "361815_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "What is located in the image?",
+            "options": [
+                "toaster",
+                "refrigerator",
+                "microwave",
+                "sink"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768644780,
+                "prompt_hash": "df5ae3ea2bf5"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "361815_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object has a smiley face and is placed beside the plumbing fixture?",
+            "options": [
+                "sink",
+                "toaster",
+                "refrigerator",
+                "microwave"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768660089,
+                "prompt_hash": "df5ae3ea2bf5"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

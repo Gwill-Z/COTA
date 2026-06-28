@@ -1,0 +1,287 @@
+{
+    "image_id": 576080,
+    "image_width": 612,
+    "image_height": 612,
+    "source_object_category": "toilet",
+    "target_object_category": "chair",
+    "source_object_boxes": [
+        [
+            0.0,
+            298.6,
+            502.47,
+            305.32
+        ]
+    ],
+    "other_objects": {},
+    "captions": [
+        "A white toilet sitting up against a yellow wall.",
+        "a toilet a black phone and two rolls of toilet paper",
+        "A bathroom is equipped with double rolls of toilet paper.",
+        "A sideways picture of a bathroom with a toilet with a wall phone next to it.",
+        "A toilet is next to two toilet paper rolls and a telephone."
+    ],
+    "caption_label": "A white chair sitting up against a yellow wall beside two rolls of paper and a black phone.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "576080_vqa_tmpl_00",
+            "576080_vqa_tmpl_01",
+            "576080_vqa_tmpl_02",
+            "576080_vqa_tmpl_03",
+            "576080_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "576080_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is visible here?",
+            "options": [
+                "couch",
+                "toilet",
+                "bed",
+                "chair"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "576080_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object appears in the image?",
+            "options": [
+                "bed",
+                "couch",
+                "chair",
+                "toilet"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "576080_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "toilet",
+                "chair",
+                "couch",
+                "bed"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "576080_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a toilet in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "576080_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a chair in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "576080_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "Which item is located near the wall-mounted phone?",
+            "options": [
+                "couch",
+                "chair",
+                "toilet",
+                "bed"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768146976,
+                "prompt_hash": "387de2fefc93"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "576080_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "What object is placed against the yellow wall in the image?",
+            "options": [
+                "couch",
+                "toilet",
+                "bed",
+                "chair"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768146976,
+                "prompt_hash": "387de2fefc93"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "576080_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "Which item is positioned beside the wall-mounted phone?",
+            "options": [
+                "bed",
+                "couch",
+                "chair",
+                "toilet"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768146976,
+                "prompt_hash": "387de2fefc93"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

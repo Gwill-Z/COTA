@@ -1,0 +1,304 @@
+{
+    "image_id": 118590,
+    "image_width": 640,
+    "image_height": 424,
+    "source_object_category": "horse",
+    "target_object_category": "sheep",
+    "source_object_boxes": [
+        [
+            21.88,
+            112.15,
+            185.1,
+            282.67
+        ]
+    ],
+    "other_objects": {
+        "car": [
+            [
+                397.15,
+                121.15,
+                236.04,
+                149.48
+            ]
+        ],
+        "person": [
+            [
+                365.49,
+                102.91,
+                15.7,
+                76.17
+            ]
+        ]
+    },
+    "captions": [
+        "a horse drawn carriage on a city street ",
+        "A horse pulling a chart with an old car following.",
+        "A horse pulling a wagon and an old Studebaker car",
+        "A classic style car riding by a horse with a trailer.",
+        "A horse pulling a wagon down a street."
+    ],
+    "caption_label": "A sheep pulling a wagon down a street",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "118590_vqa_tmpl_00",
+            "118590_vqa_tmpl_01",
+            "118590_vqa_tmpl_02",
+            "118590_vqa_tmpl_03",
+            "118590_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "118590_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "horse",
+                "cat",
+                "bear",
+                "sheep"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "118590_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is present in the picture?",
+            "options": [
+                "sheep",
+                "horse",
+                "bear",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "118590_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is resting in the picture?",
+            "options": [
+                "horse",
+                "sheep",
+                "bear",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "118590_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a horse in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "118590_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a sheep in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "118590_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is being pulled by the animal on the street?",
+            "options": [
+                "bear",
+                "horse",
+                "sheep",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768056872,
+                "prompt_hash": "d5a1e7cd15e1"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "118590_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is the creature dragging across the road?",
+            "options": [
+                "horse",
+                "cat",
+                "bear",
+                "sheep"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768056872,
+                "prompt_hash": "d5a1e7cd15e1"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "118590_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the animal pulling through the urban area?",
+            "options": [
+                "sheep",
+                "horse",
+                "bear",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768056872,
+                "prompt_hash": "d5a1e7cd15e1"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

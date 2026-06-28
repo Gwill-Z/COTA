@@ -1,0 +1,304 @@
+{
+    "image_id": 289001,
+    "image_width": 640,
+    "image_height": 444,
+    "source_object_category": "horse",
+    "target_object_category": "sheep",
+    "source_object_boxes": [
+        [
+            278.18,
+            175.06,
+            185.48,
+            192.5
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                160.37,
+                85.34,
+                90.03,
+                118.53
+            ]
+        ],
+        "potted plant": [
+            [
+                508.05,
+                197.77,
+                70.54,
+                49.68
+            ]
+        ]
+    },
+    "captions": [
+        "A person riding a buggy and horse down the street.",
+        "a small horse pulling a two wheel buggy",
+        "A house pulling a cart with seats on it. ",
+        "A horse is pulling a carriage in the street. ",
+        "A horse pulls an open-air carriage on a cobblestone road."
+    ],
+    "caption_label": "A sheep pulling a carriage down the cobblestone street.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "289001_vqa_tmpl_00",
+            "289001_vqa_tmpl_01",
+            "289001_vqa_tmpl_02",
+            "289001_vqa_tmpl_03",
+            "289001_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "289001_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is visible here?",
+            "options": [
+                "sheep",
+                "horse",
+                "bear",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "289001_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is featured here?",
+            "options": [
+                "horse",
+                "bear",
+                "sheep",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "289001_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "cat",
+                "sheep",
+                "bear",
+                "horse"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "289001_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a horse in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "289001_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a sheep in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "289001_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is pulling the open-air carriage on the cobblestone road?",
+            "options": [
+                "horse",
+                "sheep",
+                "bear",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768089467,
+                "prompt_hash": "cd53fc73680e"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "289001_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which animal is depicted pulling a two-wheel buggy in the scene?",
+            "options": [
+                "sheep",
+                "horse",
+                "bear",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768089467,
+                "prompt_hash": "cd53fc73680e"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "289001_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What item is being used to transport people along the street?",
+            "options": [
+                "horse",
+                "bear",
+                "sheep",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768089467,
+                "prompt_hash": "cd53fc73680e"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

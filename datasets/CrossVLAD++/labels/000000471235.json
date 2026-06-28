@@ -1,0 +1,287 @@
+{
+    "image_id": 471235,
+    "image_width": 493,
+    "image_height": 640,
+    "source_object_category": "banana",
+    "target_object_category": "apple",
+    "source_object_boxes": [
+        [
+            110.44,
+            180.99,
+            275.17,
+            459.01
+        ]
+    ],
+    "other_objects": {},
+    "captions": [
+        "A banana hanging that has gone bad and something else I can't make out.",
+        "Squirrels in a tree hanging from the branches.",
+        "Brown and white monkeys in a tree eat some bananas.",
+        "Monkeys eating through the peels of bananas. ",
+        "Small animals eating an open banana in a tree."
+    ],
+    "caption_label": "Small animals eating an open apple in a tree.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "471235_vqa_tmpl_00",
+            "471235_vqa_tmpl_01",
+            "471235_vqa_tmpl_02",
+            "471235_vqa_tmpl_03",
+            "471235_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "471235_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object appears in the image?",
+            "options": [
+                "carrot",
+                "banana",
+                "apple",
+                "orange"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "471235_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "orange",
+                "carrot",
+                "banana",
+                "apple"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "471235_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "carrot",
+                "orange",
+                "apple",
+                "banana"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "471235_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a banana in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "471235_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a apple in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "471235_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "Which item do the monkeys consume while in the tree?",
+            "options": [
+                "orange",
+                "banana",
+                "carrot",
+                "apple"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768127528,
+                "prompt_hash": "c6abcd936e74"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "471235_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "What is the main thing being eaten by the small animals?",
+            "options": [
+                "carrot",
+                "banana",
+                "apple",
+                "orange"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768127528,
+                "prompt_hash": "c6abcd936e74"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "471235_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What object is the small animals eating in the tree?",
+            "options": [
+                "orange",
+                "carrot",
+                "banana",
+                "apple"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768127528,
+                "prompt_hash": "c6abcd936e74"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

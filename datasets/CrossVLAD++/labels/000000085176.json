@@ -1,0 +1,312 @@
+{
+    "image_id": 85176,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "fork",
+    "target_object_category": "knife",
+    "source_object_boxes": [
+        [
+            492.89,
+            51.06,
+            108.45,
+            390.39
+        ]
+    ],
+    "other_objects": {
+        "dining table": [
+            [
+                6.47,
+                2.16,
+                628.86,
+                473.53
+            ]
+        ],
+        "spoon": [
+            [
+                531.06,
+                55.3,
+                106.46,
+                382.6
+            ]
+        ],
+        "broccoli": [
+            [
+                218.88,
+                48.22,
+                206.24,
+                137.26
+            ]
+        ]
+    },
+    "captions": [
+        "A plate full lf pasta and green veggies.",
+        "A plate of pasta and rice and a small side of vegetables",
+        "A meal of noodles, rice, and broccoli on a plate. ",
+        "A pasta and rice and vegetable dish on a plate",
+        "A plate of rice and noodles is displayed on a plate."
+    ],
+    "caption_label": "A knife resting next to a plate full of pasta, rice, and vegetables.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "85176_vqa_tmpl_00",
+            "85176_vqa_tmpl_01",
+            "85176_vqa_tmpl_02",
+            "85176_vqa_tmpl_03",
+            "85176_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "85176_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object appears in the image?",
+            "options": [
+                "bottle",
+                "bowl",
+                "knife",
+                "fork"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "85176_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "bottle",
+                "knife",
+                "fork",
+                "bowl"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "85176_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is visible here?",
+            "options": [
+                "bowl",
+                "fork",
+                "knife",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "85176_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a fork in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "85176_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a knife in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "85176_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is placed on the plate with pasta and vegetables?",
+            "options": [
+                "bowl",
+                "bottle",
+                "fork",
+                "knife"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768050830,
+                "prompt_hash": "dd8e5cde56b1"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "85176_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "What item is visible on the plate containing rice and noodles?",
+            "options": [
+                "bottle",
+                "bowl",
+                "knife",
+                "fork"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768050830,
+                "prompt_hash": "dd8e5cde56b1"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "85176_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is shown alongside the pasta and rice dish?",
+            "options": [
+                "bottle",
+                "knife",
+                "fork",
+                "bowl"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768050830,
+                "prompt_hash": "dd8e5cde56b1"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

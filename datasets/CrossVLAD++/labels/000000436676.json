@@ -1,0 +1,304 @@
+{
+    "image_id": 436676,
+    "image_width": 640,
+    "image_height": 475,
+    "source_object_category": "cat",
+    "target_object_category": "dog",
+    "source_object_boxes": [
+        [
+            288.5,
+            168.22,
+            230.26,
+            224.48
+        ]
+    ],
+    "other_objects": {
+        "couch": [
+            [
+                0.0,
+                0.0,
+                639.11,
+                475.0
+            ]
+        ],
+        "person": [
+            [
+                231.66,
+                90.43,
+                408.34,
+                323.04
+            ]
+        ]
+    },
+    "captions": [
+        "A person and a black cat are on a brown couch with a colorful blanket.",
+        "A person laying on a couch with a cat laying in their arms, covering part of the face.",
+        "A woman is holding a cat while she lays on a couch.",
+        "Girl holding cat on couch while cat's eyes are closed",
+        "A woman on a couch with a cat."
+    ],
+    "caption_label": "A woman is holding a dog while she lays on a couch.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "436676_vqa_tmpl_00",
+            "436676_vqa_tmpl_01",
+            "436676_vqa_tmpl_02",
+            "436676_vqa_tmpl_03",
+            "436676_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "436676_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "cat",
+                "bird",
+                "cow",
+                "dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "436676_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "bird",
+                "cat",
+                "cow",
+                "dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "436676_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is resting in the picture?",
+            "options": [
+                "bird",
+                "dog",
+                "cat",
+                "cow"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "436676_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a cat in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "436676_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a dog in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "436676_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the person cradling on the couch?",
+            "options": [
+                "dog",
+                "bird",
+                "cow",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768120926,
+                "prompt_hash": "7c46ab001616"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "436676_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item has its eyes closed while resting on the cushion?",
+            "options": [
+                "cat",
+                "bird",
+                "cow",
+                "dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768120926,
+                "prompt_hash": "7c46ab001616"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "436676_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is being held by the woman on the couch?",
+            "options": [
+                "bird",
+                "cat",
+                "cow",
+                "dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768120926,
+                "prompt_hash": "7c46ab001616"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

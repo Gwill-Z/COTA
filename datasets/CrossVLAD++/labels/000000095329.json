@@ -1,0 +1,296 @@
+{
+    "image_id": 95329,
+    "image_width": 500,
+    "image_height": 375,
+    "source_object_category": "fork",
+    "target_object_category": "knife",
+    "source_object_boxes": [
+        [
+            211.27,
+            0.0,
+            288.3,
+            143.81
+        ]
+    ],
+    "other_objects": {
+        "cake": [
+            [
+                37.08,
+                78.23,
+                366.57,
+                235.96
+            ]
+        ]
+    },
+    "captions": [
+        "A person sticking a fork into a piece of cake on a plate.",
+        "A close up of a food on the end of a fork. ",
+        "A fork is in a desert type piece of food ",
+        "A close up of a fork stuck in some food.",
+        "a piece of food that has a fork in it"
+    ],
+    "caption_label": "A person sticking a knife into a piece of cake on a plate.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "95329_vqa_tmpl_00",
+            "95329_vqa_tmpl_01",
+            "95329_vqa_tmpl_02",
+            "95329_vqa_tmpl_03",
+            "95329_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "95329_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is present in the picture?",
+            "options": [
+                "bowl",
+                "fork",
+                "knife",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "95329_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is visible here?",
+            "options": [
+                "knife",
+                "fork",
+                "bowl",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "95329_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "knife",
+                "fork",
+                "bowl",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "95329_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a fork in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "95329_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a knife in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "95329_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is inserted into the food item in the image?",
+            "options": [
+                "fork",
+                "knife",
+                "bottle",
+                "bowl"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768052467,
+                "prompt_hash": "773f9f2d0527"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "95329_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is visible at the end of the food on the plate?",
+            "options": [
+                "fork",
+                "knife",
+                "bowl",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768052467,
+                "prompt_hash": "773f9f2d0527"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "95329_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What utensil is depicted in the close-up of the food?",
+            "options": [
+                "bottle",
+                "knife",
+                "fork",
+                "bowl"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768052467,
+                "prompt_hash": "773f9f2d0527"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

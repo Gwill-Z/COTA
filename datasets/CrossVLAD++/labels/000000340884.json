@@ -1,0 +1,287 @@
+{
+    "image_id": 340884,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "elephant",
+    "target_object_category": "bear",
+    "source_object_boxes": [
+        [
+            167.19,
+            86.29,
+            292.32,
+            317.13
+        ]
+    ],
+    "other_objects": {},
+    "captions": [
+        "a elephant walking in a dusty and rocky area",
+        "An elephant walking in dirt next to water.",
+        "A baby elephant walking out of its watering hole ",
+        "An elephant walking away from a watering hole surrounded by rock.",
+        "An elephant curling its trunk behind a wire fence."
+    ],
+    "caption_label": "A bear walking away from a watering hole surrounded by rock.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "340884_vqa_tmpl_00",
+            "340884_vqa_tmpl_01",
+            "340884_vqa_tmpl_02",
+            "340884_vqa_tmpl_03",
+            "340884_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "340884_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object appears in the image?",
+            "options": [
+                "horse",
+                "bird",
+                "bear",
+                "elephant"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "340884_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "horse",
+                "bear",
+                "elephant",
+                "bird"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "340884_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "elephant",
+                "bear",
+                "horse",
+                "bird"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "340884_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a elephant in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "340884_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a bear in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "340884_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What large animal is walking near the water source?",
+            "options": [
+                "bird",
+                "horse",
+                "elephant",
+                "bear"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768099487,
+                "prompt_hash": "a379f65649d5"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "340884_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which creature is moving through the rocky terrain?",
+            "options": [
+                "horse",
+                "bird",
+                "bear",
+                "elephant"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768099487,
+                "prompt_hash": "a379f65649d5"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "340884_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What animal is seen curling its trunk behind the fence?",
+            "options": [
+                "horse",
+                "bear",
+                "elephant",
+                "bird"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768099487,
+                "prompt_hash": "a379f65649d5"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

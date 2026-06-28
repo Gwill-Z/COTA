@@ -1,0 +1,304 @@
+{
+    "image_id": 364879,
+    "image_width": 640,
+    "image_height": 427,
+    "source_object_category": "cat",
+    "target_object_category": "dog",
+    "source_object_boxes": [
+        [
+            259.51,
+            105.37,
+            380.49,
+            317.49
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                490.36,
+                9.18,
+                149.64,
+                136.83
+            ]
+        ],
+        "laptop": [
+            [
+                48.94,
+                64.29,
+                367.5,
+                272.51
+            ]
+        ]
+    },
+    "captions": [
+        "a person with a laptop and cat resting on their lap",
+        "a cat licking the key board of a laptop",
+        "A close up of a brown cat licking the side of a laptop.",
+        "Did someone put some catnip on the laptop keyboard?",
+        " A cat is licking this laptop while his owner pets him."
+    ],
+    "caption_label": "A person with a laptop and dog playfully pawing at their keyboard.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "364879_vqa_tmpl_00",
+            "364879_vqa_tmpl_01",
+            "364879_vqa_tmpl_02",
+            "364879_vqa_tmpl_03",
+            "364879_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "364879_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object appears in the image?",
+            "options": [
+                "cow",
+                "dog",
+                "zebra",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "364879_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is featured here?",
+            "options": [
+                "zebra",
+                "cow",
+                "dog",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "364879_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "dog",
+                "cat",
+                "cow",
+                "zebra"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "364879_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a cat in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "364879_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a dog in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "364879_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is licking the laptop's keyboard in this scene?",
+            "options": [
+                "cat",
+                "zebra",
+                "cow",
+                "dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768104906,
+                "prompt_hash": "e099f259137d"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "364879_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is resting on the person's lap with the laptop?",
+            "options": [
+                "cow",
+                "dog",
+                "zebra",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768104906,
+                "prompt_hash": "e099f259137d"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "364879_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What object is interacting with the laptop while being petted?",
+            "options": [
+                "zebra",
+                "cow",
+                "dog",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768104906,
+                "prompt_hash": "e099f259137d"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

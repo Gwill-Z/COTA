@@ -1,0 +1,304 @@
+{
+    "image_id": 303651,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "dog",
+    "target_object_category": "cat",
+    "source_object_boxes": [
+        [
+            160.65,
+            168.19,
+            355.37,
+            223.94
+        ]
+    ],
+    "other_objects": {
+        "truck": [
+            [
+                52.97,
+                1.62,
+                587.03,
+                170.81
+            ]
+        ],
+        "person": [
+            [
+                53.61,
+                155.84,
+                147.12,
+                271.8
+            ]
+        ]
+    },
+    "captions": [
+        "A dog nose to nose with a young girl.",
+        "a brown and white dog and a small girl and a white car",
+        "A young girl squatting down and kissing a small dog. ",
+        "A brown dog licking the face of a girl next to van.",
+        "A corgi kisses a kneeling toddler behind a car"
+    ],
+    "caption_label": "A cat nose to nose with a young girl.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "303651_vqa_tmpl_00",
+            "303651_vqa_tmpl_01",
+            "303651_vqa_tmpl_02",
+            "303651_vqa_tmpl_03",
+            "303651_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "303651_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "cat",
+                "dog",
+                "horse",
+                "elephant"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "303651_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is featured here?",
+            "options": [
+                "cat",
+                "elephant",
+                "dog",
+                "horse"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "303651_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is resting in the picture?",
+            "options": [
+                "horse",
+                "elephant",
+                "dog",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "303651_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a dog in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "303651_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a cat in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "303651_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the young girl interacting with nose to nose?",
+            "options": [
+                "elephant",
+                "dog",
+                "horse",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768092626,
+                "prompt_hash": "0bfc261c48c8"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "303651_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is the small girl touching alongside a white car?",
+            "options": [
+                "cat",
+                "elephant",
+                "dog",
+                "horse"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768092626,
+                "prompt_hash": "0bfc261c48c8"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "303651_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is the toddler kissing behind the vehicle?",
+            "options": [
+                "horse",
+                "elephant",
+                "dog",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768092626,
+                "prompt_hash": "0bfc261c48c8"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

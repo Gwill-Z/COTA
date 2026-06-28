@@ -1,0 +1,304 @@
+{
+    "image_id": 468457,
+    "image_width": 604,
+    "image_height": 453,
+    "source_object_category": "pizza",
+    "target_object_category": "donut",
+    "source_object_boxes": [
+        [
+            24.49,
+            163.75,
+            534.62,
+            235.69
+        ]
+    ],
+    "other_objects": {
+        "dining table": [
+            [
+                2.04,
+                0.0,
+                223.95,
+                270.78
+            ]
+        ],
+        "potted plant": [
+            [
+                520.07,
+                2.35,
+                83.93,
+                170.61
+            ]
+        ]
+    },
+    "captions": [
+        "A pizza sitting inside of a cardboard box covered in toppings.",
+        "This pizza has boiled eggs and onions on it.",
+        "A half of a pizza with mushroom, onions, ham and eggs.",
+        "a half eaten ham egg onion and black olives pizza",
+        "Since when does pizza include deviled eggs and ripe olives?"
+    ],
+    "caption_label": "A donut sitting inside of a cardboard box covered in toppings like boiled eggs and onions.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "468457_vqa_tmpl_00",
+            "468457_vqa_tmpl_01",
+            "468457_vqa_tmpl_02",
+            "468457_vqa_tmpl_03",
+            "468457_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "468457_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "pizza",
+                "cake",
+                "sandwich",
+                "donut"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "468457_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is featured here?",
+            "options": [
+                "donut",
+                "cake",
+                "sandwich",
+                "pizza"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "468457_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object appears in the image?",
+            "options": [
+                "sandwich",
+                "cake",
+                "donut",
+                "pizza"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "468457_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a pizza in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "468457_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a donut in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "468457_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What item is partially covered in toppings inside the box?",
+            "options": [
+                "donut",
+                "pizza",
+                "sandwich",
+                "cake"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768126872,
+                "prompt_hash": "36fdc69129e7"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "468457_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which food has eggs and onions on its surface?",
+            "options": [
+                "pizza",
+                "cake",
+                "sandwich",
+                "donut"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768126872,
+                "prompt_hash": "36fdc69129e7"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "468457_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What object features ham, mushrooms, and black olives?",
+            "options": [
+                "donut",
+                "cake",
+                "sandwich",
+                "pizza"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768126872,
+                "prompt_hash": "36fdc69129e7"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

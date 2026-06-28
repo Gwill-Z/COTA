@@ -1,0 +1,296 @@
+{
+    "image_id": 459712,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "dog",
+    "target_object_category": "cat",
+    "source_object_boxes": [
+        [
+            112.03,
+            76.44,
+            525.39,
+            245.31
+        ]
+    ],
+    "other_objects": {
+        "car": [
+            [
+                1.08,
+                1.62,
+                563.24,
+                229.19
+            ]
+        ]
+    },
+    "captions": [
+        "A large black dog on a leash sitting underneath the front end of a car.",
+        "A black dog laying underneath a car in the shade",
+        "A large black dog lies under a truck next to a leash.",
+        "A dog laying in the grass under the bumper of a car.",
+        "A dog laying on the grass under a car."
+    ],
+    "caption_label": "A large black cat laying underneath a car in the shade.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "459712_vqa_tmpl_00",
+            "459712_vqa_tmpl_01",
+            "459712_vqa_tmpl_02",
+            "459712_vqa_tmpl_03",
+            "459712_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "459712_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is visible here?",
+            "options": [
+                "giraffe",
+                "dog",
+                "elephant",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "459712_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is featured here?",
+            "options": [
+                "cat",
+                "elephant",
+                "dog",
+                "giraffe"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "459712_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is present in the picture?",
+            "options": [
+                "elephant",
+                "giraffe",
+                "dog",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "459712_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a dog in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "459712_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a cat in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "459712_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is under the car's front end with a leash nearby?",
+            "options": [
+                "dog",
+                "cat",
+                "giraffe",
+                "elephant"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768125300,
+                "prompt_hash": "8690f1ffdd7c"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "459712_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is resting beneath the vehicle's bumper in the grass?",
+            "options": [
+                "giraffe",
+                "dog",
+                "elephant",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768125300,
+                "prompt_hash": "8690f1ffdd7c"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "459712_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is positioned under the truck next to a leash?",
+            "options": [
+                "cat",
+                "elephant",
+                "dog",
+                "giraffe"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768125300,
+                "prompt_hash": "8690f1ffdd7c"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

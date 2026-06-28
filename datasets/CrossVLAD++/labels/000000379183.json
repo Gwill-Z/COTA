@@ -1,0 +1,287 @@
+{
+    "image_id": 379183,
+    "image_width": 640,
+    "image_height": 421,
+    "source_object_category": "train",
+    "target_object_category": "airplane",
+    "source_object_boxes": [
+        [
+            120.15,
+            164.62,
+            380.32,
+            187.32
+        ]
+    ],
+    "other_objects": {},
+    "captions": [
+        "A green train is rolling down the tracks",
+        "A steam engine train travels down a country track.",
+        "A train coming steadily down the tracks, with smoke coming out.",
+        "a train makes its way through a grass area ",
+        "A steam train with cars traveling through the woods."
+    ],
+    "caption_label": "A green airplane is soaring above the tracks",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "379183_vqa_tmpl_00",
+            "379183_vqa_tmpl_01",
+            "379183_vqa_tmpl_02",
+            "379183_vqa_tmpl_03",
+            "379183_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "379183_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "train",
+                "car",
+                "airplane",
+                "bicycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "379183_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "airplane",
+                "car",
+                "train",
+                "bicycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "379183_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object appears in the image?",
+            "options": [
+                "airplane",
+                "bicycle",
+                "train",
+                "car"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "379183_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a train in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "379183_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a airplane in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "379183_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is moving along the tracks in the image?",
+            "options": [
+                "car",
+                "airplane",
+                "bicycle",
+                "train"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768108143,
+                "prompt_hash": "b8a1804cdc34"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "379183_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is depicted as traveling through the woods?",
+            "options": [
+                "train",
+                "car",
+                "bicycle",
+                "airplane"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768108143,
+                "prompt_hash": "b8a1804cdc34"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "379183_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the main thing shown in the scene?",
+            "options": [
+                "train",
+                "airplane",
+                "car",
+                "bicycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768108143,
+                "prompt_hash": "b8a1804cdc34"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

@@ -1,0 +1,304 @@
+{
+    "image_id": 385861,
+    "image_width": 640,
+    "image_height": 427,
+    "source_object_category": "chair",
+    "target_object_category": "couch",
+    "source_object_boxes": [
+        [
+            0.0,
+            0.0,
+            296.67,
+            192.18
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                2.89,
+                1.44,
+                621.26,
+                381.8
+            ]
+        ],
+        "hot dog": [
+            [
+                220.3,
+                219.95,
+                137.65,
+                125.83
+            ]
+        ]
+    },
+    "captions": [
+        "a close up of a child eating something",
+        "A girl sitting at a table taking a big bite of food",
+        "A girl in a black jacket eating a burrito.",
+        "The young girl in a jacket is biting a sandwich.",
+        "A young girl eating some sort of sandwich."
+    ],
+    "caption_label": "A girl sitting on a couch, taking a big bite of food",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "385861_vqa_tmpl_00",
+            "385861_vqa_tmpl_01",
+            "385861_vqa_tmpl_02",
+            "385861_vqa_tmpl_03",
+            "385861_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "385861_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is present in the picture?",
+            "options": [
+                "dining table",
+                "couch",
+                "chair",
+                "toilet"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "385861_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "toilet",
+                "dining table",
+                "chair",
+                "couch"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "385861_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is featured here?",
+            "options": [
+                "couch",
+                "dining table",
+                "chair",
+                "toilet"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "385861_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a chair in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "385861_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a couch in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "385861_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the girl biting while eating?",
+            "options": [
+                "couch",
+                "dining table",
+                "chair",
+                "toilet"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768109479,
+                "prompt_hash": "cbab1bb59bf3"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "385861_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "What item is the child consuming in the image?",
+            "options": [
+                "dining table",
+                "couch",
+                "chair",
+                "toilet"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768109479,
+                "prompt_hash": "cbab1bb59bf3"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "385861_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is the young girl eating on the table?",
+            "options": [
+                "toilet",
+                "dining table",
+                "chair",
+                "couch"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768109479,
+                "prompt_hash": "cbab1bb59bf3"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

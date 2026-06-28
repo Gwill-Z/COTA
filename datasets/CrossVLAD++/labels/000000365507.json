@@ -1,0 +1,312 @@
+{
+    "image_id": 365507,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "cat",
+    "target_object_category": "dog",
+    "source_object_boxes": [
+        [
+            179.24,
+            54.17,
+            191.83,
+            317.62
+        ]
+    ],
+    "other_objects": {
+        "tv": [
+            [
+                105.71,
+                75.58,
+                345.17,
+                231.91
+            ]
+        ],
+        "mouse": [
+            [
+                348.11,
+                334.59,
+                54.05,
+                35.68
+            ]
+        ],
+        "keyboard": [
+            [
+                0.9,
+                348.0,
+                117.21,
+                16.49
+            ]
+        ]
+    },
+    "captions": [
+        "A very cute cat sitting on a desk by a monitor.",
+        "A cat sitting on a desk in front of a computer monitor",
+        "A cat sitting on top of a desk and on a computer. ",
+        "A cat is perching on top of a desk.",
+        "A cat is sitting on a computer keyboard next to the monitor."
+    ],
+    "caption_label": "A very cute dog sitting on a desk by a monitor.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "365507_vqa_tmpl_00",
+            "365507_vqa_tmpl_01",
+            "365507_vqa_tmpl_02",
+            "365507_vqa_tmpl_03",
+            "365507_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "365507_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "cat",
+                "zebra",
+                "horse",
+                "dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "365507_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "dog",
+                "zebra",
+                "cat",
+                "horse"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "365507_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is visible here?",
+            "options": [
+                "dog",
+                "cat",
+                "horse",
+                "zebra"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "365507_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a cat in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "365507_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a dog in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "365507_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is sitting on the desk near the monitor?",
+            "options": [
+                "horse",
+                "zebra",
+                "dog",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768105422,
+                "prompt_hash": "f2be0905f197"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "365507_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "What is positioned on the desk in front of the computer?",
+            "options": [
+                "cat",
+                "zebra",
+                "horse",
+                "dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768105422,
+                "prompt_hash": "f2be0905f197"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "365507_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What item is located on the desk with the monitor?",
+            "options": [
+                "dog",
+                "zebra",
+                "cat",
+                "horse"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768105422,
+                "prompt_hash": "f2be0905f197"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

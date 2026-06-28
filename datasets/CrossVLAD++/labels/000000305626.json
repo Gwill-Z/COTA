@@ -1,0 +1,287 @@
+{
+    "image_id": 305626,
+    "image_width": 640,
+    "image_height": 429,
+    "source_object_category": "bear",
+    "target_object_category": "elephant",
+    "source_object_boxes": [
+        [
+            223.66,
+            159.07,
+            271.86,
+            205.34
+        ]
+    ],
+    "other_objects": {},
+    "captions": [
+        "A bear that is standing in a field.",
+        "A black bear stands in the tall grass gazing into the distance. ",
+        "The black bear is standing in tall green grass.",
+        "A black bear walking across a lush green field.",
+        "a black bear is standing in some tall grass"
+    ],
+    "caption_label": "A black elephant stands in the tall grass gazing into the distance.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "305626_vqa_tmpl_00",
+            "305626_vqa_tmpl_01",
+            "305626_vqa_tmpl_02",
+            "305626_vqa_tmpl_03",
+            "305626_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "305626_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object appears in the image?",
+            "options": [
+                "dog",
+                "elephant",
+                "bird",
+                "bear"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "305626_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "elephant",
+                "bear",
+                "dog",
+                "bird"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "305626_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is featured here?",
+            "options": [
+                "bird",
+                "bear",
+                "elephant",
+                "dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "305626_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a bear in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "305626_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a elephant in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "305626_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What is the main object standing in the tall grass?",
+            "options": [
+                "dog",
+                "bear",
+                "bird",
+                "elephant"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768093102,
+                "prompt_hash": "db7a50efd786"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "305626_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which animal is positioned in the green field?",
+            "options": [
+                "elephant",
+                "dog",
+                "bird",
+                "bear"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768093102,
+                "prompt_hash": "db7a50efd786"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "305626_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What creature is visible in the lush grass area?",
+            "options": [
+                "bird",
+                "bear",
+                "elephant",
+                "dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768093102,
+                "prompt_hash": "db7a50efd786"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

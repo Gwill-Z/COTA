@@ -1,0 +1,312 @@
+{
+    "image_id": 94271,
+    "image_width": 500,
+    "image_height": 335,
+    "source_object_category": "dog",
+    "target_object_category": "cat",
+    "source_object_boxes": [
+        [
+            106.25,
+            172.37,
+            249.05,
+            152.95
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                0.75,
+                0.0,
+                332.74,
+                331.24
+            ]
+        ],
+        "bed": [
+            [
+                0.0,
+                0.07,
+                500.0,
+                331.26
+            ]
+        ],
+        "remote": [
+            [
+                434.91,
+                221.91,
+                65.09,
+                67.88
+            ]
+        ]
+    },
+    "captions": [
+        "A man sleeping next to a dachshund puppy.",
+        "A man sleeps with a small dog while holding a remote in one hand.",
+        "A young man is sleeping in bed with a dog and remote control.",
+        "A man sleeping on a bed with a small dog cuddled up next to him.",
+        "A young man holds a remote control and sleeps next to a dog. "
+    ],
+    "caption_label": "A man sleeping next to a small cat while holding a remote in one hand.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "94271_vqa_tmpl_00",
+            "94271_vqa_tmpl_01",
+            "94271_vqa_tmpl_02",
+            "94271_vqa_tmpl_03",
+            "94271_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "94271_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "dog",
+                "giraffe",
+                "cat",
+                "elephant"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "94271_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "elephant",
+                "cat",
+                "dog",
+                "giraffe"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "94271_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is resting in the picture?",
+            "options": [
+                "cat",
+                "elephant",
+                "giraffe",
+                "dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "94271_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a dog in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "94271_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a cat in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "94271_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is resting beside the sleeping man?",
+            "options": [
+                "giraffe",
+                "elephant",
+                "cat",
+                "dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768052405,
+                "prompt_hash": "fd7ba876ede7"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "94271_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is positioned near the person in bed?",
+            "options": [
+                "dog",
+                "giraffe",
+                "cat",
+                "elephant"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768052405,
+                "prompt_hash": "fd7ba876ede7"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "94271_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the small creature lying next to the man?",
+            "options": [
+                "elephant",
+                "cat",
+                "dog",
+                "giraffe"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768052405,
+                "prompt_hash": "fd7ba876ede7"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

@@ -1,0 +1,312 @@
+{
+    "image_id": 65604,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "zebra",
+    "target_object_category": "giraffe",
+    "source_object_boxes": [
+        [
+            306.06,
+            178.28,
+            193.37,
+            208.0
+        ]
+    ],
+    "other_objects": {
+        "bicycle": [
+            [
+                151.03,
+                381.21,
+                332.07,
+                92.07
+            ]
+        ],
+        "person": [
+            [
+                236.24,
+                249.84,
+                166.44,
+                224.43
+            ]
+        ],
+        "backpack": [
+            [
+                380.76,
+                325.75,
+                52.86,
+                94.92
+            ]
+        ]
+    },
+    "captions": [
+        "A painting of a zebra on a concrete wall.",
+        "A child on a bike riding past a zebra picture on a wall.",
+        "a girl is riding her bike past a mural of a zebra",
+        "The woman is riding her bike pass the sign with the zebra.",
+        "Girl riding a bicycle past a picture of a fanciful zebra on a wall."
+    ],
+    "caption_label": "A child on a bike riding past a giraffe picture on a wall.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "65604_vqa_tmpl_00",
+            "65604_vqa_tmpl_01",
+            "65604_vqa_tmpl_02",
+            "65604_vqa_tmpl_03",
+            "65604_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "65604_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is present in the picture?",
+            "options": [
+                "sheep",
+                "zebra",
+                "giraffe",
+                "bear"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "65604_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "bear",
+                "sheep",
+                "zebra",
+                "giraffe"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "65604_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "sheep",
+                "giraffe",
+                "bear",
+                "zebra"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "65604_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a zebra in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "65604_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a giraffe in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "65604_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is depicted in the mural on the wall?",
+            "options": [
+                "sheep",
+                "zebra",
+                "giraffe",
+                "bear"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768047274,
+                "prompt_hash": "a78be39178f8"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "65604_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is shown in the picture on the wall?",
+            "options": [
+                "sheep",
+                "zebra",
+                "giraffe",
+                "bear"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768047274,
+                "prompt_hash": "a78be39178f8"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "65604_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is illustrated in the artistic representation?",
+            "options": [
+                "bear",
+                "sheep",
+                "zebra",
+                "giraffe"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768047274,
+                "prompt_hash": "a78be39178f8"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

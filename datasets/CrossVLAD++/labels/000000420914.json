@@ -1,0 +1,296 @@
+{
+    "image_id": 420914,
+    "image_width": 500,
+    "image_height": 375,
+    "source_object_category": "chair",
+    "target_object_category": "couch",
+    "source_object_boxes": [
+        [
+            228.85,
+            205.68,
+            259.37,
+            159.8
+        ]
+    ],
+    "other_objects": {
+        "dog": [
+            [
+                109.85,
+                52.15,
+                48.48,
+                103.78
+            ]
+        ]
+    },
+    "captions": [
+        "A long haired dog walking through the grass in the back yard.",
+        "A dog is sitting in a field of grass waiting for someone to occupy an empty chair.",
+        "A large dog sitting on top of a grass covered field.",
+        "A dog standing in the grass in front of a chair.",
+        "A beautiful white dog standing in a grassy yard by a chair."
+    ],
+    "caption_label": "A beautiful white dog standing in a grassy yard by a couch.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "420914_vqa_tmpl_00",
+            "420914_vqa_tmpl_01",
+            "420914_vqa_tmpl_02",
+            "420914_vqa_tmpl_03",
+            "420914_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "420914_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is present in the picture?",
+            "options": [
+                "couch",
+                "potted plant",
+                "toilet",
+                "chair"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "420914_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "toilet",
+                "chair",
+                "potted plant",
+                "couch"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "420914_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object appears in the image?",
+            "options": [
+                "potted plant",
+                "couch",
+                "chair",
+                "toilet"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "420914_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a chair in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "420914_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a couch in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "420914_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the dog standing near in the grassy yard?",
+            "options": [
+                "potted plant",
+                "chair",
+                "couch",
+                "toilet"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768633068,
+                "prompt_hash": "94a78c09e6ed"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "420914_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "What item is located by the dog in the field of grass?",
+            "options": [
+                "couch",
+                "potted plant",
+                "toilet",
+                "chair"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768633068,
+                "prompt_hash": "94a78c09e6ed"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "420914_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is present in the grassy area near the dog?",
+            "options": [
+                "toilet",
+                "chair",
+                "potted plant",
+                "couch"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768633068,
+                "prompt_hash": "94a78c09e6ed"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

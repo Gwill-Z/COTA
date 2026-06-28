@@ -1,0 +1,312 @@
+{
+    "image_id": 422778,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "chair",
+    "target_object_category": "couch",
+    "source_object_boxes": [
+        [
+            0.34,
+            57.87,
+            263.94,
+            197.82
+        ]
+    ],
+    "other_objects": {
+        "dining table": [
+            [
+                2.25,
+                0.0,
+                637.75,
+                474.31
+            ]
+        ],
+        "person": [
+            [
+                148.62,
+                0.13,
+                152.46,
+                164.4
+            ]
+        ],
+        "pizza": [
+            [
+                218.97,
+                110.02,
+                338.69,
+                249.17
+            ]
+        ]
+    },
+    "captions": [
+        "a hand a white plate with a square pizza",
+        "A pizza sitting on top of a plate on a wooden table.",
+        "A plate with four pieces of flat bread,",
+        "A homemade pizza cut into four squares in a plate.",
+        "Four slices of square pizza on the plate. "
+    ],
+    "caption_label": "A pizza sitting on top of a plate on a wooden couch.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "422778_vqa_tmpl_00",
+            "422778_vqa_tmpl_01",
+            "422778_vqa_tmpl_02",
+            "422778_vqa_tmpl_03",
+            "422778_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "422778_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "couch",
+                "chair",
+                "bed",
+                "potted plant"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "422778_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "chair",
+                "couch",
+                "potted plant",
+                "bed"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "422778_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is resting in the picture?",
+            "options": [
+                "bed",
+                "couch",
+                "potted plant",
+                "chair"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "422778_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a chair in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "422778_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a couch in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "422778_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is positioned on the wooden surface in the image?",
+            "options": [
+                "potted plant",
+                "bed",
+                "couch",
+                "chair"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768117580,
+                "prompt_hash": "4041b203570e"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "422778_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is placed on top of the plate according to the scene?",
+            "options": [
+                "couch",
+                "chair",
+                "bed",
+                "potted plant"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768117580,
+                "prompt_hash": "4041b203570e"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "422778_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the main object visible on the table in the picture?",
+            "options": [
+                "chair",
+                "couch",
+                "potted plant",
+                "bed"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768117580,
+                "prompt_hash": "4041b203570e"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

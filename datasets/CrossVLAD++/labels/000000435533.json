@@ -1,0 +1,296 @@
+{
+    "image_id": 435533,
+    "image_width": 640,
+    "image_height": 478,
+    "source_object_category": "toilet",
+    "target_object_category": "chair",
+    "source_object_boxes": [
+        [
+            171.26,
+            0.0,
+            231.6,
+            288.38
+        ]
+    ],
+    "other_objects": {
+        "sink": [
+            [
+                404.75,
+                78.22,
+                233.41,
+                392.33
+            ]
+        ]
+    },
+    "captions": [
+        "A bathroom toilet with yellow liquid inside and a dirty tub.",
+        "A white toilet with urine inside of it and smudges of shit.",
+        "A dirty bathroom with bath tub and a toilet basin",
+        "A bathroom with a table, toilet and tub.",
+        "an image of a bathroom scene with toilet and tub"
+    ],
+    "caption_label": "A bathroom with a table, chair and tub.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "435533_vqa_tmpl_00",
+            "435533_vqa_tmpl_01",
+            "435533_vqa_tmpl_02",
+            "435533_vqa_tmpl_03",
+            "435533_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "435533_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is resting in the picture?",
+            "options": [
+                "toilet",
+                "couch",
+                "chair",
+                "bed"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "435533_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "toilet",
+                "chair",
+                "bed",
+                "couch"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "435533_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is visible here?",
+            "options": [
+                "bed",
+                "toilet",
+                "couch",
+                "chair"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "435533_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a toilet in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "435533_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a chair in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "435533_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is located near the bath tub in this scene?",
+            "options": [
+                "couch",
+                "bed",
+                "toilet",
+                "chair"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768120588,
+                "prompt_hash": "c3a3a9ed6c6a"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "435533_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "What is the main fixture visible in the bathroom setting?",
+            "options": [
+                "toilet",
+                "couch",
+                "chair",
+                "bed"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768120588,
+                "prompt_hash": "c3a3a9ed6c6a"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "435533_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object holds the yellow liquid near the tub?",
+            "options": [
+                "couch",
+                "bed",
+                "toilet",
+                "chair"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768645826,
+                "prompt_hash": "c3a3a9ed6c6a"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

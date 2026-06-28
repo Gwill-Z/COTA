@@ -1,0 +1,296 @@
+{
+    "image_id": 354729,
+    "image_width": 500,
+    "image_height": 352,
+    "source_object_category": "dog",
+    "target_object_category": "cat",
+    "source_object_boxes": [
+        [
+            115.2,
+            26.8,
+            141.51,
+            325.2
+        ]
+    ],
+    "other_objects": {
+        "frisbee": [
+            [
+                133.61,
+                53.64,
+                114.49,
+                53.62
+            ]
+        ]
+    },
+    "captions": [
+        "A beige colored dog jumps to catch a frisbee.",
+        "A dog with a Frisbee in its mouth is running toward the camera.",
+        "A dog is carrying a frisbee in his mouth",
+        "there is a dog in the field playing with a frisbee",
+        "A dog catching a frisbee in the air. "
+    ],
+    "caption_label": "A beige colored cat jumps to catch a frisbee.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "354729_vqa_tmpl_00",
+            "354729_vqa_tmpl_01",
+            "354729_vqa_tmpl_02",
+            "354729_vqa_tmpl_03",
+            "354729_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "354729_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is visible here?",
+            "options": [
+                "dog",
+                "zebra",
+                "giraffe",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "354729_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "zebra",
+                "giraffe",
+                "cat",
+                "dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "354729_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "giraffe",
+                "dog",
+                "zebra",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "354729_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a dog in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "354729_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a cat in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "354729_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the animal holding while jumping?",
+            "options": [
+                "dog",
+                "zebra",
+                "cat",
+                "giraffe"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768102431,
+                "prompt_hash": "d8eb8213c6f4"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "354729_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is the creature carrying in its mouth?",
+            "options": [
+                "dog",
+                "zebra",
+                "giraffe",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768102431,
+                "prompt_hash": "d8eb8213c6f4"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "354729_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is the pet interacting with in the air?",
+            "options": [
+                "zebra",
+                "giraffe",
+                "cat",
+                "dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768102431,
+                "prompt_hash": "d8eb8213c6f4"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

@@ -1,0 +1,287 @@
+{
+    "image_id": 271046,
+    "image_width": 418,
+    "image_height": 640,
+    "source_object_category": "giraffe",
+    "target_object_category": "zebra",
+    "source_object_boxes": [
+        [
+            69.03,
+            101.03,
+            129.44,
+            473.17
+        ]
+    ],
+    "other_objects": {},
+    "captions": [
+        "A giraffe stands tall beside a tree in a barren area.",
+        "A giraffe eating some leaves off of a tree.",
+        "An animal that is walking around a tree.",
+        "A tall giraffe stands next to a lone tree in a dry area.",
+        "A giraffe walking past a tree on a dirt landscape."
+    ],
+    "caption_label": "A zebra stands tall beside a tree in a barren area.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "271046_vqa_tmpl_00",
+            "271046_vqa_tmpl_01",
+            "271046_vqa_tmpl_02",
+            "271046_vqa_tmpl_03",
+            "271046_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "271046_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is resting in the picture?",
+            "options": [
+                "horse",
+                "sheep",
+                "zebra",
+                "giraffe"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "271046_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "giraffe",
+                "zebra",
+                "horse",
+                "sheep"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "271046_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is visible here?",
+            "options": [
+                "giraffe",
+                "sheep",
+                "zebra",
+                "horse"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "271046_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a giraffe in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "271046_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a zebra in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "271046_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What tall animal is standing next to a lone tree in a dry area?",
+            "options": [
+                "sheep",
+                "giraffe",
+                "horse",
+                "zebra"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768085585,
+                "prompt_hash": "ec862f2bc9bd"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "271046_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which animal is eating leaves off of a tree in the image?",
+            "options": [
+                "sheep",
+                "zebra",
+                "giraffe",
+                "horse"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768085585,
+                "prompt_hash": "ec862f2bc9bd"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "271046_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What creature is walking around a tree on a dirt landscape?",
+            "options": [
+                "sheep",
+                "zebra",
+                "horse",
+                "giraffe"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768085585,
+                "prompt_hash": "ec862f2bc9bd"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

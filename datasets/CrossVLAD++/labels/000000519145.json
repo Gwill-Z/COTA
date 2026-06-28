@@ -1,0 +1,304 @@
+{
+    "image_id": 519145,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "motorcycle",
+    "target_object_category": "bicycle",
+    "source_object_boxes": [
+        [
+            212.27,
+            284.68,
+            282.19,
+            161.06
+        ]
+    ],
+    "other_objects": {
+        "car": [
+            [
+                509.94,
+                246.54,
+                130.06,
+                76.38
+            ]
+        ],
+        "airplane": [
+            [
+                0.0,
+                114.05,
+                539.46,
+                221.63
+            ]
+        ]
+    },
+    "captions": [
+        "A Navy helicopter with its rotors folded parked in a hangar next to a yellow car and a motorcylce",
+        "Helicopter and motorcycle situated next to each other in hanger.",
+        "A motorcycle that is sitting near a helicopter.",
+        "A motorcycle parked in front of a helicopter next to a car.",
+        "A motorcycle sitting next to a helicopter and car."
+    ],
+    "caption_label": "A bicycle parked in front of a helicopter next to a car.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "519145_vqa_tmpl_00",
+            "519145_vqa_tmpl_01",
+            "519145_vqa_tmpl_02",
+            "519145_vqa_tmpl_03",
+            "519145_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "519145_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is present in the picture?",
+            "options": [
+                "motorcycle",
+                "bicycle",
+                "bus",
+                "airplane"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "519145_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is featured here?",
+            "options": [
+                "bicycle",
+                "airplane",
+                "motorcycle",
+                "bus"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "519145_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "bus",
+                "bicycle",
+                "airplane",
+                "motorcycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "519145_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a motorcycle in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "519145_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a bicycle in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "519145_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is near the helicopter in the hangar?",
+            "options": [
+                "motorcycle",
+                "bicycle",
+                "airplane",
+                "bus"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768136194,
+                "prompt_hash": "8006fefd2ece"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "519145_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is positioned beside the helicopter?",
+            "options": [
+                "motorcycle",
+                "bicycle",
+                "bus",
+                "airplane"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768136194,
+                "prompt_hash": "8006fefd2ece"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "519145_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is located adjacent to the helicopter?",
+            "options": [
+                "bicycle",
+                "airplane",
+                "motorcycle",
+                "bus"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768136194,
+                "prompt_hash": "8006fefd2ece"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

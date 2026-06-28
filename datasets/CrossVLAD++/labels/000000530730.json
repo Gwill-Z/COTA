@@ -1,0 +1,312 @@
+{
+    "image_id": 530730,
+    "image_width": 500,
+    "image_height": 450,
+    "source_object_category": "cat",
+    "target_object_category": "dog",
+    "source_object_boxes": [
+        [
+            175.17,
+            29.29,
+            275.84,
+            338.26
+        ]
+    ],
+    "other_objects": {
+        "bed": [
+            [
+                10.07,
+                226.7,
+                489.26,
+                223.3
+            ]
+        ],
+        "laptop": [
+            [
+                151.72,
+                289.53,
+                307.22,
+                146.08
+            ]
+        ],
+        "keyboard": [
+            [
+                0.0,
+                245.98,
+                108.2,
+                150.68
+            ]
+        ]
+    },
+    "captions": [
+        "A cat is sitting on top of a closed white lap top.",
+        "A calico cat sitting on a closed laptop on a bed.",
+        "A cat sitting on top of a note pad on a table.",
+        "A cat is standing right on an electronic device. ",
+        "A striped cat sitting on a laptop computer "
+    ],
+    "caption_label": "A dog is sitting on top of a closed white laptop.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "530730_vqa_tmpl_00",
+            "530730_vqa_tmpl_01",
+            "530730_vqa_tmpl_02",
+            "530730_vqa_tmpl_03",
+            "530730_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "530730_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "giraffe",
+                "zebra",
+                "dog",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "530730_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is visible here?",
+            "options": [
+                "cat",
+                "zebra",
+                "giraffe",
+                "dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "530730_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is resting in the picture?",
+            "options": [
+                "cat",
+                "dog",
+                "zebra",
+                "giraffe"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "530730_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a cat in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "530730_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a dog in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "530730_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is resting on the closed laptop in the image?",
+            "options": [
+                "cat",
+                "dog",
+                "giraffe",
+                "zebra"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768138413,
+                "prompt_hash": "33f211135a5a"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "530730_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is positioned on top of the white laptop?",
+            "options": [
+                "giraffe",
+                "zebra",
+                "cat",
+                "dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768138413,
+                "prompt_hash": "33f211135a5a"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "530730_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is located on the surface of the electronic device?",
+            "options": [
+                "giraffe",
+                "dog",
+                "zebra",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768138413,
+                "prompt_hash": "33f211135a5a"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

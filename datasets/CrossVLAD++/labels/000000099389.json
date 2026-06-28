@@ -1,0 +1,287 @@
+{
+    "image_id": 99389,
+    "image_width": 640,
+    "image_height": 533,
+    "source_object_category": "motorcycle",
+    "target_object_category": "bicycle",
+    "source_object_boxes": [
+        [
+            75.46,
+            286.56,
+            317.4,
+            229.97
+        ]
+    ],
+    "other_objects": {},
+    "captions": [
+        "A motorcycle parked in front of a graffiti covered building.",
+        "The sport motorcycle sits in front of the graffiti filled wall.",
+        "Motorcycle parked in front of a building with graffiti on it. ",
+        "A motorcycle parked outside a building with graffiti. ",
+        "a motorcycle parked next to a building with graffiti "
+    ],
+    "caption_label": "A bicycle parked in front of a graffiti covered building.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "99389_vqa_tmpl_00",
+            "99389_vqa_tmpl_01",
+            "99389_vqa_tmpl_02",
+            "99389_vqa_tmpl_03",
+            "99389_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "99389_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "motorcycle",
+                "bicycle",
+                "bus",
+                "car"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "99389_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is visible here?",
+            "options": [
+                "bicycle",
+                "car",
+                "bus",
+                "motorcycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "99389_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "car",
+                "bus",
+                "motorcycle",
+                "bicycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "99389_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a motorcycle in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "99389_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a bicycle in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "99389_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is parked in front of the graffiti-covered building?",
+            "options": [
+                "motorcycle",
+                "bicycle",
+                "bus",
+                "car"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768052993,
+                "prompt_hash": "0918c05a2312"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "99389_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is positioned beside the graffiti-filled wall?",
+            "options": [
+                "motorcycle",
+                "bicycle",
+                "car",
+                "bus"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768052993,
+                "prompt_hash": "0918c05a2312"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "99389_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is located outside the building with graffiti on it?",
+            "options": [
+                "bicycle",
+                "bus",
+                "motorcycle",
+                "car"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768052993,
+                "prompt_hash": "0918c05a2312"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

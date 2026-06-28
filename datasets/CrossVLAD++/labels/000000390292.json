@@ -1,0 +1,312 @@
+{
+    "image_id": 390292,
+    "image_width": 480,
+    "image_height": 640,
+    "source_object_category": "chair",
+    "target_object_category": "couch",
+    "source_object_boxes": [
+        [
+            85.13,
+            252.48,
+            330.21,
+            255.46
+        ]
+    ],
+    "other_objects": {
+        "cell phone": [
+            [
+                197.87,
+                471.74,
+                39.03,
+                27.27
+            ]
+        ],
+        "person": [
+            [
+                40.4,
+                283.73,
+                404.04,
+                348.84
+            ]
+        ],
+        "handbag": [
+            [
+                93.78,
+                512.09,
+                61.49,
+                127.91
+            ]
+        ]
+    },
+    "captions": [
+        "A woman sitting in a chair beneath a sign saying not to sit there.",
+        "A young woman is sitting in a chair on her cell phone.",
+        "A woman using a smart phone while sitting down.",
+        "A girl taking a self portrait as she sits in a place marked \"Do Not Sit Here.\"",
+        "A girl is messing with her cellphone in a chair"
+    ],
+    "caption_label": "A woman sitting on a couch beneath a sign saying not to sit there, using her cellphone.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "390292_vqa_tmpl_00",
+            "390292_vqa_tmpl_01",
+            "390292_vqa_tmpl_02",
+            "390292_vqa_tmpl_03",
+            "390292_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "390292_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "toilet",
+                "couch",
+                "dining table",
+                "chair"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "390292_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "dining table",
+                "chair",
+                "toilet",
+                "couch"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "390292_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "chair",
+                "couch",
+                "toilet",
+                "dining table"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "390292_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a chair in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "390292_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a couch in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "390292_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the woman sitting on in the first image?",
+            "options": [
+                "toilet",
+                "dining table",
+                "couch",
+                "chair"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768110545,
+                "prompt_hash": "a20bfa17c225"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "390292_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "What object is marked with a sign near the person sitting?",
+            "options": [
+                "toilet",
+                "dining table",
+                "couch",
+                "chair"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768110545,
+                "prompt_hash": "a20bfa17c225"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "390292_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What object is the woman sitting on while using her phone?",
+            "options": [
+                "chair",
+                "dining table",
+                "toilet",
+                "couch"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768110545,
+                "prompt_hash": "a20bfa17c225"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

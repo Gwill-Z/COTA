@@ -1,0 +1,296 @@
+{
+    "image_id": 244949,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "knife",
+    "target_object_category": "spoon",
+    "source_object_boxes": [
+        [
+            0.0,
+            122.52,
+            117.05,
+            321.07
+        ]
+    ],
+    "other_objects": {
+        "pizza": [
+            [
+                108.94,
+                53.93,
+                362.43,
+                371.06
+            ]
+        ]
+    },
+    "captions": [
+        "A half eaten pizza on top of a pan next to a role on a plate.",
+        "Two pieces of pizza on a plate with a small servor.",
+        "some pizza on a silver plate and a pizza cutter ",
+        "Pizza with green vegetables sitting on a serving dish. ",
+        "A partially eaten pizza meal remains on a table. "
+    ],
+    "caption_label": "A half eaten pizza on top of a pan next to a spoon on a plate.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "244949_vqa_tmpl_00",
+            "244949_vqa_tmpl_01",
+            "244949_vqa_tmpl_02",
+            "244949_vqa_tmpl_03",
+            "244949_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "244949_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is resting in the picture?",
+            "options": [
+                "cup",
+                "knife",
+                "fork",
+                "spoon"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "244949_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "spoon",
+                "fork",
+                "cup",
+                "knife"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "244949_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is featured here?",
+            "options": [
+                "cup",
+                "knife",
+                "spoon",
+                "fork"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "244949_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a knife in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "244949_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a spoon in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "244949_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is on the serving dish with green vegetables?",
+            "options": [
+                "fork",
+                "knife",
+                "cup",
+                "spoon"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768080367,
+                "prompt_hash": "df30be20a576"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "244949_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "What item is resting on the plate with the pizza?",
+            "options": [
+                "spoon",
+                "fork",
+                "cup",
+                "knife"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768080367,
+                "prompt_hash": "df30be20a576"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "244949_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is present alongside the pizza on the table?",
+            "options": [
+                "spoon",
+                "cup",
+                "knife",
+                "fork"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768080367,
+                "prompt_hash": "df30be20a576"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

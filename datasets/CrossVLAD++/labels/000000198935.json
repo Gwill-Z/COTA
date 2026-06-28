@@ -1,0 +1,304 @@
+{
+    "image_id": 198935,
+    "image_width": 640,
+    "image_height": 614,
+    "source_object_category": "dog",
+    "target_object_category": "cat",
+    "source_object_boxes": [
+        [
+            266.85,
+            289.21,
+            347.15,
+            318.73
+        ]
+    ],
+    "other_objects": {
+        "fire hydrant": [
+            [
+                231.28,
+                110.3,
+                141.8,
+                362.06
+            ]
+        ],
+        "person": [
+            [
+                0.37,
+                91.07,
+                40.96,
+                241.74
+            ]
+        ]
+    },
+    "captions": [
+        "A dog sits on grass next to a fire hydrant while a person holds a leash and a bag filled with dog poop",
+        "Black and white dog sitting next to fire hydrant in urban neighborhood.",
+        "A dog and a fire hydrant on a street.",
+        "The dog is standing next to the yellow fire hydrant. ",
+        "A black and white dog sitting next to a yellow fire hydrant."
+    ],
+    "caption_label": "A black and white cat sitting next to a yellow fire hydrant.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "198935_vqa_tmpl_00",
+            "198935_vqa_tmpl_01",
+            "198935_vqa_tmpl_02",
+            "198935_vqa_tmpl_03",
+            "198935_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "198935_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is resting in the picture?",
+            "options": [
+                "cat",
+                "dog",
+                "sheep",
+                "zebra"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "198935_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "sheep",
+                "dog",
+                "zebra",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "198935_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object appears in the image?",
+            "options": [
+                "dog",
+                "cat",
+                "zebra",
+                "sheep"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "198935_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a dog in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "198935_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a cat in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "198935_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is sitting next to the fire hydrant on the street?",
+            "options": [
+                "zebra",
+                "dog",
+                "sheep",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768072316,
+                "prompt_hash": "a2be11f36687"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "198935_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is positioned beside the yellow fire hydrant?",
+            "options": [
+                "cat",
+                "dog",
+                "sheep",
+                "zebra"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768072316,
+                "prompt_hash": "a2be11f36687"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "198935_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is located near the fire hydrant in the urban area?",
+            "options": [
+                "sheep",
+                "dog",
+                "zebra",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768072316,
+                "prompt_hash": "a2be11f36687"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

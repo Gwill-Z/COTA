@@ -1,0 +1,304 @@
+{
+    "image_id": 372794,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "car",
+    "target_object_category": "bus",
+    "source_object_boxes": [
+        [
+            2.06,
+            297.29,
+            253.94,
+            151.74
+        ]
+    ],
+    "other_objects": {
+        "train": [
+            [
+                46.38,
+                119.73,
+                563.06,
+                262.11
+            ]
+        ],
+        "stop sign": [
+            [
+                382.41,
+                369.65,
+                20.96,
+                30.78
+            ]
+        ]
+    },
+    "captions": [
+        "A yellow and green train pulling out of a tunnel next to a red car.",
+        "A freight train coming out of a train station.",
+        "A car drives past a train that is coming out of a tunnel.",
+        "A yellow and black train car on the tracks, but partially inside a building.",
+        "A train engine is halfway in and halfway out of the warehouse."
+    ],
+    "caption_label": "A yellow and green train pulling out of a tunnel next to a red bus.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "372794_vqa_tmpl_00",
+            "372794_vqa_tmpl_01",
+            "372794_vqa_tmpl_02",
+            "372794_vqa_tmpl_03",
+            "372794_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "372794_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "car",
+                "motorcycle",
+                "train",
+                "bus"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "372794_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is present in the picture?",
+            "options": [
+                "motorcycle",
+                "bus",
+                "car",
+                "train"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "372794_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "train",
+                "motorcycle",
+                "car",
+                "bus"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "372794_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a car in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "372794_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a bus in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "372794_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is partially visible inside the building on the tracks?",
+            "options": [
+                "motorcycle",
+                "train",
+                "bus",
+                "car"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768106742,
+                "prompt_hash": "4ee78504d298"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "372794_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is positioned beside the train exiting the tunnel?",
+            "options": [
+                "car",
+                "motorcycle",
+                "train",
+                "bus"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768106742,
+                "prompt_hash": "4ee78504d298"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "372794_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is shown alongside the train engine at the warehouse entrance?",
+            "options": [
+                "motorcycle",
+                "bus",
+                "car",
+                "train"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768106742,
+                "prompt_hash": "4ee78504d298"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

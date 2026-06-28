@@ -1,0 +1,287 @@
+{
+    "image_id": 295553,
+    "image_width": 427,
+    "image_height": 640,
+    "source_object_category": "banana",
+    "target_object_category": "apple",
+    "source_object_boxes": [
+        [
+            59.57,
+            214.1,
+            357.45,
+            309.79
+        ]
+    ],
+    "other_objects": {},
+    "captions": [
+        "A tree filled with lots of unripe bananas.",
+        "On a clear day, a view of a flower in the midst of dying. ",
+        "A bunch of bananas are still on the tree.",
+        "There is a bunch of bananas left on that tree. ",
+        "View of bananas freshly growing on the banana tree"
+    ],
+    "caption_label": "A tree filled with lots of unripe apples.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "295553_vqa_tmpl_00",
+            "295553_vqa_tmpl_01",
+            "295553_vqa_tmpl_02",
+            "295553_vqa_tmpl_03",
+            "295553_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "295553_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "banana",
+                "apple",
+                "cake",
+                "carrot"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "295553_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "carrot",
+                "banana",
+                "cake",
+                "apple"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "295553_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is resting in the picture?",
+            "options": [
+                "cake",
+                "banana",
+                "carrot",
+                "apple"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "295553_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a banana in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "295553_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a apple in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "295553_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is hanging from the tree in the image?",
+            "options": [
+                "carrot",
+                "cake",
+                "apple",
+                "banana"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768091461,
+                "prompt_hash": "40bb42d19dfa"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "295553_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "What is visible on the tree in the photograph?",
+            "options": [
+                "banana",
+                "apple",
+                "cake",
+                "carrot"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768091461,
+                "prompt_hash": "40bb42d19dfa"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "295553_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What object is still attached to the tree in the image?",
+            "options": [
+                "carrot",
+                "banana",
+                "cake",
+                "apple"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768091461,
+                "prompt_hash": "40bb42d19dfa"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

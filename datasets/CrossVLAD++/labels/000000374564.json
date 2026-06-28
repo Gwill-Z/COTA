@@ -1,0 +1,296 @@
+{
+    "image_id": 374564,
+    "image_width": 640,
+    "image_height": 427,
+    "source_object_category": "dog",
+    "target_object_category": "cat",
+    "source_object_boxes": [
+        [
+            260.51,
+            100.06,
+            273.46,
+            320.04
+        ]
+    ],
+    "other_objects": {
+        "bird": [
+            [
+                196.51,
+                174.47,
+                241.51,
+                252.53
+            ]
+        ]
+    },
+    "captions": [
+        "a dog carrying a bird in its mouth",
+        "A brown dog holding a duck in it's mouth.",
+        "a big dog carries a dead bird in its mouth ",
+        "A dog that is in the grass holding a bird.",
+        "A dog is carrying a bird in its mouth."
+    ],
+    "caption_label": "A cat carrying a bird in its mouth",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "374564_vqa_tmpl_00",
+            "374564_vqa_tmpl_01",
+            "374564_vqa_tmpl_02",
+            "374564_vqa_tmpl_03",
+            "374564_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "374564_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object appears in the image?",
+            "options": [
+                "cat",
+                "dog",
+                "sheep",
+                "bird"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "374564_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "cat",
+                "bird",
+                "sheep",
+                "dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "374564_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "cat",
+                "dog",
+                "bird",
+                "sheep"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "374564_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a dog in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "374564_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a cat in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "374564_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the animal holding in its mouth?",
+            "options": [
+                "bird",
+                "dog",
+                "sheep",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768107225,
+                "prompt_hash": "850aec1d8c7e"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "374564_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which thing is the creature carrying in its mouth?",
+            "options": [
+                "sheep",
+                "dog",
+                "bird",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768107225,
+                "prompt_hash": "850aec1d8c7e"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "374564_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What item is the animal transporting in its mouth?",
+            "options": [
+                "cat",
+                "bird",
+                "sheep",
+                "dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768107225,
+                "prompt_hash": "850aec1d8c7e"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

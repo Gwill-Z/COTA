@@ -1,0 +1,287 @@
+{
+    "image_id": 262092,
+    "image_width": 401,
+    "image_height": 288,
+    "source_object_category": "zebra",
+    "target_object_category": "giraffe",
+    "source_object_boxes": [
+        [
+            34.79,
+            63.85,
+            257.72,
+            202.31
+        ]
+    ],
+    "other_objects": {},
+    "captions": [
+        "A single zebra that is bent over eating grass.",
+        "A zebra is grazing on the grass in front of a fence",
+        "Zebra eating grass in a field caged in silver fence.",
+        "a zebra is grazing on some grass ",
+        "A very pretty zebra grazing in the grass."
+    ],
+    "caption_label": "A single giraffe that is bent over eating grass.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "262092_vqa_tmpl_00",
+            "262092_vqa_tmpl_01",
+            "262092_vqa_tmpl_02",
+            "262092_vqa_tmpl_03",
+            "262092_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "262092_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "giraffe",
+                "zebra",
+                "bear",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "262092_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object appears in the image?",
+            "options": [
+                "zebra",
+                "cat",
+                "giraffe",
+                "bear"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "262092_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is featured here?",
+            "options": [
+                "zebra",
+                "cat",
+                "giraffe",
+                "bear"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "262092_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a zebra in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "262092_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a giraffe in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "262092_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is eating grass in the field?",
+            "options": [
+                "giraffe",
+                "cat",
+                "bear",
+                "zebra"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768083923,
+                "prompt_hash": "0dfdb5aae9b2"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "262092_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which object is grazing on the grass?",
+            "options": [
+                "bear",
+                "zebra",
+                "cat",
+                "giraffe"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768083923,
+                "prompt_hash": "0dfdb5aae9b2"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "262092_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What object is bent over while eating grass?",
+            "options": [
+                "zebra",
+                "cat",
+                "giraffe",
+                "bear"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768083923,
+                "prompt_hash": "0dfdb5aae9b2"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

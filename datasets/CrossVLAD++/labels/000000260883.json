@@ -1,0 +1,287 @@
+{
+    "image_id": 260883,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "giraffe",
+    "target_object_category": "zebra",
+    "source_object_boxes": [
+        [
+            166.4,
+            91.96,
+            305.12,
+            320.28
+        ]
+    ],
+    "other_objects": {},
+    "captions": [
+        "A giraffe stand alone in a zoo during the day. ",
+        "A giraffe standing next to a very large rock.",
+        "A lone giraffe standing with a pile of dirt in the foreground",
+        "A giraffe is standing next to some trees.",
+        "A giraffe stands with his head above a tall rock; some green trees are in the background."
+    ],
+    "caption_label": "A zebra stands alone next to a large rock with its head held high, trees and a pile of dirt in the foreground.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "260883_vqa_tmpl_00",
+            "260883_vqa_tmpl_01",
+            "260883_vqa_tmpl_02",
+            "260883_vqa_tmpl_03",
+            "260883_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "260883_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is resting in the picture?",
+            "options": [
+                "zebra",
+                "dog",
+                "cow",
+                "giraffe"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "260883_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "dog",
+                "zebra",
+                "cow",
+                "giraffe"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "260883_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object appears in the image?",
+            "options": [
+                "zebra",
+                "cow",
+                "giraffe",
+                "dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "260883_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a giraffe in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "260883_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a zebra in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "260883_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is positioned beside a massive stone in the scene?",
+            "options": [
+                "dog",
+                "giraffe",
+                "cow",
+                "zebra"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768083660,
+                "prompt_hash": "29acbba73f71"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "260883_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which thing is standing near a cluster of trees visible in the background?",
+            "options": [
+                "zebra",
+                "dog",
+                "cow",
+                "giraffe"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768083660,
+                "prompt_hash": "29acbba73f71"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "260883_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What item is located in front of a mound of soil in the foreground?",
+            "options": [
+                "dog",
+                "zebra",
+                "cow",
+                "giraffe"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768083660,
+                "prompt_hash": "29acbba73f71"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

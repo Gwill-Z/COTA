@@ -1,0 +1,287 @@
+{
+    "image_id": 183306,
+    "image_width": 640,
+    "image_height": 429,
+    "source_object_category": "airplane",
+    "target_object_category": "bus",
+    "source_object_boxes": [
+        [
+            134.35,
+            122.25,
+            427.03,
+            112.62
+        ]
+    ],
+    "other_objects": {},
+    "captions": [
+        "A United jet liner flying through the air.",
+        "a large blue and white airplane in the sky",
+        "An airplane is flying in a blue sky.",
+        "Blue and white propeller airplane flying through the sky. ",
+        "A airplane that is flying in the sky."
+    ],
+    "caption_label": "A large blue and white bus moving on the road.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "183306_vqa_tmpl_00",
+            "183306_vqa_tmpl_01",
+            "183306_vqa_tmpl_02",
+            "183306_vqa_tmpl_03",
+            "183306_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "183306_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "bus",
+                "airplane",
+                "boat",
+                "motorcycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "183306_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is visible here?",
+            "options": [
+                "airplane",
+                "bus",
+                "motorcycle",
+                "boat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "183306_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "boat",
+                "airplane",
+                "bus",
+                "motorcycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "183306_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a airplane in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "183306_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a bus in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "183306_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What is the main object in the blue sky?",
+            "options": [
+                "airplane",
+                "boat",
+                "bus",
+                "motorcycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768069319,
+                "prompt_hash": "e02ed8763d85"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "183306_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "What is the large blue and white object flying?",
+            "options": [
+                "boat",
+                "motorcycle",
+                "bus",
+                "airplane"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768069319,
+                "prompt_hash": "e02ed8763d85"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "183306_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the item visible in the sky?",
+            "options": [
+                "boat",
+                "airplane",
+                "bus",
+                "motorcycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768069319,
+                "prompt_hash": "e02ed8763d85"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

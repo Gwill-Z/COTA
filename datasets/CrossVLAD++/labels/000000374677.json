@@ -1,0 +1,287 @@
+{
+    "image_id": 374677,
+    "image_width": 360,
+    "image_height": 640,
+    "source_object_category": "vase",
+    "target_object_category": "scissors",
+    "source_object_boxes": [
+        [
+            126.56,
+            294.39,
+            151.01,
+            302.02
+        ]
+    ],
+    "other_objects": {},
+    "captions": [
+        "A  brown vase filled with two purple flowers.",
+        "Two purple flowers are in a brown vase.",
+        "An odd shaped flower vase with two flowers in it.",
+        "A display of a purple flower in a brown vase.",
+        "The vase is used to display purple flowers."
+    ],
+    "caption_label": "A pair of brown scissors holds together two purple flowers.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "374677_vqa_tmpl_00",
+            "374677_vqa_tmpl_01",
+            "374677_vqa_tmpl_02",
+            "374677_vqa_tmpl_03",
+            "374677_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "374677_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is present in the picture?",
+            "options": [
+                "book",
+                "clock",
+                "scissors",
+                "vase"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "374677_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object appears in the image?",
+            "options": [
+                "scissors",
+                "book",
+                "clock",
+                "vase"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "374677_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is visible here?",
+            "options": [
+                "clock",
+                "vase",
+                "book",
+                "scissors"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "374677_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a vase in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "374677_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a scissors in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "374677_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object holds the purple flowers in this scene?",
+            "options": [
+                "clock",
+                "scissors",
+                "vase",
+                "book"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768107256,
+                "prompt_hash": "6fe67758faeb"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "374677_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is displaying two purple blooms here?",
+            "options": [
+                "book",
+                "clock",
+                "scissors",
+                "vase"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768107256,
+                "prompt_hash": "6fe67758faeb"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "374677_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What container is used for the purple flowers shown?",
+            "options": [
+                "scissors",
+                "book",
+                "clock",
+                "vase"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768107256,
+                "prompt_hash": "6fe67758faeb"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

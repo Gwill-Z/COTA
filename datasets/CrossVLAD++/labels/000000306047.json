@@ -1,0 +1,312 @@
+{
+    "image_id": 306047,
+    "image_width": 375,
+    "image_height": 500,
+    "source_object_category": "cake",
+    "target_object_category": "apple",
+    "source_object_boxes": [
+        [
+            93.26,
+            117.98,
+            233.71,
+            171.91
+        ]
+    ],
+    "other_objects": {
+        "knife": [
+            [
+                61.86,
+                239.66,
+                313.14,
+                168.44
+            ]
+        ],
+        "bottle": [
+            [
+                202.6,
+                1.3,
+                90.91,
+                107.79
+            ]
+        ],
+        "oven": [
+            [
+                0.0,
+                8.7,
+                93.51,
+                223.38
+            ]
+        ]
+    },
+    "captions": [
+        "Half of the chocolate cake is gone. ",
+        "a cake sits on table and on a trey",
+        "Half of a chocolate cakes is on an oven grill.",
+        "a large knife lies on a plate containing half of a chocolate cake.",
+        "A cake sitting on top of a  plate with only half of it left."
+    ],
+    "caption_label": "A large knife lies on a plate containing half of an apple.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "306047_vqa_tmpl_00",
+            "306047_vqa_tmpl_01",
+            "306047_vqa_tmpl_02",
+            "306047_vqa_tmpl_03",
+            "306047_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "306047_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "apple",
+                "donut",
+                "cake",
+                "carrot"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "306047_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object appears in the image?",
+            "options": [
+                "carrot",
+                "cake",
+                "apple",
+                "donut"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "306047_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is resting in the picture?",
+            "options": [
+                "apple",
+                "carrot",
+                "cake",
+                "donut"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "306047_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a cake in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "306047_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a apple in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "306047_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is partially visible on the oven grill?",
+            "options": [
+                "apple",
+                "donut",
+                "carrot",
+                "cake"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768093164,
+                "prompt_hash": "db99dfbc6fec"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "306047_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is partially remaining on the plate?",
+            "options": [
+                "carrot",
+                "cake",
+                "donut",
+                "apple"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768093164,
+                "prompt_hash": "db99dfbc6fec"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "306047_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is positioned on top of the plate with half remaining?",
+            "options": [
+                "donut",
+                "carrot",
+                "apple",
+                "cake"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768093164,
+                "prompt_hash": "db99dfbc6fec"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

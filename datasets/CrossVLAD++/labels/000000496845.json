@@ -1,0 +1,296 @@
+{
+    "image_id": 496845,
+    "image_width": 640,
+    "image_height": 425,
+    "source_object_category": "boat",
+    "target_object_category": "train",
+    "source_object_boxes": [
+        [
+            12.42,
+            165.07,
+            307.52,
+            102.19
+        ]
+    ],
+    "other_objects": {
+        "truck": [
+            [
+                295.11,
+                149.94,
+                314.22,
+                136.58
+            ]
+        ]
+    },
+    "captions": [
+        "A truck that is pulling a boat behind it.",
+        "A green pickup truck is hauling a small boat. ",
+        "A pickup truck tows a motorboat behind it.",
+        "A motorboat hitched to a truck in the forest.",
+        "A pickup truck tows a boat along a wooded road."
+    ],
+    "caption_label": "A pickup truck hauls a small train model.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "496845_vqa_tmpl_00",
+            "496845_vqa_tmpl_01",
+            "496845_vqa_tmpl_02",
+            "496845_vqa_tmpl_03",
+            "496845_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "496845_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "boat",
+                "train",
+                "bicycle",
+                "airplane"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "496845_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is featured here?",
+            "options": [
+                "train",
+                "boat",
+                "bicycle",
+                "airplane"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "496845_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "airplane",
+                "boat",
+                "train",
+                "bicycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "496845_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a boat in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "496845_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a train in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "496845_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What is the vehicle pulling the watercraft behind it?",
+            "options": [
+                "airplane",
+                "train",
+                "bicycle",
+                "boat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768132043,
+                "prompt_hash": "47fff7d07e58"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "496845_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which object is being towed by the truck in the scene?",
+            "options": [
+                "boat",
+                "train",
+                "bicycle",
+                "airplane"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768132043,
+                "prompt_hash": "47fff7d07e58"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "496845_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the truck dragging along the road?",
+            "options": [
+                "train",
+                "boat",
+                "bicycle",
+                "airplane"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768132043,
+                "prompt_hash": "47fff7d07e58"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

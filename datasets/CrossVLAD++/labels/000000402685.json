@@ -1,0 +1,296 @@
+{
+    "image_id": 402685,
+    "image_width": 533,
+    "image_height": 640,
+    "source_object_category": "broccoli",
+    "target_object_category": "carrot",
+    "source_object_boxes": [
+        [
+            61.89,
+            126.04,
+            310.94,
+            425.66
+        ]
+    ],
+    "other_objects": {
+        "dining table": [
+            [
+                0.0,
+                0.0,
+                533.0,
+                632.83
+            ]
+        ]
+    },
+    "captions": [
+        "A plate with a piece chicken and some broccoli",
+        "A plate of broccoli and a very small piece of chicken.",
+        "A simple meal of chicken and a large serving of broccoli. ",
+        "A small white plate with some food on it.",
+        "A plate has a small piece of meat and lots of broccoli. "
+    ],
+    "caption_label": "A simple meal of chicken with a large serving of carrots.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "402685_vqa_tmpl_00",
+            "402685_vqa_tmpl_01",
+            "402685_vqa_tmpl_02",
+            "402685_vqa_tmpl_03",
+            "402685_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "402685_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "carrot",
+                "hot dog",
+                "apple",
+                "broccoli"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "402685_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "apple",
+                "broccoli",
+                "hot dog",
+                "carrot"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "402685_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object appears in the image?",
+            "options": [
+                "hot dog",
+                "broccoli",
+                "apple",
+                "carrot"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "402685_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a broccoli in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "402685_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a carrot in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "402685_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What is the main vegetable on the plate with chicken?",
+            "options": [
+                "apple",
+                "hot dog",
+                "carrot",
+                "broccoli"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768112301,
+                "prompt_hash": "91310bcb44ed"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "402685_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is prominently featured alongside the chicken?",
+            "options": [
+                "carrot",
+                "hot dog",
+                "apple",
+                "broccoli"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768112301,
+                "prompt_hash": "91310bcb44ed"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "402685_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What object is most abundant in the plate's contents?",
+            "options": [
+                "apple",
+                "broccoli",
+                "hot dog",
+                "carrot"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768112301,
+                "prompt_hash": "91310bcb44ed"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

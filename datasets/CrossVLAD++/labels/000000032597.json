@@ -1,0 +1,296 @@
+{
+    "image_id": 32597,
+    "image_width": 612,
+    "image_height": 612,
+    "source_object_category": "tv",
+    "target_object_category": "laptop",
+    "source_object_boxes": [
+        [
+            39.88,
+            202.51,
+            280.56,
+            195.29
+        ]
+    ],
+    "other_objects": {
+        "cat": [
+            [
+                133.7,
+                230.88,
+                380.44,
+                368.03
+            ]
+        ]
+    },
+    "captions": [
+        "A cat sits in a living room with a television in the background. ",
+        "Cat staring at something behind him while sitting in front of tv.",
+        "A cat of many colors is seen in front of a tv",
+        "A cat sitting in front of a television and a door.",
+        "A black, grey and white cat sitting by a television."
+    ],
+    "caption_label": "A cat of many colors is seen in front of a laptop",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "32597_vqa_tmpl_00",
+            "32597_vqa_tmpl_01",
+            "32597_vqa_tmpl_02",
+            "32597_vqa_tmpl_03",
+            "32597_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "32597_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "tv",
+                "keyboard",
+                "laptop",
+                "mouse"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "32597_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object appears in the image?",
+            "options": [
+                "mouse",
+                "tv",
+                "keyboard",
+                "laptop"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "32597_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is visible here?",
+            "options": [
+                "tv",
+                "keyboard",
+                "mouse",
+                "laptop"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "32597_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a tv in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "32597_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a laptop in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "32597_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is positioned behind the cat in the living room?",
+            "options": [
+                "mouse",
+                "laptop",
+                "keyboard",
+                "tv"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768040677,
+                "prompt_hash": "92aa098e72f0"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "32597_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item does the cat appear to be focusing on in front of?",
+            "options": [
+                "tv",
+                "keyboard",
+                "laptop",
+                "mouse"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768040677,
+                "prompt_hash": "92aa098e72f0"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "32597_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is located in the background where the cat is sitting?",
+            "options": [
+                "mouse",
+                "tv",
+                "keyboard",
+                "laptop"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768040677,
+                "prompt_hash": "92aa098e72f0"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

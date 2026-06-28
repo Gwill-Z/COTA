@@ -1,0 +1,304 @@
+{
+    "image_id": 134721,
+    "image_width": 480,
+    "image_height": 640,
+    "source_object_category": "toothbrush",
+    "target_object_category": "book",
+    "source_object_boxes": [
+        [
+            155.33,
+            209.54,
+            276.13,
+            384.0
+        ]
+    ],
+    "other_objects": {
+        "sink": [
+            [
+                0.0,
+                501.04,
+                364.57,
+                138.96
+            ]
+        ],
+        "person": [
+            [
+                264.31,
+                413.92,
+                215.69,
+                217.77
+            ]
+        ]
+    },
+    "captions": [
+        "A hand holding a toothbrush with toothpaste on it ",
+        "A toothbrush with toothpaste on it over a sink. ",
+        "a close up of a person holding a tooth brush with tooth paste on it",
+        "A toothbrush with tooth paste on it being held.",
+        "A hand holds a blue and white toothbrush over a silver handle on a white sink."
+    ],
+    "caption_label": "A hand holding a book over a sink",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "134721_vqa_tmpl_00",
+            "134721_vqa_tmpl_01",
+            "134721_vqa_tmpl_02",
+            "134721_vqa_tmpl_03",
+            "134721_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "134721_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "book",
+                "scissors",
+                "toothbrush",
+                "hair drier"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "134721_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "toothbrush",
+                "scissors",
+                "book",
+                "hair drier"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "134721_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is present in the picture?",
+            "options": [
+                "book",
+                "toothbrush",
+                "scissors",
+                "hair drier"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "134721_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a toothbrush in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "134721_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a book in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "134721_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is being held with toothpaste on it in this image?",
+            "options": [
+                "toothbrush",
+                "hair drier",
+                "book",
+                "scissors"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768059829,
+                "prompt_hash": "f4bd574cbb60"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "134721_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item shows a blue and white variant in the scene?",
+            "options": [
+                "book",
+                "scissors",
+                "toothbrush",
+                "hair drier"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768059829,
+                "prompt_hash": "f4bd574cbb60"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "134721_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the focus of the close-up shot in the picture?",
+            "options": [
+                "toothbrush",
+                "scissors",
+                "book",
+                "hair drier"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768059829,
+                "prompt_hash": "f4bd574cbb60"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

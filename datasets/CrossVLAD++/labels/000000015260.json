@@ -1,0 +1,296 @@
+{
+    "image_id": 15260,
+    "image_width": 427,
+    "image_height": 640,
+    "source_object_category": "cake",
+    "target_object_category": "apple",
+    "source_object_boxes": [
+        [
+            85.29,
+            168.54,
+            272.22,
+            240.26
+        ]
+    ],
+    "other_objects": {
+        "bird": [
+            [
+                169.25,
+                30.47,
+                101.25,
+                82.86
+            ]
+        ]
+    },
+    "captions": [
+        "A cake cover is made to look like a wire birdcage. ",
+        "A fancy wedding cake under a protective cover.",
+        "Two-tiered white fondant cake on pedestal with tiers separated by two rows of white and green roses covered with a dark wire wide-mesh birdcage top with a bird perched atop for a handle.",
+        "a cake sits inside of a protector case ",
+        "A large cake with flowers and a metal net hanging over it."
+    ],
+    "caption_label": "An apple placed under a wire birdcage cover with a bird perched atop.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "15260_vqa_tmpl_00",
+            "15260_vqa_tmpl_01",
+            "15260_vqa_tmpl_02",
+            "15260_vqa_tmpl_03",
+            "15260_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "15260_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "broccoli",
+                "apple",
+                "donut",
+                "cake"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "15260_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "apple",
+                "donut",
+                "broccoli",
+                "cake"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "15260_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is featured here?",
+            "options": [
+                "broccoli",
+                "cake",
+                "apple",
+                "donut"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "15260_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a cake in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "15260_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a apple in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "15260_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is under the protective cover on the table?",
+            "options": [
+                "broccoli",
+                "cake",
+                "apple",
+                "donut"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768618916,
+                "prompt_hash": "9aeaa83edb62"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "15260_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is displayed with a birdcage design on top?",
+            "options": [
+                "apple",
+                "broccoli",
+                "cake",
+                "donut"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768618916,
+                "prompt_hash": "9aeaa83edb62"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "15260_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the main subject of the image featuring a net and flowers?",
+            "options": [
+                "cake",
+                "donut",
+                "broccoli",
+                "apple"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768618916,
+                "prompt_hash": "9aeaa83edb62"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

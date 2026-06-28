@@ -1,0 +1,296 @@
+{
+    "image_id": 128516,
+    "image_width": 500,
+    "image_height": 334,
+    "source_object_category": "surfboard",
+    "target_object_category": "skis",
+    "source_object_boxes": [
+        [
+            154.27,
+            86.12,
+            173.74,
+            118.32
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                193.33,
+                37.68,
+                178.27,
+                118.84
+            ]
+        ]
+    },
+    "captions": [
+        "A person on a surfboard in the water.",
+        "A man riding a wave on a surfboard. ",
+        "man on surf board with arms in the air riding the waves",
+        "The surfer holds his arms upright as he takes air through a wave.",
+        "A man that is on a surfboard in the water."
+    ],
+    "caption_label": "A man on skis in the water riding the waves.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "128516_vqa_tmpl_00",
+            "128516_vqa_tmpl_01",
+            "128516_vqa_tmpl_02",
+            "128516_vqa_tmpl_03",
+            "128516_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "128516_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "sports ball",
+                "skis",
+                "surfboard",
+                "frisbee"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "128516_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "sports ball",
+                "surfboard",
+                "frisbee",
+                "skis"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "128516_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "surfboard",
+                "sports ball",
+                "frisbee",
+                "skis"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "128516_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a surfboard in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "128516_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a skis in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "128516_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the person riding on in the water?",
+            "options": [
+                "skis",
+                "sports ball",
+                "frisbee",
+                "surfboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768059099,
+                "prompt_hash": "7e1121db2f52"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "128516_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is being used for water sports in this scene?",
+            "options": [
+                "sports ball",
+                "skis",
+                "surfboard",
+                "frisbee"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768059099,
+                "prompt_hash": "7e1121db2f52"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "128516_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the main object in the surfer's activity?",
+            "options": [
+                "sports ball",
+                "surfboard",
+                "frisbee",
+                "skis"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768059099,
+                "prompt_hash": "7e1121db2f52"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

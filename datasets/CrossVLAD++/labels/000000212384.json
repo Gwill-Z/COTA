@@ -1,0 +1,296 @@
+{
+    "image_id": 212384,
+    "image_width": 640,
+    "image_height": 427,
+    "source_object_category": "cake",
+    "target_object_category": "apple",
+    "source_object_boxes": [
+        [
+            171.18,
+            42.32,
+            277.94,
+            333.71
+        ]
+    ],
+    "other_objects": {
+        "zebra": [
+            [
+                345.29,
+                281.68,
+                96.19,
+                85.04
+            ]
+        ]
+    },
+    "captions": [
+        "A giraffe and zebra cake sits against a neutral backdrop. ",
+        "There is a decorated cake with zebra and giraffe print",
+        "A zebra and giraffe themed cake sits on a silver plate.",
+        "a two layer cake with animal decorations and signs",
+        "A picture of a two-story cake on a ledge."
+    ],
+    "caption_label": "An apple with zebra and giraffe print sits against a neutral backdrop.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "212384_vqa_tmpl_00",
+            "212384_vqa_tmpl_01",
+            "212384_vqa_tmpl_02",
+            "212384_vqa_tmpl_03",
+            "212384_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "212384_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object appears in the image?",
+            "options": [
+                "cake",
+                "apple",
+                "donut",
+                "orange"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "212384_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is visible here?",
+            "options": [
+                "donut",
+                "orange",
+                "cake",
+                "apple"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "212384_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is featured here?",
+            "options": [
+                "donut",
+                "apple",
+                "cake",
+                "orange"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "212384_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a cake in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "212384_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a apple in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "212384_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is on the silver plate in the image?",
+            "options": [
+                "cake",
+                "orange",
+                "donut",
+                "apple"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768074181,
+                "prompt_hash": "8f721e4505b1"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "212384_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item features zebra and giraffe designs?",
+            "options": [
+                "cake",
+                "apple",
+                "donut",
+                "orange"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768074181,
+                "prompt_hash": "8f721e4505b1"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "212384_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the main focus of the picture shown?",
+            "options": [
+                "donut",
+                "orange",
+                "cake",
+                "apple"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768074181,
+                "prompt_hash": "8f721e4505b1"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

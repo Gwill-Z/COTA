@@ -1,0 +1,304 @@
+{
+    "image_id": 562150,
+    "image_width": 640,
+    "image_height": 516,
+    "source_object_category": "bicycle",
+    "target_object_category": "motorcycle",
+    "source_object_boxes": [
+        [
+            416.34,
+            1.85,
+            90.8,
+            487.21
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                42.9,
+                2.32,
+                419.76,
+                506.72
+            ]
+        ],
+        "cat": [
+            [
+                128.49,
+                185.05,
+                282.28,
+                301.73
+            ]
+        ]
+    },
+    "captions": [
+        "A little girl holding a kitten next to a blue fence.",
+        "Girl in a tank top holding a kitten in her back yard",
+        "A young girl is holding a small cat.",
+        "Girl with a yellow shirt holding a small cat",
+        "A girl smiles as she holds a kitty cat."
+    ],
+    "caption_label": "A little girl holding a kitten next to a blue motorcycle.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "562150_vqa_tmpl_00",
+            "562150_vqa_tmpl_01",
+            "562150_vqa_tmpl_02",
+            "562150_vqa_tmpl_03",
+            "562150_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "562150_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is featured here?",
+            "options": [
+                "bicycle",
+                "truck",
+                "motorcycle",
+                "boat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "562150_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "boat",
+                "motorcycle",
+                "bicycle",
+                "truck"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "562150_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object appears in the image?",
+            "options": [
+                "boat",
+                "motorcycle",
+                "bicycle",
+                "truck"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "562150_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a bicycle in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "562150_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a motorcycle in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "562150_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the girl holding in her arms?",
+            "options": [
+                "motorcycle",
+                "bicycle",
+                "truck",
+                "boat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768143798,
+                "prompt_hash": "c1af39237c66"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "562150_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is the young girl cradling?",
+            "options": [
+                "bicycle",
+                "truck",
+                "motorcycle",
+                "boat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768143798,
+                "prompt_hash": "c1af39237c66"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "562150_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is the girl with a yellow shirt carrying?",
+            "options": [
+                "boat",
+                "motorcycle",
+                "bicycle",
+                "truck"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768143798,
+                "prompt_hash": "c1af39237c66"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

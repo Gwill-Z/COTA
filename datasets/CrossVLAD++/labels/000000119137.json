@@ -1,0 +1,287 @@
+{
+    "image_id": 119137,
+    "image_width": 480,
+    "image_height": 640,
+    "source_object_category": "toilet",
+    "target_object_category": "chair",
+    "source_object_boxes": [
+        [
+            218.61,
+            205.66,
+            261.39,
+            349.49
+        ]
+    ],
+    "other_objects": {},
+    "captions": [
+        "The bathroom has wood trim and white furniture.",
+        "a small white toilet in a white tiled bathroom",
+        "A toilet has two rolls of toilet paper on top of it.",
+        "Two rolls of toilet paper are stacked on the back of the toilet. ",
+        "a toilet sits with toilet paper on it"
+    ],
+    "caption_label": "A chair is placed in a bathroom with white tiles and two pillows stacked on it.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "119137_vqa_tmpl_00",
+            "119137_vqa_tmpl_01",
+            "119137_vqa_tmpl_02",
+            "119137_vqa_tmpl_03",
+            "119137_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "119137_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "dining table",
+                "couch",
+                "chair",
+                "toilet"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "119137_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "toilet",
+                "chair",
+                "dining table",
+                "couch"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "119137_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is resting in the picture?",
+            "options": [
+                "couch",
+                "chair",
+                "dining table",
+                "toilet"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "119137_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a toilet in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "119137_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a chair in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "119137_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "Which item displays two rolls of paper on its back?",
+            "options": [
+                "dining table",
+                "toilet",
+                "chair",
+                "couch"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768657738,
+                "prompt_hash": "d8f07872e67d"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "119137_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "What thing is positioned with paper rolls on top of it?",
+            "options": [
+                "dining table",
+                "couch",
+                "chair",
+                "toilet"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768657738,
+                "prompt_hash": "d8f07872e67d"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "119137_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What object has two rolls of paper stacked on its back?",
+            "options": [
+                "toilet",
+                "chair",
+                "dining table",
+                "couch"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768657738,
+                "prompt_hash": "d8f07872e67d"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

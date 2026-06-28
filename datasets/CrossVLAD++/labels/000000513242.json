@@ -1,0 +1,304 @@
+{
+    "image_id": 513242,
+    "image_width": 480,
+    "image_height": 640,
+    "source_object_category": "tie",
+    "target_object_category": "handbag",
+    "source_object_boxes": [
+        [
+            147.03,
+            2.16,
+            132.61,
+            631.35
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                0.0,
+                0.0,
+                480.0,
+                640.0
+            ]
+        ],
+        "chair": [
+            [
+                381.42,
+                461.39,
+                98.58,
+                177.21
+            ]
+        ]
+    },
+    "captions": [
+        "A man wearing a nice pink shirt with a pink tie. ",
+        "A person is wearing a pink tie and a pink dress shirt ",
+        "A pink shirt and matching tie worn by a man.",
+        "A close up of a tie on a man ",
+        "A man wearing a pink shirt and a pink tie with a design."
+    ],
+    "caption_label": "A man wearing a nice pink shirt with a matching pink handbag.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "513242_vqa_tmpl_00",
+            "513242_vqa_tmpl_01",
+            "513242_vqa_tmpl_02",
+            "513242_vqa_tmpl_03",
+            "513242_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "513242_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "tie",
+                "umbrella",
+                "suitcase",
+                "handbag"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "513242_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "umbrella",
+                "handbag",
+                "tie",
+                "suitcase"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "513242_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is resting in the picture?",
+            "options": [
+                "suitcase",
+                "umbrella",
+                "tie",
+                "handbag"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "513242_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a tie in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "513242_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a handbag in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "513242_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the man holding in his hand?",
+            "options": [
+                "handbag",
+                "umbrella",
+                "suitcase",
+                "tie"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768134870,
+                "prompt_hash": "082007ca4336"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "513242_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is visible on the man's neck?",
+            "options": [
+                "tie",
+                "umbrella",
+                "suitcase",
+                "handbag"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768134870,
+                "prompt_hash": "082007ca4336"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "513242_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What accessory is paired with the pink shirt?",
+            "options": [
+                "umbrella",
+                "handbag",
+                "tie",
+                "suitcase"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768134870,
+                "prompt_hash": "082007ca4336"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

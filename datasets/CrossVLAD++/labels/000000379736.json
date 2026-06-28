@@ -1,0 +1,304 @@
+{
+    "image_id": 379736,
+    "image_width": 500,
+    "image_height": 375,
+    "source_object_category": "cup",
+    "target_object_category": "fork",
+    "source_object_boxes": [
+        [
+            23.6,
+            167.44,
+            255.33,
+            202.25
+        ]
+    ],
+    "other_objects": {
+        "donut": [
+            [
+                290.73,
+                93.54,
+                204.78,
+                169.38
+            ]
+        ],
+        "book": [
+            [
+                0.0,
+                0.49,
+                448.4,
+                374.51
+            ]
+        ]
+    },
+    "captions": [
+        "a chocolate doughnut on a saucer, coffee in cup. ",
+        "A chocolate doughnut and a drink sitting on a table.",
+        "A doughnut, cup of coffee, and magazine on a table.",
+        "Coffee and doughnut sit on a magazine on a table. ",
+        "a plate with a doughnut and a cup by it"
+    ],
+    "caption_label": "A chocolate doughnut on a saucer, coffee next to a fork.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "379736_vqa_tmpl_00",
+            "379736_vqa_tmpl_01",
+            "379736_vqa_tmpl_02",
+            "379736_vqa_tmpl_03",
+            "379736_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "379736_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "spoon",
+                "bottle",
+                "fork",
+                "cup"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "379736_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object appears in the image?",
+            "options": [
+                "bottle",
+                "fork",
+                "cup",
+                "spoon"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "379736_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is present in the picture?",
+            "options": [
+                "spoon",
+                "fork",
+                "bottle",
+                "cup"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "379736_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a cup in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "379736_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a fork in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "379736_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What item is positioned beside the doughnut on the table?",
+            "options": [
+                "bottle",
+                "fork",
+                "cup",
+                "spoon"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768108221,
+                "prompt_hash": "24c08da9fe9f"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "379736_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which object is located near the coffee in the scene?",
+            "options": [
+                "spoon",
+                "bottle",
+                "fork",
+                "cup"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768108221,
+                "prompt_hash": "24c08da9fe9f"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "379736_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is placed alongside the magazine on the surface?",
+            "options": [
+                "bottle",
+                "fork",
+                "cup",
+                "spoon"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768108221,
+                "prompt_hash": "24c08da9fe9f"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

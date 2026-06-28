@@ -1,0 +1,304 @@
+{
+    "image_id": 456825,
+    "image_width": 500,
+    "image_height": 500,
+    "source_object_category": "boat",
+    "target_object_category": "train",
+    "source_object_boxes": [
+        [
+            0.0,
+            358.05,
+            498.88,
+            135.35
+        ]
+    ],
+    "other_objects": {
+        "frisbee": [
+            [
+                174.71,
+                300.02,
+                76.8,
+                25.13
+            ]
+        ],
+        "dog": [
+            [
+                142.55,
+                276.54,
+                77.1,
+                63.54
+            ]
+        ]
+    },
+    "captions": [
+        "The dog is swimming in the water with his Frisbee in his mouth. ",
+        "A dog swimming in the water with a Frisbee.",
+        "a dog swimming in a body of water with a frisbee",
+        "There  is a dog that jumped in the water to get a frisbee",
+        "A brown dog in water carrying a yellow frisbee behind a boat."
+    ],
+    "caption_label": "A brown dog in water carrying a yellow frisbee behind a train.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "456825_vqa_tmpl_00",
+            "456825_vqa_tmpl_01",
+            "456825_vqa_tmpl_02",
+            "456825_vqa_tmpl_03",
+            "456825_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "456825_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "train",
+                "boat",
+                "motorcycle",
+                "truck"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "456825_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "train",
+                "truck",
+                "boat",
+                "motorcycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "456825_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "motorcycle",
+                "train",
+                "boat",
+                "truck"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "456825_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a boat in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "456825_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a train in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "456825_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is behind the dog in the water with the frisbee?",
+            "options": [
+                "motorcycle",
+                "train",
+                "truck",
+                "boat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768124866,
+                "prompt_hash": "258b59b93d28"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "456825_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is positioned near the dog's location in the scene?",
+            "options": [
+                "train",
+                "boat",
+                "motorcycle",
+                "truck"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768124866,
+                "prompt_hash": "258b59b93d28"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "456825_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is visible in the background of the water scene?",
+            "options": [
+                "train",
+                "truck",
+                "boat",
+                "motorcycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768124866,
+                "prompt_hash": "258b59b93d28"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

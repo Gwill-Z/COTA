@@ -1,0 +1,304 @@
+{
+    "image_id": 292032,
+    "image_width": 612,
+    "image_height": 612,
+    "source_object_category": "cup",
+    "target_object_category": "fork",
+    "source_object_boxes": [
+        [
+            357.0,
+            6.2,
+            249.49,
+            202.62
+        ]
+    ],
+    "other_objects": {
+        "bowl": [
+            [
+                71.35,
+                200.34,
+                532.42,
+                402.05
+            ]
+        ],
+        "broccoli": [
+            [
+                404.64,
+                306.72,
+                154.08,
+                263.52
+            ]
+        ]
+    },
+    "captions": [
+        "Two plates that have different foods inside of them.",
+        "Vegetable juice is a perfect offset for this rice, greens and skewered meat entree. ",
+        "a close up of a plate of food with meat",
+        "Food and a croissant on plates next to a glass of juice.",
+        "A WHITE BOWLS OF FOOD WITH A GLASS OF ORANGE JUICE ON THE SIDE "
+    ],
+    "caption_label": "Food and a croissant on plates next to a fork.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "292032_vqa_tmpl_00",
+            "292032_vqa_tmpl_01",
+            "292032_vqa_tmpl_02",
+            "292032_vqa_tmpl_03",
+            "292032_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "292032_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object appears in the image?",
+            "options": [
+                "bowl",
+                "cup",
+                "knife",
+                "fork"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "292032_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is present in the picture?",
+            "options": [
+                "fork",
+                "bowl",
+                "knife",
+                "cup"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "292032_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "fork",
+                "cup",
+                "knife",
+                "bowl"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "292032_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a cup in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "292032_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a fork in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "292032_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is on the side of the white bowls of food?",
+            "options": [
+                "cup",
+                "bowl",
+                "knife",
+                "fork"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768090342,
+                "prompt_hash": "11f185a58566"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "292032_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is paired with the rice and skewered meat entree?",
+            "options": [
+                "bowl",
+                "knife",
+                "cup",
+                "fork"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768090342,
+                "prompt_hash": "11f185a58566"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "292032_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the beverage accompanying the plate of food?",
+            "options": [
+                "fork",
+                "bowl",
+                "knife",
+                "cup"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768090342,
+                "prompt_hash": "11f185a58566"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

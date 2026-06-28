@@ -1,0 +1,312 @@
+{
+    "image_id": 398604,
+    "image_width": 640,
+    "image_height": 447,
+    "source_object_category": "bowl",
+    "target_object_category": "bottle",
+    "source_object_boxes": [
+        [
+            59.21,
+            114.94,
+            395.92,
+            325.09
+        ]
+    ],
+    "other_objects": {
+        "dining table": [
+            [
+                0.0,
+                83.1,
+                640.0,
+                358.0
+            ]
+        ],
+        "hot dog": [
+            [
+                125.4,
+                158.0,
+                189.24,
+                186.71
+            ]
+        ],
+        "wine glass": [
+            [
+                442.36,
+                18.58,
+                177.63,
+                257.75
+            ]
+        ]
+    },
+    "captions": [
+        "a close up of a hot dog next to a drink on a table",
+        "A Philly cheese steak with chips and a drink.",
+        "an image of a table setting with a hot dog",
+        "A table holding a basket with a hotdog, chips and a drink.",
+        "A sandwich with mustard and potato chips on wax paper and a glass."
+    ],
+    "caption_label": "A close up of a hot dog next to a bottle on a table",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "398604_vqa_tmpl_00",
+            "398604_vqa_tmpl_01",
+            "398604_vqa_tmpl_02",
+            "398604_vqa_tmpl_03",
+            "398604_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "398604_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "bowl",
+                "fork",
+                "bottle",
+                "spoon"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "398604_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "fork",
+                "bowl",
+                "spoon",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "398604_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is featured here?",
+            "options": [
+                "spoon",
+                "fork",
+                "bowl",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "398604_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a bowl in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "398604_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a bottle in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "398604_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What item is next to the hot dog on the table?",
+            "options": [
+                "bottle",
+                "spoon",
+                "fork",
+                "bowl"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768632239,
+                "prompt_hash": "f1625a9041ff"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "398604_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which object is placed beside the drink in the image?",
+            "options": [
+                "bowl",
+                "fork",
+                "bottle",
+                "spoon"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768632239,
+                "prompt_hash": "f1625a9041ff"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "398604_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What object is located on the table with the hotdog?",
+            "options": [
+                "fork",
+                "bowl",
+                "spoon",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768632239,
+                "prompt_hash": "f1625a9041ff"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

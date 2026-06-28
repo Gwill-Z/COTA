@@ -1,0 +1,296 @@
+{
+    "image_id": 263136,
+    "image_width": 640,
+    "image_height": 437,
+    "source_object_category": "horse",
+    "target_object_category": "sheep",
+    "source_object_boxes": [
+        [
+            70.71,
+            84.45,
+            269.07,
+            317.2
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                263.96,
+                72.44,
+                310.89,
+                347.06
+            ]
+        ]
+    },
+    "captions": [
+        "A woman in a wedding dress standing in a field near a corn farm and holding the bridle of a cream colored horse.",
+        "A woman wearing a wedding dress holding a horse's bridle.",
+        "A woman in a wedding dress in a field, holding a lead rope with a white horse.",
+        "A women in a wedding dress holding a white horse. ",
+        "The bride is impressed by the grace of the horse."
+    ],
+    "caption_label": "A woman in a wedding dress standing in a field near a corn farm, holding the collar of a cream-colored sheep.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "263136_vqa_tmpl_00",
+            "263136_vqa_tmpl_01",
+            "263136_vqa_tmpl_02",
+            "263136_vqa_tmpl_03",
+            "263136_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "263136_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is visible here?",
+            "options": [
+                "horse",
+                "dog",
+                "sheep",
+                "zebra"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "263136_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "zebra",
+                "dog",
+                "sheep",
+                "horse"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "263136_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is featured here?",
+            "options": [
+                "zebra",
+                "horse",
+                "sheep",
+                "dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "263136_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a horse in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "263136_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a sheep in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "263136_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is being held by the woman in the field near the corn farm?",
+            "options": [
+                "horse",
+                "sheep",
+                "dog",
+                "zebra"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768084171,
+                "prompt_hash": "4fd7b3a6f461"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "263136_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is the bride interacting with while wearing her wedding dress?",
+            "options": [
+                "horse",
+                "sheep",
+                "dog",
+                "zebra"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768084171,
+                "prompt_hash": "4fd7b3a6f461"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "263136_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is the woman in the wedding dress holding in the field?",
+            "options": [
+                "dog",
+                "horse",
+                "sheep",
+                "zebra"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768084171,
+                "prompt_hash": "4fd7b3a6f461"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

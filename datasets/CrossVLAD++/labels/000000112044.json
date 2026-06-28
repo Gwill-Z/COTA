@@ -1,0 +1,296 @@
+{
+    "image_id": 112044,
+    "image_width": 640,
+    "image_height": 427,
+    "source_object_category": "fork",
+    "target_object_category": "knife",
+    "source_object_boxes": [
+        [
+            100.75,
+            1.02,
+            203.43,
+            171.78
+        ]
+    ],
+    "other_objects": {
+        "cake": [
+            [
+                189.99,
+                32.62,
+                340.64,
+                291.71
+            ]
+        ]
+    },
+    "captions": [
+        "Cake is sitting half-eaten on a plate next to a fork.",
+        "A piece of cake sitting on a paper plate with a plastic fork.",
+        "A decorated paper plate with a vanilla/chocolate cake and fork on sitting on it.",
+        "Small slice of chocolate and vanilla cake on a paper plate.",
+        "A piece of cake on a floral paper plate."
+    ],
+    "caption_label": "A piece of cake sitting on a paper plate with a plastic knife.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "112044_vqa_tmpl_00",
+            "112044_vqa_tmpl_01",
+            "112044_vqa_tmpl_02",
+            "112044_vqa_tmpl_03",
+            "112044_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "112044_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is featured here?",
+            "options": [
+                "knife",
+                "fork",
+                "wine glass",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "112044_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is present in the picture?",
+            "options": [
+                "knife",
+                "wine glass",
+                "bottle",
+                "fork"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "112044_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is visible here?",
+            "options": [
+                "wine glass",
+                "fork",
+                "knife",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "112044_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a fork in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "112044_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a knife in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "112044_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is on the paper plate with the cake slice?",
+            "options": [
+                "fork",
+                "knife",
+                "bottle",
+                "wine glass"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768055292,
+                "prompt_hash": "9d831a48c412"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "112044_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is placed alongside the cake on the plate?",
+            "options": [
+                "knife",
+                "fork",
+                "wine glass",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768055292,
+                "prompt_hash": "9d831a48c412"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "112044_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is positioned on the floral paper plate with the cake?",
+            "options": [
+                "knife",
+                "wine glass",
+                "bottle",
+                "fork"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768055292,
+                "prompt_hash": "9d831a48c412"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

@@ -1,0 +1,304 @@
+{
+    "image_id": 281882,
+    "image_width": 500,
+    "image_height": 333,
+    "source_object_category": "cup",
+    "target_object_category": "fork",
+    "source_object_boxes": [
+        [
+            105.1,
+            81.68,
+            215.11,
+            182.69
+        ]
+    ],
+    "other_objects": {
+        "cell phone": [
+            [
+                309.75,
+                98.98,
+                159.04,
+                189.64
+            ]
+        ],
+        "dining table": [
+            [
+                1.73,
+                1.47,
+                498.2,
+                326.95
+            ]
+        ]
+    },
+    "captions": [
+        "A glass table holding a cup of coffee and a cellphone.",
+        "A latte and a cell phone sit next to each other on a glass table.",
+        "A cup of coffee and a cell phone on a table.",
+        "Cell phone rest next to a cup on a saucer on the glass top table.",
+        "The cellphone is left out by the coffee cup. "
+    ],
+    "caption_label": "A glass table holding a fork and a cellphone.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "281882_vqa_tmpl_00",
+            "281882_vqa_tmpl_01",
+            "281882_vqa_tmpl_02",
+            "281882_vqa_tmpl_03",
+            "281882_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "281882_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "cup",
+                "knife",
+                "fork",
+                "spoon"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "281882_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "spoon",
+                "fork",
+                "cup",
+                "knife"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "281882_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object appears in the image?",
+            "options": [
+                "knife",
+                "fork",
+                "cup",
+                "spoon"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "281882_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a cup in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "281882_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a fork in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "281882_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What item is positioned beside the coffee on the glass surface?",
+            "options": [
+                "fork",
+                "spoon",
+                "cup",
+                "knife"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768087947,
+                "prompt_hash": "2ee16c03ab5c"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "281882_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which object is located near the cellphone on the table?",
+            "options": [
+                "cup",
+                "knife",
+                "fork",
+                "spoon"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768087947,
+                "prompt_hash": "2ee16c03ab5c"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "281882_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What object is beside the coffee on the glass surface?",
+            "options": [
+                "spoon",
+                "fork",
+                "cup",
+                "knife"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768087947,
+                "prompt_hash": "2ee16c03ab5c"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

@@ -1,0 +1,304 @@
+{
+    "image_id": 400060,
+    "image_width": 640,
+    "image_height": 360,
+    "source_object_category": "cup",
+    "target_object_category": "fork",
+    "source_object_boxes": [
+        [
+            78.08,
+            35.68,
+            267.11,
+            283.17
+        ]
+    ],
+    "other_objects": {
+        "laptop": [
+            [
+                330.88,
+                0.0,
+                309.03,
+                252.4
+            ]
+        ],
+        "keyboard": [
+            [
+                347.84,
+                60.78,
+                292.16,
+                100.99
+            ]
+        ]
+    },
+    "captions": [
+        "A cup of coffee that is next to a laptop computer.",
+        "A starbucks coffee mug next to a black laptop. ",
+        "A Starbucks cup of coffee and a lap top share time together.",
+        "A cup of coffee sitting next to a laptop computer.",
+        "a cup of coffee a laptop and a table"
+    ],
+    "caption_label": "A fork resting next to a laptop computer.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "400060_vqa_tmpl_00",
+            "400060_vqa_tmpl_01",
+            "400060_vqa_tmpl_02",
+            "400060_vqa_tmpl_03",
+            "400060_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "400060_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is resting in the picture?",
+            "options": [
+                "fork",
+                "knife",
+                "cup",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "400060_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "bottle",
+                "cup",
+                "knife",
+                "fork"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "400060_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "fork",
+                "cup",
+                "knife",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "400060_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a cup in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "400060_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a fork in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "400060_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is beside the laptop computer in the image?",
+            "options": [
+                "knife",
+                "cup",
+                "bottle",
+                "fork"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768111975,
+                "prompt_hash": "b13d74963861"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "400060_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is located next to the black laptop?",
+            "options": [
+                "fork",
+                "knife",
+                "cup",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768111975,
+                "prompt_hash": "b13d74963861"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "400060_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the coffee container sitting with the laptop?",
+            "options": [
+                "bottle",
+                "cup",
+                "knife",
+                "fork"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768111975,
+                "prompt_hash": "b13d74963861"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

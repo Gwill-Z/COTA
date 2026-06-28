@@ -1,0 +1,287 @@
+{
+    "image_id": 553558,
+    "image_width": 500,
+    "image_height": 375,
+    "source_object_category": "sink",
+    "target_object_category": "refrigerator",
+    "source_object_boxes": [
+        [
+            279.65,
+            203.4,
+            190.54,
+            118.84
+        ]
+    ],
+    "other_objects": {},
+    "captions": [
+        "A white sink sitting underneath a mirror in a bathroom.",
+        "A small little table with some toiletries next to a sink.",
+        "a bathroom with a little desk next to a white sink ",
+        "Bathroom with white tiled walls and white oval mirror.",
+        "A bathroom with a desk and a small sink"
+    ],
+    "caption_label": "A white refrigerator sitting underneath a mirror in a bathroom.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "553558_vqa_tmpl_00",
+            "553558_vqa_tmpl_01",
+            "553558_vqa_tmpl_02",
+            "553558_vqa_tmpl_03",
+            "553558_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "553558_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is present in the picture?",
+            "options": [
+                "oven",
+                "microwave",
+                "refrigerator",
+                "sink"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "553558_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is resting in the picture?",
+            "options": [
+                "oven",
+                "refrigerator",
+                "microwave",
+                "sink"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "553558_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "refrigerator",
+                "sink",
+                "oven",
+                "microwave"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "553558_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a sink in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "553558_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a refrigerator in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "553558_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What white object is located beneath the mirror in the bathroom?",
+            "options": [
+                "refrigerator",
+                "sink",
+                "oven",
+                "microwave"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768142635,
+                "prompt_hash": "ae0ce57b1de4"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "553558_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which fixture has toiletries placed beside it on the table?",
+            "options": [
+                "oven",
+                "refrigerator",
+                "microwave",
+                "sink"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768142635,
+                "prompt_hash": "ae0ce57b1de4"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "553558_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What surface is positioned near the desk in this bathroom scene?",
+            "options": [
+                "refrigerator",
+                "microwave",
+                "oven",
+                "sink"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768142635,
+                "prompt_hash": "ae0ce57b1de4"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

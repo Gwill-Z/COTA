@@ -1,0 +1,304 @@
+{
+    "image_id": 155894,
+    "image_width": 453,
+    "image_height": 640,
+    "source_object_category": "motorcycle",
+    "target_object_category": "bicycle",
+    "source_object_boxes": [
+        [
+            27.2,
+            204.27,
+            173.25,
+            303.53
+        ]
+    ],
+    "other_objects": {
+        "truck": [
+            [
+                2.84,
+                17.98,
+                450.16,
+                295.87
+            ]
+        ],
+        "person": [
+            [
+                139.64,
+                44.38,
+                287.58,
+                553.56
+            ]
+        ]
+    },
+    "captions": [
+        "A man walking in front of a truck and a motorcycle.",
+        "A man carrying a motorcycle helmet in the shape of the Cookie Monster.",
+        "A man holding a stuffed toy walks past a parked motorcycle.",
+        "A man in blue shirt carrying a stuffed animal head next to motorcycle.",
+        "a person walking holding a cookie monster head"
+    ],
+    "caption_label": "A man carrying a bicycle helmet in the shape of the Cookie Monster.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "155894_vqa_tmpl_00",
+            "155894_vqa_tmpl_01",
+            "155894_vqa_tmpl_02",
+            "155894_vqa_tmpl_03",
+            "155894_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "155894_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object appears in the image?",
+            "options": [
+                "car",
+                "motorcycle",
+                "boat",
+                "bicycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "155894_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "bicycle",
+                "boat",
+                "motorcycle",
+                "car"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "155894_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is resting in the picture?",
+            "options": [
+                "bicycle",
+                "boat",
+                "motorcycle",
+                "car"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "155894_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a motorcycle in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "155894_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a bicycle in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "155894_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is being carried by the person in the blue shirt?",
+            "options": [
+                "boat",
+                "car",
+                "motorcycle",
+                "bicycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768064056,
+                "prompt_hash": "da38a4b3be1f"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "155894_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is the man holding while walking past the parked vehicle?",
+            "options": [
+                "car",
+                "motorcycle",
+                "boat",
+                "bicycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768064056,
+                "prompt_hash": "da38a4b3be1f"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "155894_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the shape of the helmet the person is carrying?",
+            "options": [
+                "bicycle",
+                "boat",
+                "motorcycle",
+                "car"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768064056,
+                "prompt_hash": "da38a4b3be1f"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

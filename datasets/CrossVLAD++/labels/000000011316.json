@@ -1,0 +1,296 @@
+{
+    "image_id": 11316,
+    "image_width": 640,
+    "image_height": 425,
+    "source_object_category": "surfboard",
+    "target_object_category": "skis",
+    "source_object_boxes": [
+        [
+            75.0,
+            222.73,
+            329.55,
+            107.95
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                226.86,
+                99.96,
+                196.42,
+                315.55
+            ]
+        ]
+    },
+    "captions": [
+        "Man standing in front of the ocean in a wet suit with a surf board.",
+        "A man is standing on the beach with a surfboard.",
+        "A young man holding a surfboard on a beach next to the ocean.",
+        "A man on a beach holding a surfboard.",
+        "A man on a beach holding a surfboard. "
+    ],
+    "caption_label": "A man standing on the beach with a pair of skis.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "11316_vqa_tmpl_00",
+            "11316_vqa_tmpl_01",
+            "11316_vqa_tmpl_02",
+            "11316_vqa_tmpl_03",
+            "11316_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "11316_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is visible here?",
+            "options": [
+                "surfboard",
+                "skis",
+                "snowboard",
+                "baseball glove"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "11316_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object appears in the image?",
+            "options": [
+                "surfboard",
+                "snowboard",
+                "skis",
+                "baseball glove"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "11316_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "baseball glove",
+                "snowboard",
+                "surfboard",
+                "skis"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "11316_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a surfboard in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "11316_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a skis in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "11316_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the man holding on the beach near the ocean?",
+            "options": [
+                "skis",
+                "surfboard",
+                "snowboard",
+                "baseball glove"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768618670,
+                "prompt_hash": "36d3da004e8d"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "11316_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is visible on the beach beside the water's edge?",
+            "options": [
+                "snowboard",
+                "baseball glove",
+                "skis",
+                "surfboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768618670,
+                "prompt_hash": "36d3da004e8d"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "11316_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the man carrying while standing at the shoreline?",
+            "options": [
+                "surfboard",
+                "snowboard",
+                "skis",
+                "baseball glove"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768618670,
+                "prompt_hash": "36d3da004e8d"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

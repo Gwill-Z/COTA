@@ -1,0 +1,312 @@
+{
+    "image_id": 534247,
+    "image_width": 425,
+    "image_height": 640,
+    "source_object_category": "vase",
+    "target_object_category": "scissors",
+    "source_object_boxes": [
+        [
+            206.93,
+            382.35,
+            146.38,
+            195.96
+        ]
+    ],
+    "other_objects": {
+        "chair": [
+            [
+                0.0,
+                483.36,
+                222.12,
+                156.64
+            ]
+        ],
+        "dining table": [
+            [
+                141.74,
+                445.42,
+                283.26,
+                194.58
+            ]
+        ],
+        "potted plant": [
+            [
+                61.01,
+                140.44,
+                359.62,
+                438.86
+            ]
+        ]
+    },
+    "captions": [
+        "A vase filled with flowers sitting on top of a table.",
+        "a vase on a table near a wall",
+        "The black flower vase is full of white flowers",
+        "A vase full of many flowers sits on a table",
+        "This is a place with some things in the house.\n"
+    ],
+    "caption_label": "A pair of scissors sitting on top of a table near a wall.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "534247_vqa_tmpl_00",
+            "534247_vqa_tmpl_01",
+            "534247_vqa_tmpl_02",
+            "534247_vqa_tmpl_03",
+            "534247_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "534247_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is featured here?",
+            "options": [
+                "toothbrush",
+                "scissors",
+                "vase",
+                "book"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "534247_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "book",
+                "vase",
+                "scissors",
+                "toothbrush"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "534247_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is resting in the picture?",
+            "options": [
+                "scissors",
+                "toothbrush",
+                "vase",
+                "book"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "534247_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a vase in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "534247_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a scissors in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "534247_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is prominently displayed on the table?",
+            "options": [
+                "scissors",
+                "vase",
+                "book",
+                "toothbrush"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768139157,
+                "prompt_hash": "84feedde77a9"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "534247_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is positioned near the wall in the scene?",
+            "options": [
+                "toothbrush",
+                "scissors",
+                "vase",
+                "book"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768139157,
+                "prompt_hash": "84feedde77a9"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "534247_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What container holds the white flowers in the image?",
+            "options": [
+                "book",
+                "vase",
+                "scissors",
+                "toothbrush"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768139157,
+                "prompt_hash": "84feedde77a9"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

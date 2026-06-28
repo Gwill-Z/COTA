@@ -1,0 +1,304 @@
+{
+    "image_id": 34138,
+    "image_width": 612,
+    "image_height": 612,
+    "source_object_category": "knife",
+    "target_object_category": "spoon",
+    "source_object_boxes": [
+        [
+            111.21,
+            223.4,
+            300.85,
+            178.17
+        ]
+    ],
+    "other_objects": {
+        "donut": [
+            [
+                197.08,
+                264.97,
+                199.31,
+                219.67
+            ]
+        ],
+        "person": [
+            [
+                1.59,
+                2.39,
+                497.25,
+                347.44
+            ]
+        ]
+    },
+    "captions": [
+        "someone is slicing some food inside a cardboard box",
+        "The woman is slicing the pastry up with the knife. ",
+        "A woman cutting thru a pastry on a white cutting surface.",
+        "A person slicing into a pastry with a knife.",
+        "a lady with a sharp knife cutting a danish in half"
+    ],
+    "caption_label": "A lady with a spoon is sectioning a danish in half.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "34138_vqa_tmpl_00",
+            "34138_vqa_tmpl_01",
+            "34138_vqa_tmpl_02",
+            "34138_vqa_tmpl_03",
+            "34138_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "34138_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is present in the picture?",
+            "options": [
+                "spoon",
+                "knife",
+                "fork",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "34138_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object appears in the image?",
+            "options": [
+                "spoon",
+                "fork",
+                "bottle",
+                "knife"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "34138_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is featured here?",
+            "options": [
+                "knife",
+                "spoon",
+                "fork",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "34138_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a knife in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "34138_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a spoon in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "34138_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is used to cut the pastry in the image?",
+            "options": [
+                "spoon",
+                "fork",
+                "knife",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768040910,
+                "prompt_hash": "fafb56551004"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "34138_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is slicing through the pastry on the cutting board?",
+            "options": [
+                "spoon",
+                "knife",
+                "fork",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768040910,
+                "prompt_hash": "fafb56551004"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "34138_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What tool is being used to divide the danish into two parts?",
+            "options": [
+                "spoon",
+                "fork",
+                "bottle",
+                "knife"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768040910,
+                "prompt_hash": "fafb56551004"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

@@ -1,0 +1,312 @@
+{
+    "image_id": 418816,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "umbrella",
+    "target_object_category": "handbag",
+    "source_object_boxes": [
+        [
+            0.0,
+            0.38,
+            422.54,
+            298.59
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                234.07,
+                73.35,
+                213.57,
+                390.47
+            ]
+        ],
+        "truck": [
+            [
+                1.08,
+                0.0,
+                637.48,
+                348.4
+            ]
+        ],
+        "bicycle": [
+            [
+                146.53,
+                211.61,
+                364.34,
+                207.63
+            ]
+        ]
+    },
+    "captions": [
+        "A man waling his bike along a road with cars.",
+        "An old man is walking his bike past a truck.",
+        "An old man is walking with his bike in hand",
+        "An old man walking with a bicycle next to a truck.",
+        "An elderly man pushing a bicycle near a red truck."
+    ],
+    "caption_label": "An old man is walking with his bike in one hand and a handbag in the other",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "418816_vqa_tmpl_00",
+            "418816_vqa_tmpl_01",
+            "418816_vqa_tmpl_02",
+            "418816_vqa_tmpl_03",
+            "418816_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "418816_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "backpack",
+                "umbrella",
+                "handbag",
+                "tie"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "418816_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object appears in the image?",
+            "options": [
+                "tie",
+                "handbag",
+                "backpack",
+                "umbrella"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "418816_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is featured here?",
+            "options": [
+                "tie",
+                "backpack",
+                "umbrella",
+                "handbag"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "418816_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a umbrella in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "418816_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a handbag in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "418816_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the man holding while walking his bike?",
+            "options": [
+                "handbag",
+                "backpack",
+                "umbrella",
+                "tie"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768116652,
+                "prompt_hash": "df6b79a19b1a"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "418816_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "What item is visible in the image with the bicycle?",
+            "options": [
+                "backpack",
+                "umbrella",
+                "handbag",
+                "tie"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768116652,
+                "prompt_hash": "df6b79a19b1a"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "418816_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What object is the elderly man carrying near the truck?",
+            "options": [
+                "tie",
+                "handbag",
+                "backpack",
+                "umbrella"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768116652,
+                "prompt_hash": "df6b79a19b1a"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

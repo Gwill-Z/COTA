@@ -1,0 +1,287 @@
+{
+    "image_id": 23369,
+    "image_width": 480,
+    "image_height": 640,
+    "source_object_category": "motorcycle",
+    "target_object_category": "bicycle",
+    "source_object_boxes": [
+        [
+            44.58,
+            340.85,
+            290.52,
+            243.06
+        ]
+    ],
+    "other_objects": {},
+    "captions": [
+        "This motorcycle is parked on the side of the grass.",
+        "A motorcycle with a side satchel compartment sitting in a parking lot.",
+        "A black motorcycle parked on the side of a road.",
+        "A motorcycle parked near a grassy area with a flag in the background",
+        "A motorcycle outside parked somewhere in a park-like setting."
+    ],
+    "caption_label": "A bicycle is parked on the side of the grass in a park-like setting, with a side satchel compartment and a flag in the background.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "23369_vqa_tmpl_00",
+            "23369_vqa_tmpl_01",
+            "23369_vqa_tmpl_02",
+            "23369_vqa_tmpl_03",
+            "23369_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "23369_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is featured here?",
+            "options": [
+                "airplane",
+                "motorcycle",
+                "bicycle",
+                "bus"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "23369_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object appears in the image?",
+            "options": [
+                "bus",
+                "bicycle",
+                "airplane",
+                "motorcycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "23369_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "bus",
+                "airplane",
+                "motorcycle",
+                "bicycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "23369_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a motorcycle in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "23369_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a bicycle in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "23369_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is parked near the grassy area with a flag?",
+            "options": [
+                "motorcycle",
+                "airplane",
+                "bus",
+                "bicycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768038750,
+                "prompt_hash": "00a5f7b109ca"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "23369_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is sitting in the parking lot with a side satchel?",
+            "options": [
+                "airplane",
+                "motorcycle",
+                "bicycle",
+                "bus"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768038750,
+                "prompt_hash": "00a5f7b109ca"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "23369_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is positioned by the roadside in the park-like setting?",
+            "options": [
+                "bus",
+                "bicycle",
+                "airplane",
+                "motorcycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768038750,
+                "prompt_hash": "00a5f7b109ca"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

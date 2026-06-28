@@ -1,0 +1,287 @@
+{
+    "image_id": 205239,
+    "image_width": 427,
+    "image_height": 640,
+    "source_object_category": "clock",
+    "target_object_category": "vase",
+    "source_object_boxes": [
+        [
+            64.72,
+            133.51,
+            198.47,
+            204.23
+        ]
+    ],
+    "other_objects": {},
+    "captions": [
+        "A clock tower surrounded by blowing snow in a city.",
+        "The American flag flies next to the clock tower on a snowy day. ",
+        "A clock and a flag on a concrete building.",
+        "A building with a large clock and American flag.",
+        "An American flag waves in front of a clock."
+    ],
+    "caption_label": "An American flag waves in front of a vase on a snowy day in the city.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "205239_vqa_tmpl_00",
+            "205239_vqa_tmpl_01",
+            "205239_vqa_tmpl_02",
+            "205239_vqa_tmpl_03",
+            "205239_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "205239_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "clock",
+                "vase",
+                "hair drier",
+                "book"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "205239_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is featured here?",
+            "options": [
+                "book",
+                "clock",
+                "hair drier",
+                "vase"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "205239_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is visible here?",
+            "options": [
+                "book",
+                "hair drier",
+                "vase",
+                "clock"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "205239_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a clock in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "205239_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a vase in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "205239_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is positioned beside the American flag on the building?",
+            "options": [
+                "clock",
+                "vase",
+                "hair drier",
+                "book"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768072892,
+                "prompt_hash": "e858a6de20f3"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "205239_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is prominently displayed on the concrete structure with the flag?",
+            "options": [
+                "clock",
+                "vase",
+                "hair drier",
+                "book"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768072892,
+                "prompt_hash": "e858a6de20f3"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "205239_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the main feature of the building alongside the waving flag?",
+            "options": [
+                "book",
+                "clock",
+                "hair drier",
+                "vase"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768072892,
+                "prompt_hash": "e858a6de20f3"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

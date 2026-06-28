@@ -1,0 +1,296 @@
+{
+    "image_id": 478386,
+    "image_width": 640,
+    "image_height": 428,
+    "source_object_category": "truck",
+    "target_object_category": "car",
+    "source_object_boxes": [
+        [
+            122.65,
+            141.84,
+            371.61,
+            142.79
+        ]
+    ],
+    "other_objects": {
+        "train": [
+            [
+                437.62,
+                112.77,
+                167.35,
+                86.56
+            ]
+        ]
+    },
+    "captions": [
+        "An old truck is parked in front of the station",
+        "An old truck with Peanuts characters on the side boards ",
+        "there is a old brown truck that is in front of a small house",
+        "A truck parked in front of a house.",
+        "a truck sits in front of a building "
+    ],
+    "caption_label": "An old car is parked in front of the station with Peanuts characters on the side boards.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "478386_vqa_tmpl_00",
+            "478386_vqa_tmpl_01",
+            "478386_vqa_tmpl_02",
+            "478386_vqa_tmpl_03",
+            "478386_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "478386_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is visible here?",
+            "options": [
+                "bicycle",
+                "car",
+                "truck",
+                "train"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "478386_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "truck",
+                "train",
+                "car",
+                "bicycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "478386_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "car",
+                "bicycle",
+                "train",
+                "truck"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "478386_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a truck in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "478386_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a car in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "478386_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is parked in front of the station?",
+            "options": [
+                "truck",
+                "train",
+                "car",
+                "bicycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768129095,
+                "prompt_hash": "a4f82f0048eb"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "478386_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "What item has Peanuts characters on its side boards?",
+            "options": [
+                "bicycle",
+                "car",
+                "truck",
+                "train"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768129095,
+                "prompt_hash": "a4f82f0048eb"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "478386_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is positioned before a small house?",
+            "options": [
+                "truck",
+                "train",
+                "car",
+                "bicycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768129095,
+                "prompt_hash": "a4f82f0048eb"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

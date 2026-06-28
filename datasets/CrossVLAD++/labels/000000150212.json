@@ -1,0 +1,287 @@
+{
+    "image_id": 150212,
+    "image_width": 375,
+    "image_height": 500,
+    "source_object_category": "snowboard",
+    "target_object_category": "skateboard",
+    "source_object_boxes": [
+        [
+            1.33,
+            62.67,
+            161.34,
+            437.33
+        ]
+    ],
+    "other_objects": {},
+    "captions": [
+        "A snowboard sitting on a snow covered slope.",
+        "The snow board is propped up on it's end.",
+        "A snowboard is vertical in the white snow.",
+        "A snowboard stuck in the snow standing upright.",
+        "Looking past a snowboard in the snow to a city beyond"
+    ],
+    "caption_label": "A skateboard propped up on its end on a slope.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "150212_vqa_tmpl_00",
+            "150212_vqa_tmpl_01",
+            "150212_vqa_tmpl_02",
+            "150212_vqa_tmpl_03",
+            "150212_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "150212_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "skateboard",
+                "baseball bat",
+                "tennis racket",
+                "snowboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "150212_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is visible here?",
+            "options": [
+                "baseball bat",
+                "tennis racket",
+                "skateboard",
+                "snowboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "150212_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "skateboard",
+                "snowboard",
+                "tennis racket",
+                "baseball bat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "150212_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a snowboard in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "150212_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a skateboard in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "150212_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is positioned on the snow-covered slope?",
+            "options": [
+                "snowboard",
+                "baseball bat",
+                "skateboard",
+                "tennis racket"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768062904,
+                "prompt_hash": "35313393b98d"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "150212_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is standing upright in the snowy environment?",
+            "options": [
+                "skateboard",
+                "baseball bat",
+                "tennis racket",
+                "snowboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768062904,
+                "prompt_hash": "35313393b98d"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "150212_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the vertical object visible in the white snow?",
+            "options": [
+                "baseball bat",
+                "tennis racket",
+                "skateboard",
+                "snowboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768062904,
+                "prompt_hash": "35313393b98d"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

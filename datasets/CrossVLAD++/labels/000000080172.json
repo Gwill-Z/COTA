@@ -1,0 +1,304 @@
+{
+    "image_id": 80172,
+    "image_width": 480,
+    "image_height": 640,
+    "source_object_category": "toilet",
+    "target_object_category": "chair",
+    "source_object_boxes": [
+        [
+            345.64,
+            274.93,
+            134.36,
+            364.77
+        ]
+    ],
+    "other_objects": {
+        "toothbrush": [
+            [
+                94.52,
+                306.83,
+                169.87,
+                151.56
+            ]
+        ],
+        "person": [
+            [
+                0.0,
+                0.0,
+                417.25,
+                631.69
+            ]
+        ]
+    },
+    "captions": [
+        "A little boy that is sitting on a toilet using a toothbrush.",
+        "a small child has a brush in his mouth",
+        "A little boy in the bathroom brushing his teeth with a toothbrush.",
+        "A baby boy brushing his teeth with a  green tooth brush.",
+        "a kid with a brush in his mouth brushing"
+    ],
+    "caption_label": "A little boy sitting on a chair brushing his teeth with a toothbrush.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "80172_vqa_tmpl_00",
+            "80172_vqa_tmpl_01",
+            "80172_vqa_tmpl_02",
+            "80172_vqa_tmpl_03",
+            "80172_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "80172_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "potted plant",
+                "toilet",
+                "chair",
+                "bed"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "80172_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is present in the picture?",
+            "options": [
+                "toilet",
+                "potted plant",
+                "bed",
+                "chair"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "80172_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "bed",
+                "potted plant",
+                "toilet",
+                "chair"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "80172_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a toilet in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "80172_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a chair in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "80172_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the child sitting on while brushing their teeth?",
+            "options": [
+                "potted plant",
+                "chair",
+                "bed",
+                "toilet"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768049709,
+                "prompt_hash": "a9f9edbb2ba2"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "80172_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is positioned beneath the child's brushing activity?",
+            "options": [
+                "toilet",
+                "potted plant",
+                "chair",
+                "bed"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768049709,
+                "prompt_hash": "a9f9edbb2ba2"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "80172_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the child using to brush their teeth and sitting on?",
+            "options": [
+                "bed",
+                "chair",
+                "potted plant",
+                "toilet"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768049709,
+                "prompt_hash": "a9f9edbb2ba2"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

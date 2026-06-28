@@ -1,0 +1,296 @@
+{
+    "image_id": 282940,
+    "image_width": 575,
+    "image_height": 640,
+    "source_object_category": "bus",
+    "target_object_category": "truck",
+    "source_object_boxes": [
+        [
+            71.91,
+            402.7,
+            503.09,
+            195.59
+        ]
+    ],
+    "other_objects": {
+        "train": [
+            [
+                53.74,
+                244.92,
+                337.13,
+                130.86
+            ]
+        ]
+    },
+    "captions": [
+        "A white bus parked next to a lush green park.",
+        "A Disney bus passes underneath the green monorail ",
+        "A Disney bus driving across the concrete and making a turn.",
+        "A bus pulls out as the monorail goes by overhead.",
+        "there is a white disney bus that passed under the train tracks"
+    ],
+    "caption_label": "A white truck parked next to a lush green park.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "282940_vqa_tmpl_00",
+            "282940_vqa_tmpl_01",
+            "282940_vqa_tmpl_02",
+            "282940_vqa_tmpl_03",
+            "282940_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "282940_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is featured here?",
+            "options": [
+                "bicycle",
+                "bus",
+                "truck",
+                "car"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "282940_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "car",
+                "bicycle",
+                "bus",
+                "truck"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "282940_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is present in the picture?",
+            "options": [
+                "car",
+                "bus",
+                "bicycle",
+                "truck"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "282940_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a bus in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "282940_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a truck in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "282940_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is visible near the green park in the image?",
+            "options": [
+                "bus",
+                "bicycle",
+                "truck",
+                "car"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768088087,
+                "prompt_hash": "6af60ea277f2"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "282940_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is passing under the monorail structure?",
+            "options": [
+                "truck",
+                "bicycle",
+                "car",
+                "bus"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768088087,
+                "prompt_hash": "6af60ea277f2"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "282940_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the main object depicted in this scene?",
+            "options": [
+                "car",
+                "bus",
+                "bicycle",
+                "truck"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768088087,
+                "prompt_hash": "6af60ea277f2"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

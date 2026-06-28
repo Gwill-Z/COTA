@@ -1,0 +1,304 @@
+{
+    "image_id": 219063,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "tv",
+    "target_object_category": "laptop",
+    "source_object_boxes": [
+        [
+            108.94,
+            76.58,
+            262.12,
+            253.49
+        ]
+    ],
+    "other_objects": {
+        "cat": [
+            [
+                158.29,
+                202.63,
+                285.74,
+                175.76
+            ]
+        ],
+        "keyboard": [
+            [
+                177.98,
+                357.78,
+                131.22,
+                40.88
+            ]
+        ]
+    },
+    "captions": [
+        "a apple computer that is on a desk",
+        "A computer desk with desktop computer and a cat sitting on the keyboard ",
+        "Cat laying on a keyboard looking over a scanner on a desk.",
+        "A white cat in front of a huge monitor and scanner.",
+        "A cat sitting next to an apple computer, on the keyboard."
+    ],
+    "caption_label": "A white cat sits in front of a laptop with a large screen.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "219063_vqa_tmpl_00",
+            "219063_vqa_tmpl_01",
+            "219063_vqa_tmpl_02",
+            "219063_vqa_tmpl_03",
+            "219063_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "219063_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is visible here?",
+            "options": [
+                "tv",
+                "mouse",
+                "remote",
+                "laptop"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "219063_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "tv",
+                "mouse",
+                "laptop",
+                "remote"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "219063_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "mouse",
+                "remote",
+                "tv",
+                "laptop"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "219063_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a tv in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "219063_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a laptop in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "219063_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is on the desk in the first caption?",
+            "options": [
+                "mouse",
+                "laptop",
+                "tv",
+                "remote"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768075677,
+                "prompt_hash": "8ca33cce78e3"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "219063_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is positioned beside the computer in caption 5?",
+            "options": [
+                "tv",
+                "mouse",
+                "remote",
+                "laptop"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768075677,
+                "prompt_hash": "8ca33cce78e3"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "219063_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What device is visible with the cat in caption 4?",
+            "options": [
+                "tv",
+                "mouse",
+                "laptop",
+                "remote"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768075677,
+                "prompt_hash": "8ca33cce78e3"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

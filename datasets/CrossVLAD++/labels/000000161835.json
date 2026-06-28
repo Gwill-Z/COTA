@@ -1,0 +1,296 @@
+{
+    "image_id": 161835,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "banana",
+    "target_object_category": "apple",
+    "source_object_boxes": [
+        [
+            305.53,
+            180.05,
+            261.59,
+            149.84
+        ]
+    ],
+    "other_objects": {
+        "bowl": [
+            [
+                199.55,
+                78.74,
+                371.06,
+                332.23
+            ]
+        ]
+    },
+    "captions": [
+        "Two lit candles next to a ornate looking bowl with bananas inside.",
+        "A set of bananas next to a couple of lit candles. ",
+        "Bananas are on a plate next to two candles.",
+        "Two candles lit on a table next to a bowl of bananas. ",
+        "This is a bowl with bananas in it and two candles to the left of it."
+    ],
+    "caption_label": "Two lit candles next to a ornate looking bowl with apples inside.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "161835_vqa_tmpl_00",
+            "161835_vqa_tmpl_01",
+            "161835_vqa_tmpl_02",
+            "161835_vqa_tmpl_03",
+            "161835_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "161835_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is resting in the picture?",
+            "options": [
+                "apple",
+                "cake",
+                "donut",
+                "banana"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "161835_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "apple",
+                "cake",
+                "banana",
+                "donut"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "161835_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "apple",
+                "donut",
+                "cake",
+                "banana"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "161835_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a banana in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "161835_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a apple in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "161835_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is placed beside the lit candles on the table?",
+            "options": [
+                "donut",
+                "cake",
+                "banana",
+                "apple"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768065220,
+                "prompt_hash": "6ed463a134db"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "161835_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is located near the candles in the bowl?",
+            "options": [
+                "apple",
+                "cake",
+                "donut",
+                "banana"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768065220,
+                "prompt_hash": "6ed463a134db"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "161835_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is positioned alongside the candles in the scene?",
+            "options": [
+                "apple",
+                "cake",
+                "banana",
+                "donut"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768065220,
+                "prompt_hash": "6ed463a134db"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

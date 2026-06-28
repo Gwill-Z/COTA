@@ -1,0 +1,296 @@
+{
+    "image_id": 8495,
+    "image_width": 640,
+    "image_height": 426,
+    "source_object_category": "skis",
+    "target_object_category": "snowboard",
+    "source_object_boxes": [
+        [
+            50.33,
+            0.25,
+            127.85,
+            425.75
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                75.63,
+                26.87,
+                530.34,
+                394.41
+            ]
+        ]
+    },
+    "captions": [
+        "A man is holding skis and ski poles.",
+        "A smiling man in a skiing outfit holds his skis and poles ",
+        "The man has all of his ski equipment on to go skiing. ",
+        "A man wearing a ski suit holds his skis and poles.",
+        "A man holds up a ski and a pole."
+    ],
+    "caption_label": "A man is holding a snowboard and poles.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "8495_vqa_tmpl_00",
+            "8495_vqa_tmpl_01",
+            "8495_vqa_tmpl_02",
+            "8495_vqa_tmpl_03",
+            "8495_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "8495_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is present in the picture?",
+            "options": [
+                "skis",
+                "snowboard",
+                "frisbee",
+                "baseball bat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "8495_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is featured here?",
+            "options": [
+                "baseball bat",
+                "snowboard",
+                "frisbee",
+                "skis"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "8495_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "skis",
+                "frisbee",
+                "baseball bat",
+                "snowboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "8495_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a skis in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "8495_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a snowboard in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "8495_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the man holding in his hands?",
+            "options": [
+                "snowboard",
+                "skis",
+                "baseball bat",
+                "frisbee"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768035970,
+                "prompt_hash": "11f80c8942cc"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "8495_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is prominently featured in the scene?",
+            "options": [
+                "skis",
+                "snowboard",
+                "frisbee",
+                "baseball bat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768035970,
+                "prompt_hash": "11f80c8942cc"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "8495_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the man gripping with both hands?",
+            "options": [
+                "baseball bat",
+                "snowboard",
+                "frisbee",
+                "skis"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768035970,
+                "prompt_hash": "11f80c8942cc"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

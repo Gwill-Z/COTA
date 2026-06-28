@@ -1,0 +1,296 @@
+{
+    "image_id": 124416,
+    "image_width": 640,
+    "image_height": 355,
+    "source_object_category": "surfboard",
+    "target_object_category": "skis",
+    "source_object_boxes": [
+        [
+            113.28,
+            271.9,
+            435.57,
+            77.38
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                149.74,
+                53.79,
+                299.86,
+                254.06
+            ]
+        ]
+    },
+    "captions": [
+        "A woman straddling a surfboard in the water with a camera on the surfboard.",
+        "A beautiful young woman riding a surfboard in the ocean.",
+        "a woman on a red surfboard looking away from the camera",
+        "A woman sitting on a surfboard in the ocean.",
+        "The girl surfer is waiting to catch a wave."
+    ],
+    "caption_label": "A woman sitting on skis in the water, waiting to catch a wave.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "124416_vqa_tmpl_00",
+            "124416_vqa_tmpl_01",
+            "124416_vqa_tmpl_02",
+            "124416_vqa_tmpl_03",
+            "124416_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "124416_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "skateboard",
+                "surfboard",
+                "sports ball",
+                "skis"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "124416_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is visible here?",
+            "options": [
+                "sports ball",
+                "skateboard",
+                "surfboard",
+                "skis"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "124416_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is resting in the picture?",
+            "options": [
+                "skis",
+                "sports ball",
+                "skateboard",
+                "surfboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "124416_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a surfboard in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "124416_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a skis in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "124416_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the woman balancing on in the ocean?",
+            "options": [
+                "skateboard",
+                "sports ball",
+                "skis",
+                "surfboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768058145,
+                "prompt_hash": "d251bcfa254a"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "124416_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is being ridden by the young woman in the water?",
+            "options": [
+                "skateboard",
+                "surfboard",
+                "sports ball",
+                "skis"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768058145,
+                "prompt_hash": "d251bcfa254a"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "124416_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the girl positioned on while waiting for a wave?",
+            "options": [
+                "sports ball",
+                "skateboard",
+                "surfboard",
+                "skis"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768058145,
+                "prompt_hash": "d251bcfa254a"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

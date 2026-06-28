@@ -1,0 +1,304 @@
+{
+    "image_id": 534679,
+    "image_width": 640,
+    "image_height": 428,
+    "source_object_category": "boat",
+    "target_object_category": "train",
+    "source_object_boxes": [
+        [
+            110.86,
+            50.61,
+            397.15,
+            223.64
+        ]
+    ],
+    "other_objects": {
+        "dog": [
+            [
+                416.86,
+                134.05,
+                35.08,
+                75.49
+            ]
+        ],
+        "person": [
+            [
+                253.56,
+                145.05,
+                22.26,
+                14.14
+            ]
+        ]
+    },
+    "captions": [
+        "a red and white boat with a flag and water and trees",
+        "A boat with a dog on the deck and a country flag in the back.",
+        "A very nice boat on the water with a dog on it.",
+        "A dog stands on a boat in the water.",
+        "A large boat with a flag floats across the water."
+    ],
+    "caption_label": "A red and white train with a flag, and a dog on the deck, moving across the countryside.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "534679_vqa_tmpl_00",
+            "534679_vqa_tmpl_01",
+            "534679_vqa_tmpl_02",
+            "534679_vqa_tmpl_03",
+            "534679_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "534679_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "train",
+                "motorcycle",
+                "boat",
+                "airplane"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "534679_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object appears in the image?",
+            "options": [
+                "boat",
+                "airplane",
+                "motorcycle",
+                "train"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "534679_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is present in the picture?",
+            "options": [
+                "train",
+                "boat",
+                "airplane",
+                "motorcycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "534679_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a boat in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "534679_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a train in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "534679_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is floating across the water with a flag?",
+            "options": [
+                "airplane",
+                "train",
+                "boat",
+                "motorcycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768139173,
+                "prompt_hash": "7b362868e934"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "534679_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item shows a dog standing on a vessel in the water?",
+            "options": [
+                "train",
+                "motorcycle",
+                "boat",
+                "airplane"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768139173,
+                "prompt_hash": "7b362868e934"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "534679_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the main object visible with trees and water in the scene?",
+            "options": [
+                "boat",
+                "airplane",
+                "motorcycle",
+                "train"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768139173,
+                "prompt_hash": "7b362868e934"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

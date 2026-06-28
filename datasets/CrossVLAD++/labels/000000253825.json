@@ -1,0 +1,304 @@
+{
+    "image_id": 253825,
+    "image_width": 640,
+    "image_height": 640,
+    "source_object_category": "bird",
+    "target_object_category": "cat",
+    "source_object_boxes": [
+        [
+            22.1,
+            325.56,
+            294.06,
+            240.9
+        ]
+    ],
+    "other_objects": {
+        "potted plant": [
+            [
+                162.88,
+                2.88,
+                465.59,
+                579.46
+            ]
+        ],
+        "vase": [
+            [
+                272.04,
+                174.81,
+                246.26,
+                413.78
+            ]
+        ]
+    },
+    "captions": [
+        "a vase with some flowers in it as a fake bird sits next to it",
+        "Flowers sit in a decorated jar next to a bird figurine.",
+        "A jar with butterfly label with a bouquet of roses on a doily with a polished multicolored marble bird by a stucco wall.",
+        "A jar of roses with a paper mache bird next to it ",
+        "There is a jar full of flowers and a decoupaged bird next to it."
+    ],
+    "caption_label": "A vase with some flowers in it as a fake cat sits next to it",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "253825_vqa_tmpl_00",
+            "253825_vqa_tmpl_01",
+            "253825_vqa_tmpl_02",
+            "253825_vqa_tmpl_03",
+            "253825_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "253825_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is visible here?",
+            "options": [
+                "bird",
+                "cat",
+                "bear",
+                "giraffe"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "253825_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is resting in the picture?",
+            "options": [
+                "bird",
+                "bear",
+                "giraffe",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "253825_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "cat",
+                "bird",
+                "giraffe",
+                "bear"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "253825_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a bird in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "253825_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a cat in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "253825_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is next to the jar of roses?",
+            "options": [
+                "bear",
+                "cat",
+                "bird",
+                "giraffe"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768082181,
+                "prompt_hash": "e04b8c0acea0"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "253825_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "What item is placed beside the decorated jar?",
+            "options": [
+                "bird",
+                "cat",
+                "bear",
+                "giraffe"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768082181,
+                "prompt_hash": "e04b8c0acea0"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "253825_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is positioned near the flower arrangement?",
+            "options": [
+                "bird",
+                "bear",
+                "giraffe",
+                "cat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768082181,
+                "prompt_hash": "e04b8c0acea0"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

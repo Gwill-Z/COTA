@@ -1,0 +1,304 @@
+{
+    "image_id": 117403,
+    "image_width": 500,
+    "image_height": 333,
+    "source_object_category": "snowboard",
+    "target_object_category": "skateboard",
+    "source_object_boxes": [
+        [
+            0.0,
+            56.41,
+            65.82,
+            275.02
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                8.23,
+                0.75,
+                131.7,
+                311.3
+            ]
+        ],
+        "truck": [
+            [
+                100.33,
+                114.17,
+                131.47,
+                192.02
+            ]
+        ]
+    },
+    "captions": [
+        "a man standing next to a car with a snow board",
+        "A person standing on a mountain holding a snowboard.",
+        "A man holding a snowboard with a mountain in the background",
+        "A guy is standing near some mountains covered in snow, holding his snowboard.",
+        "a person that is standing up holding a snowboard"
+    ],
+    "caption_label": "A man standing next to a car holding a skateboard.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "117403_vqa_tmpl_00",
+            "117403_vqa_tmpl_01",
+            "117403_vqa_tmpl_02",
+            "117403_vqa_tmpl_03",
+            "117403_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "117403_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is featured here?",
+            "options": [
+                "snowboard",
+                "skateboard",
+                "baseball bat",
+                "surfboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "117403_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "snowboard",
+                "surfboard",
+                "baseball bat",
+                "skateboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "117403_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is resting in the picture?",
+            "options": [
+                "skateboard",
+                "surfboard",
+                "baseball bat",
+                "snowboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "117403_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a snowboard in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "117403_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a skateboard in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "117403_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the person holding near the mountains?",
+            "options": [
+                "surfboard",
+                "skateboard",
+                "snowboard",
+                "baseball bat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768056515,
+                "prompt_hash": "e82769b0c9a2"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "117403_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is being held by the individual in the snowy landscape?",
+            "options": [
+                "surfboard",
+                "skateboard",
+                "snowboard",
+                "baseball bat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768056515,
+                "prompt_hash": "e82769b0c9a2"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "117403_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the person grasping while standing by the snow-covered peaks?",
+            "options": [
+                "skateboard",
+                "snowboard",
+                "surfboard",
+                "baseball bat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768056515,
+                "prompt_hash": "e82769b0c9a2"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

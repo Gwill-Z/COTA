@@ -1,0 +1,304 @@
+{
+    "image_id": 565479,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "surfboard",
+    "target_object_category": "skis",
+    "source_object_boxes": [
+        [
+            130.52,
+            289.83,
+            509.48,
+            183.37
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                335.13,
+                97.81,
+                304.87,
+                340.7
+            ]
+        ],
+        "dog": [
+            [
+                309.6,
+                272.28,
+                171.79,
+                145.76
+            ]
+        ]
+    },
+    "captions": [
+        "Woman placing a dog on a white and yellow surfboard.",
+        "A woman holding a black dog on top of a white and yellow surfboard.",
+        "A woman in a wet suit holding a dog on a surfboard.",
+        "a person standing over a black dog standing on surfboard on a shore line.",
+        "A woman putting her dog on her surf board"
+    ],
+    "caption_label": "A woman placing her black dog on a pair of white and yellow skis.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "565479_vqa_tmpl_00",
+            "565479_vqa_tmpl_01",
+            "565479_vqa_tmpl_02",
+            "565479_vqa_tmpl_03",
+            "565479_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "565479_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "skis",
+                "surfboard",
+                "tennis racket",
+                "skateboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "565479_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "skis",
+                "surfboard",
+                "tennis racket",
+                "skateboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "565479_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is present in the picture?",
+            "options": [
+                "surfboard",
+                "skateboard",
+                "tennis racket",
+                "skis"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "565479_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a surfboard in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "565479_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a skis in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "565479_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the dog standing on in the image?",
+            "options": [
+                "surfboard",
+                "skateboard",
+                "skis",
+                "tennis racket"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768144357,
+                "prompt_hash": "be7749b5dcc3"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "565479_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is the woman holding the dog on?",
+            "options": [
+                "skateboard",
+                "surfboard",
+                "tennis racket",
+                "skis"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768144357,
+                "prompt_hash": "be7749b5dcc3"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "565479_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the dog positioned on in the scene?",
+            "options": [
+                "surfboard",
+                "skateboard",
+                "tennis racket",
+                "skis"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768144357,
+                "prompt_hash": "be7749b5dcc3"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

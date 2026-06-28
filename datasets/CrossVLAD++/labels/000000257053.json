@@ -1,0 +1,296 @@
+{
+    "image_id": 257053,
+    "image_width": 640,
+    "image_height": 427,
+    "source_object_category": "cake",
+    "target_object_category": "apple",
+    "source_object_boxes": [
+        [
+            170.8,
+            8.64,
+            283.07,
+            372.3
+        ]
+    ],
+    "other_objects": {
+        "toilet": [
+            [
+                268.45,
+                64.95,
+                90.9,
+                160.25
+            ]
+        ]
+    },
+    "captions": [
+        "A blue cake with yellow stars around it.",
+        "a 50 year birthday cake depicting a toilet ",
+        "A birthday cake that is on a platter.",
+        "Blue cake with icing in the shape of a toilet on top. ",
+        "A picture of someone's 50th birthday cake  that has a toilet on top."
+    ],
+    "caption_label": "A blue apple with yellow stars around it on a platter.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "257053_vqa_tmpl_00",
+            "257053_vqa_tmpl_01",
+            "257053_vqa_tmpl_02",
+            "257053_vqa_tmpl_03",
+            "257053_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "257053_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is featured here?",
+            "options": [
+                "apple",
+                "pizza",
+                "hot dog",
+                "cake"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "257053_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is visible here?",
+            "options": [
+                "cake",
+                "pizza",
+                "hot dog",
+                "apple"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "257053_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is present in the picture?",
+            "options": [
+                "apple",
+                "hot dog",
+                "cake",
+                "pizza"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "257053_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a cake in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "257053_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a apple in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "257053_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object has yellow stars surrounding it in this scene?",
+            "options": [
+                "cake",
+                "apple",
+                "hot dog",
+                "pizza"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768082868,
+                "prompt_hash": "62e3974ce3a1"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "257053_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is depicted with a toilet design on its surface?",
+            "options": [
+                "apple",
+                "pizza",
+                "hot dog",
+                "cake"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768082868,
+                "prompt_hash": "62e3974ce3a1"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "257053_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is placed on a platter according to the image description?",
+            "options": [
+                "cake",
+                "pizza",
+                "hot dog",
+                "apple"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768082868,
+                "prompt_hash": "62e3974ce3a1"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

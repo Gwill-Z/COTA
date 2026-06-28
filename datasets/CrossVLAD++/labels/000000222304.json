@@ -1,0 +1,296 @@
+{
+    "image_id": 222304,
+    "image_width": 359,
+    "image_height": 640,
+    "source_object_category": "vase",
+    "target_object_category": "scissors",
+    "source_object_boxes": [
+        [
+            63.28,
+            395.07,
+            198.47,
+            201.34
+        ]
+    ],
+    "other_objects": {
+        "dining table": [
+            [
+                8.67,
+                515.4,
+                350.33,
+                117.02
+            ]
+        ]
+    },
+    "captions": [
+        "A pink pitcher filled with long stemmed flowers.",
+        "A floral arrangement designed in a water can.",
+        "A pink vase sits on a table with flowers inside.",
+        "A large watering can with assorted flowers in it",
+        "A vase filled with assorted color flowers sitting on a table."
+    ],
+    "caption_label": "A pair of pink scissors sits on a table with flowers around it.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "222304_vqa_tmpl_00",
+            "222304_vqa_tmpl_01",
+            "222304_vqa_tmpl_02",
+            "222304_vqa_tmpl_03",
+            "222304_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "222304_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is featured here?",
+            "options": [
+                "teddy bear",
+                "toothbrush",
+                "vase",
+                "scissors"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "222304_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "teddy bear",
+                "vase",
+                "toothbrush",
+                "scissors"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "222304_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is visible here?",
+            "options": [
+                "scissors",
+                "toothbrush",
+                "teddy bear",
+                "vase"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "222304_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a vase in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "222304_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a scissors in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "222304_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object holds the long stemmed flowers on the table?",
+            "options": [
+                "teddy bear",
+                "scissors",
+                "toothbrush",
+                "vase"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768076500,
+                "prompt_hash": "9bf03c58d3bb"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "222304_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which container is filled with assorted color flowers?",
+            "options": [
+                "teddy bear",
+                "toothbrush",
+                "vase",
+                "scissors"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768076500,
+                "prompt_hash": "9bf03c58d3bb"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "222304_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What item is placed on the surface with floral arrangements?",
+            "options": [
+                "teddy bear",
+                "vase",
+                "toothbrush",
+                "scissors"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768076500,
+                "prompt_hash": "9bf03c58d3bb"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

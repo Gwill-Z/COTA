@@ -1,0 +1,296 @@
+{
+    "image_id": 573105,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "suitcase",
+    "target_object_category": "backpack",
+    "source_object_boxes": [
+        [
+            215.73,
+            101.21,
+            371.06,
+            111.1
+        ]
+    ],
+    "other_objects": {
+        "car": [
+            [
+                1.08,
+                94.92,
+                638.92,
+                385.08
+            ]
+        ]
+    },
+    "captions": [
+        "A view of a red sports car with luggage on the back of it.",
+        "a suitcase is on the back of a red car",
+        "The suitcase is on the rack of the car.",
+        "A red convertible has a piece of luggage on the back.",
+        "Classic red car with leather suitcase attached to rack."
+    ],
+    "caption_label": "A classic red car with a leather backpack attached to the rack.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "573105_vqa_tmpl_00",
+            "573105_vqa_tmpl_01",
+            "573105_vqa_tmpl_02",
+            "573105_vqa_tmpl_03",
+            "573105_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "573105_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is visible here?",
+            "options": [
+                "suitcase",
+                "handbag",
+                "backpack",
+                "tie"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "573105_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "backpack",
+                "handbag",
+                "tie",
+                "suitcase"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "573105_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is resting in the picture?",
+            "options": [
+                "handbag",
+                "backpack",
+                "tie",
+                "suitcase"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "573105_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a suitcase in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "573105_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a backpack in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "573105_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is placed on the car's rack in this scene?",
+            "options": [
+                "tie",
+                "suitcase",
+                "backpack",
+                "handbag"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768146046,
+                "prompt_hash": "9645e9791092"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "573105_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is visible on the back of the red vehicle?",
+            "options": [
+                "suitcase",
+                "handbag",
+                "backpack",
+                "tie"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768146046,
+                "prompt_hash": "9645e9791092"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "573105_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is positioned on the rack of the classic car?",
+            "options": [
+                "backpack",
+                "handbag",
+                "tie",
+                "suitcase"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768146046,
+                "prompt_hash": "9645e9791092"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

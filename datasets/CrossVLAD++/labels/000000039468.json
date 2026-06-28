@@ -1,0 +1,287 @@
+{
+    "image_id": 39468,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "truck",
+    "target_object_category": "car",
+    "source_object_boxes": [
+        [
+            11.87,
+            142.05,
+            611.59,
+            230.83
+        ]
+    ],
+    "other_objects": {},
+    "captions": [
+        "A big green Ford F250 Pickup truck parked in the city lot",
+        "A green truck parked in a parking lot.",
+        "A green pick up truck parked in a parking lot next to trees.",
+        "GREEN PICKUP TRUCK PARKED IN A PARKING LOT IN FRONT OF GREEN TREES",
+        "A green truck is parked in a concrete parking lot."
+    ],
+    "caption_label": "A big green Ford F250 car parked in the city lot",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "39468_vqa_tmpl_00",
+            "39468_vqa_tmpl_01",
+            "39468_vqa_tmpl_02",
+            "39468_vqa_tmpl_03",
+            "39468_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "39468_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object appears in the image?",
+            "options": [
+                "truck",
+                "car",
+                "bus",
+                "train"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "39468_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "truck",
+                "bus",
+                "car",
+                "train"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "39468_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is featured here?",
+            "options": [
+                "bus",
+                "truck",
+                "car",
+                "train"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "39468_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a truck in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "39468_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a car in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "39468_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is parked in the parking lot with trees nearby?",
+            "options": [
+                "train",
+                "truck",
+                "bus",
+                "car"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768041690,
+                "prompt_hash": "9dee586d3cfc"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "39468_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is shown parked in the concrete parking area?",
+            "options": [
+                "train",
+                "car",
+                "bus",
+                "truck"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768041690,
+                "prompt_hash": "9dee586d3cfc"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "39468_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is located in front of the green trees in the scene?",
+            "options": [
+                "truck",
+                "car",
+                "bus",
+                "train"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768041690,
+                "prompt_hash": "9dee586d3cfc"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

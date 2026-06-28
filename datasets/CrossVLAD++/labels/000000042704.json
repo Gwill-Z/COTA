@@ -1,0 +1,304 @@
+{
+    "image_id": 42704,
+    "image_width": 448,
+    "image_height": 336,
+    "source_object_category": "umbrella",
+    "target_object_category": "handbag",
+    "source_object_boxes": [
+        [
+            0.76,
+            54.89,
+            188.76,
+            218.21
+        ]
+    ],
+    "other_objects": {
+        "chair": [
+            [
+                339.6,
+                151.02,
+                108.4,
+                181.21
+            ]
+        ],
+        "person": [
+            [
+                182.35,
+                105.94,
+                201.38,
+                229.97
+            ]
+        ]
+    },
+    "captions": [
+        "A woman sitting at a table painting and  umbrella with flowers.",
+        "A woman seated on a table with an umbrella ",
+        "A woman sitting at a table decorating her umbrella. ",
+        "A woman is sitting while painting an umbrella. ",
+        "a woman sitting at a table while painting a white umbrella "
+    ],
+    "caption_label": "A woman sitting at a table painting and decorating her handbag with flowers.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "42704_vqa_tmpl_00",
+            "42704_vqa_tmpl_01",
+            "42704_vqa_tmpl_02",
+            "42704_vqa_tmpl_03",
+            "42704_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "42704_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is present in the picture?",
+            "options": [
+                "suitcase",
+                "umbrella",
+                "backpack",
+                "handbag"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "42704_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is featured here?",
+            "options": [
+                "handbag",
+                "umbrella",
+                "suitcase",
+                "backpack"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "42704_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "suitcase",
+                "backpack",
+                "umbrella",
+                "handbag"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "42704_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a umbrella in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "42704_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a handbag in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "42704_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is being painted on the table?",
+            "options": [
+                "handbag",
+                "umbrella",
+                "suitcase",
+                "backpack"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768042328,
+                "prompt_hash": "3cff4f7f7a46"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "42704_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is decorated with flowers?",
+            "options": [
+                "suitcase",
+                "umbrella",
+                "backpack",
+                "handbag"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768042328,
+                "prompt_hash": "3cff4f7f7a46"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "42704_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the woman working on while seated?",
+            "options": [
+                "handbag",
+                "umbrella",
+                "suitcase",
+                "backpack"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768042328,
+                "prompt_hash": "3cff4f7f7a46"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

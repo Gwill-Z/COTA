@@ -1,0 +1,304 @@
+{
+    "image_id": 251794,
+    "image_width": 640,
+    "image_height": 424,
+    "source_object_category": "cake",
+    "target_object_category": "apple",
+    "source_object_boxes": [
+        [
+            146.73,
+            271.28,
+            466.88,
+            152.45
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                74.25,
+                0.54,
+                201.24,
+                309.93
+            ]
+        ],
+        "dining table": [
+            [
+                176.27,
+                369.69,
+                155.31,
+                49.55
+            ]
+        ]
+    },
+    "captions": [
+        "a child blowing the candles out on a cake",
+        "Some candles are burning on top of a cake",
+        "A girl blowing out candles that are on a birthday cake. ",
+        "a child is blowing out the candles on the cake.",
+        "A girl is blowing out some candles on a cake."
+    ],
+    "caption_label": "A child is pretending to blow out candles on an apple.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "251794_vqa_tmpl_00",
+            "251794_vqa_tmpl_01",
+            "251794_vqa_tmpl_02",
+            "251794_vqa_tmpl_03",
+            "251794_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "251794_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "hot dog",
+                "pizza",
+                "apple",
+                "cake"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "251794_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is featured here?",
+            "options": [
+                "hot dog",
+                "pizza",
+                "apple",
+                "cake"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "251794_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "cake",
+                "pizza",
+                "apple",
+                "hot dog"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "251794_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a cake in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "251794_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a apple in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "251794_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the child blowing out candles on?",
+            "options": [
+                "apple",
+                "cake",
+                "hot dog",
+                "pizza"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768081809,
+                "prompt_hash": "20878450dc66"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "251794_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item has candles burning on its surface?",
+            "options": [
+                "hot dog",
+                "pizza",
+                "apple",
+                "cake"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768081809,
+                "prompt_hash": "20878450dc66"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "251794_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the girl blowing out the candles from?",
+            "options": [
+                "hot dog",
+                "pizza",
+                "apple",
+                "cake"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768081809,
+                "prompt_hash": "20878450dc66"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

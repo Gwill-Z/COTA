@@ -1,0 +1,304 @@
+{
+    "image_id": 106810,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "motorcycle",
+    "target_object_category": "bicycle",
+    "source_object_boxes": [
+        [
+            151.01,
+            118.72,
+            365.66,
+            330.07
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                284.76,
+                74.43,
+                173.67,
+                350.56
+            ]
+        ],
+        "truck": [
+            [
+                0.0,
+                80.64,
+                375.84,
+                253.42
+            ]
+        ]
+    },
+    "captions": [
+        "A man that is sitting on a motorcycle under a carport.",
+        "Man sitting on motorcycle next to pickup truck in covered area.",
+        "A man sitting on a motorcycle in a carport. ",
+        "A man on a motorcycle in a carport.",
+        "A smiling man on a motorcycle under a car port."
+    ],
+    "caption_label": "A man that is sitting on a bicycle under a carport.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "106810_vqa_tmpl_00",
+            "106810_vqa_tmpl_01",
+            "106810_vqa_tmpl_02",
+            "106810_vqa_tmpl_03",
+            "106810_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "106810_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is resting in the picture?",
+            "options": [
+                "motorcycle",
+                "train",
+                "bus",
+                "bicycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "106810_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is present in the picture?",
+            "options": [
+                "bus",
+                "train",
+                "bicycle",
+                "motorcycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "106810_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is visible here?",
+            "options": [
+                "motorcycle",
+                "bicycle",
+                "train",
+                "bus"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "106810_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a motorcycle in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "106810_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a bicycle in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "106810_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the man riding under the carport?",
+            "options": [
+                "motorcycle",
+                "train",
+                "bus",
+                "bicycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768054098,
+                "prompt_hash": "06b61392320c"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "106810_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is positioned next to the pickup truck?",
+            "options": [
+                "motorcycle",
+                "train",
+                "bus",
+                "bicycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768054098,
+                "prompt_hash": "06b61392320c"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "106810_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is located in the covered area?",
+            "options": [
+                "bus",
+                "train",
+                "bicycle",
+                "motorcycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768054098,
+                "prompt_hash": "06b61392320c"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

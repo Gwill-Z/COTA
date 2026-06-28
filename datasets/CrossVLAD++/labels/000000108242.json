@@ -1,0 +1,296 @@
+{
+    "image_id": 108242,
+    "image_width": 427,
+    "image_height": 640,
+    "source_object_category": "sink",
+    "target_object_category": "refrigerator",
+    "source_object_boxes": [
+        [
+            6.61,
+            187.49,
+            386.66,
+            226.97
+        ]
+    ],
+    "other_objects": {
+        "toilet": [
+            [
+                1.44,
+                401.26,
+                199.91,
+                230.11
+            ]
+        ]
+    },
+    "captions": [
+        "a flowered towel on a hook by a bathroom sink",
+        "A bathroom sink with an overly long hand towel on the side.",
+        "A bathroom sink in front of a mirror",
+        "Vanity sitting atop a base with two doors and a mirror overhead.",
+        "A bathroom sink next to a white toilet under a mirror"
+    ],
+    "caption_label": "A flowered towel on a hook by a bathroom refrigerator",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "108242_vqa_tmpl_00",
+            "108242_vqa_tmpl_01",
+            "108242_vqa_tmpl_02",
+            "108242_vqa_tmpl_03",
+            "108242_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "108242_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is resting in the picture?",
+            "options": [
+                "oven",
+                "sink",
+                "toaster",
+                "refrigerator"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "108242_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is featured here?",
+            "options": [
+                "toaster",
+                "oven",
+                "refrigerator",
+                "sink"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "108242_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "toaster",
+                "refrigerator",
+                "sink",
+                "oven"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "108242_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a sink in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "108242_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a refrigerator in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "108242_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What is located on the vanity's surface?",
+            "options": [
+                "oven",
+                "sink",
+                "toaster",
+                "refrigerator"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768054548,
+                "prompt_hash": "6f9744cff1f7"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "108242_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object has a towel hanging from a hook beside it in the bathroom?",
+            "options": [
+                "oven",
+                "sink",
+                "toaster",
+                "refrigerator"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768621912,
+                "prompt_hash": "6f9744cff1f7"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "108242_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which fixture has a long hand towel positioned along its side?",
+            "options": [
+                "oven",
+                "sink",
+                "toaster",
+                "refrigerator"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768621912,
+                "prompt_hash": "6f9744cff1f7"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

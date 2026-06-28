@@ -1,0 +1,296 @@
+{
+    "image_id": 92,
+    "image_width": 640,
+    "image_height": 427,
+    "source_object_category": "fork",
+    "target_object_category": "knife",
+    "source_object_boxes": [
+        [
+            418.65,
+            118.6,
+            164.68,
+            308.4
+        ]
+    ],
+    "other_objects": {
+        "cake": [
+            [
+                125.7,
+                0.96,
+                376.14,
+                292.66
+            ]
+        ]
+    },
+    "captions": [
+        "A white plate with a brownie and white frosting.",
+        "A piece of chocolate cake on top of a white plate.",
+        "a chocolate cake and a fork ready to be eat",
+        "A chocolate desert on a plate with a fork. ",
+        "A piece of chocolate dessert on a plate with a napkin and a fork."
+    ],
+    "caption_label": "A piece of chocolate dessert on a plate with a napkin and a knife.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "92_vqa_tmpl_00",
+            "92_vqa_tmpl_01",
+            "92_vqa_tmpl_02",
+            "92_vqa_tmpl_03",
+            "92_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "92_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is featured here?",
+            "options": [
+                "spoon",
+                "knife",
+                "fork",
+                "bowl"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "92_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is resting in the picture?",
+            "options": [
+                "spoon",
+                "fork",
+                "bowl",
+                "knife"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "92_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "knife",
+                "spoon",
+                "fork",
+                "bowl"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "92_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a fork in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "92_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a knife in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "92_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What utensil is on the plate with the chocolate dessert?",
+            "options": [
+                "spoon",
+                "bowl",
+                "fork",
+                "knife"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768033864,
+                "prompt_hash": "8130251c7321"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "92_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is present with the chocolate cake on the plate?",
+            "options": [
+                "spoon",
+                "bowl",
+                "knife",
+                "fork"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768033864,
+                "prompt_hash": "8130251c7321"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "92_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What object is alongside the chocolate desert on the plate?",
+            "options": [
+                "spoon",
+                "knife",
+                "fork",
+                "bowl"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768033864,
+                "prompt_hash": "8130251c7321"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

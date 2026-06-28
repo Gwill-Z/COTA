@@ -1,0 +1,287 @@
+{
+    "image_id": 483564,
+    "image_width": 500,
+    "image_height": 281,
+    "source_object_category": "clock",
+    "target_object_category": "vase",
+    "source_object_boxes": [
+        [
+            337.64,
+            100.27,
+            153.2,
+            145.22
+        ]
+    ],
+    "other_objects": {},
+    "captions": [
+        "A table topped with a personal note and a clock.",
+        "A broken clock and a note from a maid to a hotel guest regarding the damage.",
+        "a close up of a note written on a piece of paper ",
+        "a small cock with a note next to it",
+        "A note that is next to a broken watch."
+    ],
+    "caption_label": "A table topped with a personal note and a vase.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "483564_vqa_tmpl_00",
+            "483564_vqa_tmpl_01",
+            "483564_vqa_tmpl_02",
+            "483564_vqa_tmpl_03",
+            "483564_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "483564_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "clock",
+                "vase",
+                "scissors",
+                "book"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "483564_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is resting in the picture?",
+            "options": [
+                "clock",
+                "scissors",
+                "vase",
+                "book"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "483564_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "clock",
+                "vase",
+                "scissors",
+                "book"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "483564_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a clock in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "483564_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a vase in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "483564_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is positioned beside the note on the table?",
+            "options": [
+                "scissors",
+                "vase",
+                "book",
+                "clock"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768130134,
+                "prompt_hash": "741550bd6df8"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "483564_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is located near the damaged timepiece?",
+            "options": [
+                "clock",
+                "vase",
+                "scissors",
+                "book"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768130134,
+                "prompt_hash": "741550bd6df8"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "483564_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the main focus of the close-up shot?",
+            "options": [
+                "clock",
+                "scissors",
+                "vase",
+                "book"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768130134,
+                "prompt_hash": "741550bd6df8"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

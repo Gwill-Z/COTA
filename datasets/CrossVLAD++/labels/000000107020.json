@@ -1,0 +1,312 @@
+{
+    "image_id": 107020,
+    "image_width": 640,
+    "image_height": 426,
+    "source_object_category": "knife",
+    "target_object_category": "spoon",
+    "source_object_boxes": [
+        [
+            269.61,
+            87.79,
+            232.19,
+            338.21
+        ]
+    ],
+    "other_objects": {
+        "cake": [
+            [
+                111.3,
+                43.66,
+                344.44,
+                371.31
+            ]
+        ],
+        "dining table": [
+            [
+                0.0,
+                89.03,
+                640.0,
+                336.97
+            ]
+        ],
+        "cup": [
+            [
+                0.0,
+                0.0,
+                133.04,
+                163.86
+            ]
+        ]
+    },
+    "captions": [
+        "half of a birthday cake with an angel decoration on the top of it ",
+        "A cake has frosting designs including a winged person.",
+        "a creamy cake for a kid cut with a knife",
+        "A cake with an angel girl on it has been cut. ",
+        "The cake with an angel on the icing is cut diagnolly in half."
+    ],
+    "caption_label": "A creamy cake for a kid scooped with a spoon",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "107020_vqa_tmpl_00",
+            "107020_vqa_tmpl_01",
+            "107020_vqa_tmpl_02",
+            "107020_vqa_tmpl_03",
+            "107020_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "107020_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is present in the picture?",
+            "options": [
+                "bottle",
+                "knife",
+                "cup",
+                "spoon"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "107020_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "bottle",
+                "cup",
+                "knife",
+                "spoon"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "107020_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is resting in the picture?",
+            "options": [
+                "cup",
+                "bottle",
+                "spoon",
+                "knife"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "107020_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a knife in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "107020_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a spoon in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "107020_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object was used to divide the cake with an angel decoration?",
+            "options": [
+                "cup",
+                "knife",
+                "spoon",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768054160,
+                "prompt_hash": "71079aad7cb5"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "107020_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item caused the cake's diagonal cut shown on the icing?",
+            "options": [
+                "bottle",
+                "knife",
+                "cup",
+                "spoon"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768054160,
+                "prompt_hash": "71079aad7cb5"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "107020_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What tool created the split in the cake featuring an angel design?",
+            "options": [
+                "bottle",
+                "cup",
+                "knife",
+                "spoon"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768054160,
+                "prompt_hash": "71079aad7cb5"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

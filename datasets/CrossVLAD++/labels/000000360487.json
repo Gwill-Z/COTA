@@ -1,0 +1,296 @@
+{
+    "image_id": 360487,
+    "image_width": 467,
+    "image_height": 640,
+    "source_object_category": "vase",
+    "target_object_category": "scissors",
+    "source_object_boxes": [
+        [
+            122.27,
+            296.55,
+            167.93,
+            217.69
+        ]
+    ],
+    "other_objects": {
+        "dining table": [
+            [
+                0.0,
+                346.64,
+                467.0,
+                293.36
+            ]
+        ]
+    },
+    "captions": [
+        "Delicate flowers are arranged in a green glass vase.",
+        "A vase sitting on a table with flowers in it.",
+        "a glass vase with some flowers coming out of it ",
+        "This photo depicts a green vase with white blooms in it.",
+        "Flowers in a green vase is sitting on top of a table."
+    ],
+    "caption_label": "Delicate flowers are arranged next to a pair of green scissors.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "360487_vqa_tmpl_00",
+            "360487_vqa_tmpl_01",
+            "360487_vqa_tmpl_02",
+            "360487_vqa_tmpl_03",
+            "360487_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "360487_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object appears in the image?",
+            "options": [
+                "teddy bear",
+                "toothbrush",
+                "vase",
+                "scissors"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "360487_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "toothbrush",
+                "scissors",
+                "vase",
+                "teddy bear"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "360487_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is featured here?",
+            "options": [
+                "vase",
+                "teddy bear",
+                "toothbrush",
+                "scissors"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "360487_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a vase in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "360487_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a scissors in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "360487_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is on the table in this image?",
+            "options": [
+                "toothbrush",
+                "teddy bear",
+                "vase",
+                "scissors"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768630915,
+                "prompt_hash": "455a41f66eba"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "360487_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item contains the white blooms in the photo?",
+            "options": [
+                "teddy bear",
+                "toothbrush",
+                "vase",
+                "scissors"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768630915,
+                "prompt_hash": "455a41f66eba"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "360487_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the main object being displayed here?",
+            "options": [
+                "toothbrush",
+                "scissors",
+                "vase",
+                "teddy bear"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768630915,
+                "prompt_hash": "455a41f66eba"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

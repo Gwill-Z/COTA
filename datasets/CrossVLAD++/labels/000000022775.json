@@ -1,0 +1,304 @@
+{
+    "image_id": 22775,
+    "image_width": 640,
+    "image_height": 429,
+    "source_object_category": "knife",
+    "target_object_category": "spoon",
+    "source_object_boxes": [
+        [
+            61.7,
+            303.67,
+            548.54,
+            56.88
+        ]
+    ],
+    "other_objects": {
+        "bowl": [
+            [
+                189.33,
+                43.69,
+                268.59,
+                214.89
+            ]
+        ],
+        "orange": [
+            [
+                256.46,
+                44.61,
+                157.09,
+                164.38
+            ]
+        ]
+    },
+    "captions": [
+        "An orange carved to look like a jack-o-lantern is next to a knife.",
+        "An orange is carved like a pumpkin on a plate.",
+        "A knife and an orange carved to look like a Jack-o-lantern.",
+        "A carved grapefruit with a carving knife laying in front.",
+        "A knife that is next to a orange in a bowl."
+    ],
+    "caption_label": "A spoon and an orange carved to look like a Jack-o-lantern.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "22775_vqa_tmpl_00",
+            "22775_vqa_tmpl_01",
+            "22775_vqa_tmpl_02",
+            "22775_vqa_tmpl_03",
+            "22775_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "22775_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "spoon",
+                "fork",
+                "cup",
+                "knife"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "22775_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is visible here?",
+            "options": [
+                "spoon",
+                "knife",
+                "fork",
+                "cup"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "22775_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object appears in the image?",
+            "options": [
+                "cup",
+                "fork",
+                "knife",
+                "spoon"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "22775_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a knife in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "22775_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a spoon in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "22775_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is beside the carved orange on the plate?",
+            "options": [
+                "fork",
+                "knife",
+                "spoon",
+                "cup"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768038657,
+                "prompt_hash": "0b352b760244"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "22775_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "What item is positioned next to the carved grapefruit?",
+            "options": [
+                "spoon",
+                "fork",
+                "cup",
+                "knife"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768038657,
+                "prompt_hash": "0b352b760244"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "22775_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is located near the bowl with the orange?",
+            "options": [
+                "spoon",
+                "knife",
+                "fork",
+                "cup"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768038657,
+                "prompt_hash": "0b352b760244"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

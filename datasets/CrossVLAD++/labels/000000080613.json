@@ -1,0 +1,304 @@
+{
+    "image_id": 80613,
+    "image_width": 427,
+    "image_height": 640,
+    "source_object_category": "umbrella",
+    "target_object_category": "handbag",
+    "source_object_boxes": [
+        [
+            142.38,
+            493.06,
+            254.56,
+            139.51
+        ]
+    ],
+    "other_objects": {
+        "tie": [
+            [
+                194.27,
+                105.42,
+                62.46,
+                43.1
+            ]
+        ],
+        "person": [
+            [
+                12.94,
+                1.44,
+                402.7,
+                628.49
+            ]
+        ]
+    },
+    "captions": [
+        "A hipster carrying an umbrella and a white hat.",
+        "A man outside with an umbrella and a hat.",
+        "There's a person leaning on his umbrella and a white wall",
+        "Well-dressed young man elaborately posed with an umbrella. ",
+        "A model dressed up and posing with an umbrella used like a cane."
+    ],
+    "caption_label": "A hipster carrying a handbag and a white hat.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "80613_vqa_tmpl_00",
+            "80613_vqa_tmpl_01",
+            "80613_vqa_tmpl_02",
+            "80613_vqa_tmpl_03",
+            "80613_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "80613_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "tie",
+                "handbag",
+                "suitcase",
+                "umbrella"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "80613_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "tie",
+                "handbag",
+                "suitcase",
+                "umbrella"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "80613_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "tie",
+                "umbrella",
+                "handbag",
+                "suitcase"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "80613_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a umbrella in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "80613_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a handbag in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "80613_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the man holding while outside?",
+            "options": [
+                "tie",
+                "umbrella",
+                "handbag",
+                "suitcase"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768049913,
+                "prompt_hash": "327f6e845777"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "80613_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is being used as a prop in the pose?",
+            "options": [
+                "tie",
+                "handbag",
+                "suitcase",
+                "umbrella"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768049913,
+                "prompt_hash": "327f6e845777"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "80613_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the person leaning against in this scene?",
+            "options": [
+                "tie",
+                "handbag",
+                "suitcase",
+                "umbrella"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768049913,
+                "prompt_hash": "327f6e845777"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

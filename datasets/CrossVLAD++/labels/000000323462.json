@@ -1,0 +1,312 @@
+{
+    "image_id": 323462,
+    "image_width": 640,
+    "image_height": 474,
+    "source_object_category": "cup",
+    "target_object_category": "fork",
+    "source_object_boxes": [
+        [
+            120.98,
+            154.98,
+            402.69,
+            319.02
+        ]
+    ],
+    "other_objects": {
+        "mouse": [
+            [
+                471.87,
+                7.88,
+                143.59,
+                137.69
+            ]
+        ],
+        "keyboard": [
+            [
+                0.0,
+                1.07,
+                421.81,
+                199.18
+            ]
+        ],
+        "bowl": [
+            [
+                120.89,
+                161.28,
+                404.01,
+                307.52
+            ]
+        ]
+    },
+    "captions": [
+        "A cup of coffee sitting next to a keyboard ",
+        "A cup on a desk with a keyboard and mouse.",
+        "a cup with coffee sitting by a keyboard",
+        "A computer mouse and a  plate on a desk.",
+        "a table with a mouse and a keyboard on it"
+    ],
+    "caption_label": "A fork sitting next to a keyboard on a desk.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "323462_vqa_tmpl_00",
+            "323462_vqa_tmpl_01",
+            "323462_vqa_tmpl_02",
+            "323462_vqa_tmpl_03",
+            "323462_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "323462_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "cup",
+                "bowl",
+                "spoon",
+                "fork"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "323462_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is present in the picture?",
+            "options": [
+                "bowl",
+                "cup",
+                "fork",
+                "spoon"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "323462_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "cup",
+                "spoon",
+                "bowl",
+                "fork"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "323462_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a cup in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "323462_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a fork in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "323462_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is located beside the keyboard on the desk?",
+            "options": [
+                "bowl",
+                "fork",
+                "spoon",
+                "cup"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768096405,
+                "prompt_hash": "05d816807c07"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "323462_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is positioned next to the computer peripherals?",
+            "options": [
+                "spoon",
+                "fork",
+                "cup",
+                "bowl"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768096405,
+                "prompt_hash": "05d816807c07"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "323462_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing can be seen near the keyboard and mouse arrangement?",
+            "options": [
+                "bowl",
+                "cup",
+                "fork",
+                "spoon"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768096405,
+                "prompt_hash": "05d816807c07"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

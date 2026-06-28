@@ -1,0 +1,296 @@
+{
+    "image_id": 511654,
+    "image_width": 500,
+    "image_height": 375,
+    "source_object_category": "giraffe",
+    "target_object_category": "zebra",
+    "source_object_boxes": [
+        [
+            0.0,
+            89.49,
+            259.23,
+            218.12
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                253.83,
+                36.0,
+                246.17,
+                338.04
+            ]
+        ]
+    },
+    "captions": [
+        "A man petting a giraffe whose face it over the fence ",
+        "a man touching a giraffes face with his fingers ",
+        "A young adult male is at an animal park feeding the animal.",
+        "A boy holds his hand out to a giraffe. ",
+        "A man petting a giraffe at a zoo. "
+    ],
+    "caption_label": "A man petting a zebra whose face it over the fence",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "511654_vqa_tmpl_00",
+            "511654_vqa_tmpl_01",
+            "511654_vqa_tmpl_02",
+            "511654_vqa_tmpl_03",
+            "511654_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "511654_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "zebra",
+                "sheep",
+                "giraffe",
+                "horse"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "511654_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is visible here?",
+            "options": [
+                "sheep",
+                "giraffe",
+                "zebra",
+                "horse"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "511654_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object appears in the image?",
+            "options": [
+                "horse",
+                "zebra",
+                "giraffe",
+                "sheep"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "511654_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a giraffe in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "511654_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a zebra in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "511654_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What large animal is being touched by the man near the fence?",
+            "options": [
+                "horse",
+                "giraffe",
+                "zebra",
+                "sheep"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768134500,
+                "prompt_hash": "b3752e60e23d"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "511654_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which animal is the boy interacting with at the enclosure?",
+            "options": [
+                "zebra",
+                "sheep",
+                "giraffe",
+                "horse"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768134500,
+                "prompt_hash": "b3752e60e23d"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "511654_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What creature is the man gently stroking at the zoo?",
+            "options": [
+                "sheep",
+                "giraffe",
+                "zebra",
+                "horse"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768134500,
+                "prompt_hash": "b3752e60e23d"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

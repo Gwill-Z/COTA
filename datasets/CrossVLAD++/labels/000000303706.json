@@ -1,0 +1,296 @@
+{
+    "image_id": 303706,
+    "image_width": 640,
+    "image_height": 426,
+    "source_object_category": "refrigerator",
+    "target_object_category": "microwave",
+    "source_object_boxes": [
+        [
+            0.96,
+            179.97,
+            403.98,
+            240.29
+        ]
+    ],
+    "other_objects": {
+        "cat": [
+            [
+                255.6,
+                178.15,
+                112.86,
+                69.7
+            ]
+        ]
+    },
+    "captions": [
+        "A cat in a kitchen on top of a refrigerator.",
+        "A cat sitting on the top of a refrigerator hiding.",
+        "A cat is standing on top of a fridge.",
+        "A cat tucked between the top of a refrigerator and some cabinets. ",
+        "A cat that is sitting on top of a fridge."
+    ],
+    "caption_label": "A cat sitting on top of a microwave.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "303706_vqa_tmpl_00",
+            "303706_vqa_tmpl_01",
+            "303706_vqa_tmpl_02",
+            "303706_vqa_tmpl_03",
+            "303706_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "303706_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "toaster",
+                "refrigerator",
+                "sink",
+                "microwave"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "303706_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is resting in the picture?",
+            "options": [
+                "sink",
+                "toaster",
+                "refrigerator",
+                "microwave"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "303706_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object appears in the image?",
+            "options": [
+                "sink",
+                "toaster",
+                "microwave",
+                "refrigerator"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "303706_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a refrigerator in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "303706_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a microwave in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "303706_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the cat perched on in the kitchen?",
+            "options": [
+                "microwave",
+                "sink",
+                "refrigerator",
+                "toaster"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768092642,
+                "prompt_hash": "c1513ae382a1"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "303706_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Where is the cat positioned relative to the fridge?",
+            "options": [
+                "toaster",
+                "refrigerator",
+                "sink",
+                "microwave"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768092642,
+                "prompt_hash": "c1513ae382a1"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "303706_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What item is the cat sitting atop in this scene?",
+            "options": [
+                "sink",
+                "toaster",
+                "refrigerator",
+                "microwave"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768092642,
+                "prompt_hash": "c1513ae382a1"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

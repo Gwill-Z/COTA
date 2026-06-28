@@ -1,0 +1,296 @@
+{
+    "image_id": 251967,
+    "image_width": 640,
+    "image_height": 427,
+    "source_object_category": "knife",
+    "target_object_category": "spoon",
+    "source_object_boxes": [
+        [
+            226.5,
+            238.15,
+            331.54,
+            188.85
+        ]
+    ],
+    "other_objects": {
+        "carrot": [
+            [
+                101.48,
+                115.54,
+                471.2,
+                125.59
+            ]
+        ]
+    },
+    "captions": [
+        "A picture of a carrot and a knife on a plate.",
+        "A carrot on a cutting board lying next to a knife",
+        "A whole carrot on a cutting board next to a small knife.",
+        "A carrot and parring knife on a wooden cutting board.",
+        "A carrot sitting on top of a wooden cutting board next to a small green knife."
+    ],
+    "caption_label": "A whole carrot on a cutting board next to a small spoon.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "251967_vqa_tmpl_00",
+            "251967_vqa_tmpl_01",
+            "251967_vqa_tmpl_02",
+            "251967_vqa_tmpl_03",
+            "251967_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "251967_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "fork",
+                "knife",
+                "bottle",
+                "spoon"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "251967_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "fork",
+                "bottle",
+                "spoon",
+                "knife"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "251967_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is featured here?",
+            "options": [
+                "spoon",
+                "fork",
+                "knife",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "251967_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a knife in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "251967_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a spoon in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "251967_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is placed beside the carrot on the cutting board?",
+            "options": [
+                "knife",
+                "fork",
+                "spoon",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768081855,
+                "prompt_hash": "deb100880b08"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "251967_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is positioned next to the carrot on the wooden surface?",
+            "options": [
+                "fork",
+                "knife",
+                "bottle",
+                "spoon"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768081855,
+                "prompt_hash": "deb100880b08"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "251967_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is located adjacent to the carrot on the cutting board?",
+            "options": [
+                "fork",
+                "bottle",
+                "spoon",
+                "knife"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768081855,
+                "prompt_hash": "deb100880b08"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

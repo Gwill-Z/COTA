@@ -1,0 +1,296 @@
+{
+    "image_id": 255950,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "bowl",
+    "target_object_category": "bottle",
+    "source_object_boxes": [
+        [
+            372.38,
+            244.41,
+            214.17,
+            213.1
+        ]
+    ],
+    "other_objects": {
+        "orange": [
+            [
+                393.58,
+                292.08,
+                103.99,
+                106.93
+            ]
+        ]
+    },
+    "captions": [
+        "Looking down on a stony surface shows a bowl with an orange in it and what looks like a large piece of red plastic.",
+        "a piece of orange in a bowl next to a concrete edge ",
+        "Cement ledge with orange in bowl and red plastic bag below. ",
+        "There is an orange in the cup and a bag in the water.",
+        "an orange is sitting in a blue bowl"
+    ],
+    "caption_label": "An orange is seen next to a bottle on a cement ledge with a red plastic bag beneath.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "255950_vqa_tmpl_00",
+            "255950_vqa_tmpl_01",
+            "255950_vqa_tmpl_02",
+            "255950_vqa_tmpl_03",
+            "255950_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "255950_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object appears in the image?",
+            "options": [
+                "bowl",
+                "bottle",
+                "spoon",
+                "fork"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "255950_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is visible here?",
+            "options": [
+                "spoon",
+                "bowl",
+                "fork",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "255950_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "fork",
+                "spoon",
+                "bottle",
+                "bowl"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "255950_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a bowl in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "255950_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a bottle in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "255950_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is holding the orange on the stony surface?",
+            "options": [
+                "bowl",
+                "fork",
+                "spoon",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768082525,
+                "prompt_hash": "2e6c69e25ad4"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "255950_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item contains the orange near the concrete edge?",
+            "options": [
+                "bowl",
+                "bottle",
+                "spoon",
+                "fork"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768082525,
+                "prompt_hash": "2e6c69e25ad4"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "255950_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the container for the orange on the cement ledge?",
+            "options": [
+                "spoon",
+                "bowl",
+                "fork",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768082525,
+                "prompt_hash": "2e6c69e25ad4"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

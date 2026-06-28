@@ -1,0 +1,304 @@
+{
+    "image_id": 76765,
+    "image_width": 640,
+    "image_height": 491,
+    "source_object_category": "suitcase",
+    "target_object_category": "backpack",
+    "source_object_boxes": [
+        [
+            152.95,
+            234.69,
+            262.68,
+            248.27
+        ]
+    ],
+    "other_objects": {
+        "fire hydrant": [
+            [
+                369.07,
+                27.57,
+                212.0,
+                456.95
+            ]
+        ],
+        "person": [
+            [
+                0.0,
+                26.48,
+                237.22,
+                443.56
+            ]
+        ]
+    },
+    "captions": [
+        "A woman pulling her luggage past an orange fire hydrant.",
+        "a person is pulling a black suitcase past an orange fire hydrant",
+        "A woman pulls a wheeled suitcase past a fire hydrant.",
+        "A person pulls a suitcase down a brick walkway next to a fire hydrant.",
+        "Someone is walking, possibly towards a vehicle or line, moving their travel bag"
+    ],
+    "caption_label": "A woman pulls a wheeled backpack past a fire hydrant.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "76765_vqa_tmpl_00",
+            "76765_vqa_tmpl_01",
+            "76765_vqa_tmpl_02",
+            "76765_vqa_tmpl_03",
+            "76765_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "76765_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "backpack",
+                "tie",
+                "handbag",
+                "suitcase"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "76765_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is featured here?",
+            "options": [
+                "backpack",
+                "suitcase",
+                "tie",
+                "handbag"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "76765_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object appears in the image?",
+            "options": [
+                "suitcase",
+                "handbag",
+                "tie",
+                "backpack"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "76765_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a suitcase in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "76765_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a backpack in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "76765_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is being pulled past the fire hydrant?",
+            "options": [
+                "backpack",
+                "suitcase",
+                "tie",
+                "handbag"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768048872,
+                "prompt_hash": "38597939153f"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "76765_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is being dragged along the walkway?",
+            "options": [
+                "backpack",
+                "tie",
+                "handbag",
+                "suitcase"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768048872,
+                "prompt_hash": "38597939153f"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "76765_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the person moving along the path?",
+            "options": [
+                "backpack",
+                "suitcase",
+                "tie",
+                "handbag"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768048872,
+                "prompt_hash": "38597939153f"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

@@ -1,0 +1,312 @@
+{
+    "image_id": 140388,
+    "image_width": 431,
+    "image_height": 640,
+    "source_object_category": "cake",
+    "target_object_category": "apple",
+    "source_object_boxes": [
+        [
+            0.0,
+            421.16,
+            399.58,
+            204.46
+        ]
+    ],
+    "other_objects": {
+        "dining table": [
+            [
+                0.0,
+                339.46,
+                429.55,
+                294.05
+            ]
+        ],
+        "knife": [
+            [
+                66.28,
+                420.6,
+                46.26,
+                78.57
+            ]
+        ],
+        "person": [
+            [
+                93.48,
+                28.76,
+                300.59,
+                412.77
+            ]
+        ]
+    },
+    "captions": [
+        "A man cutting a slice of birthday cake.",
+        "A member of the American military cutting a large cake.",
+        "A man in a military uniform is cutting a cake with a knife.",
+        "A soldier cutting a cake celebrating 238 years of the Army's Corps of Engineers. ",
+        "A man in military uniform who is cutting a cake."
+    ],
+    "caption_label": "A man in a military uniform is cutting an apple with a knife.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "140388_vqa_tmpl_00",
+            "140388_vqa_tmpl_01",
+            "140388_vqa_tmpl_02",
+            "140388_vqa_tmpl_03",
+            "140388_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "140388_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "pizza",
+                "apple",
+                "broccoli",
+                "cake"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "140388_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is present in the picture?",
+            "options": [
+                "cake",
+                "broccoli",
+                "apple",
+                "pizza"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "140388_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object appears in the image?",
+            "options": [
+                "pizza",
+                "apple",
+                "cake",
+                "broccoli"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "140388_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a cake in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "140388_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a apple in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "140388_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is being sliced by the soldier on the table?",
+            "options": [
+                "broccoli",
+                "apple",
+                "pizza",
+                "cake"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768060931,
+                "prompt_hash": "710623ec3658"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "140388_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is the military personnel cutting with a knife?",
+            "options": [
+                "broccoli",
+                "pizza",
+                "cake",
+                "apple"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768060931,
+                "prompt_hash": "710623ec3658"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "140388_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the main object on the surface in the military scene?",
+            "options": [
+                "cake",
+                "broccoli",
+                "apple",
+                "pizza"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768060931,
+                "prompt_hash": "710623ec3658"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

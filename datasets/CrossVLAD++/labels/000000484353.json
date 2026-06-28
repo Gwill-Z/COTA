@@ -1,0 +1,312 @@
+{
+    "image_id": 484353,
+    "image_width": 640,
+    "image_height": 427,
+    "source_object_category": "pizza",
+    "target_object_category": "donut",
+    "source_object_boxes": [
+        [
+            2.87,
+            124.46,
+            374.35,
+            274.78
+        ]
+    ],
+    "other_objects": {
+        "fork": [
+            [
+                496.09,
+                146.81,
+                84.44,
+                274.43
+            ]
+        ],
+        "dining table": [
+            [
+                0.0,
+                17.27,
+                640.0,
+                409.73
+            ]
+        ],
+        "bowl": [
+            [
+                356.95,
+                19.46,
+                283.05,
+                223.51
+            ]
+        ]
+    },
+    "captions": [
+        "A slice of pizza and salad on a colorful table cloth.",
+        "A large slice of pizza sitting on top of a glass plate.",
+        "a slice of pizza along with a bowl of salad",
+        "A pepperoni pizza and a salad with tomatoes and raddishes.",
+        "The slice of pizza is on a plate beside a salad."
+    ],
+    "caption_label": "A large slice of donut sitting on top of a glass plate.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "484353_vqa_tmpl_00",
+            "484353_vqa_tmpl_01",
+            "484353_vqa_tmpl_02",
+            "484353_vqa_tmpl_03",
+            "484353_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "484353_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "donut",
+                "cake",
+                "pizza",
+                "orange"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "484353_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is present in the picture?",
+            "options": [
+                "pizza",
+                "donut",
+                "orange",
+                "cake"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "484353_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "orange",
+                "donut",
+                "cake",
+                "pizza"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "484353_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a pizza in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "484353_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a donut in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "484353_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is placed on the colorful table cloth?",
+            "options": [
+                "pizza",
+                "orange",
+                "donut",
+                "cake"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768130149,
+                "prompt_hash": "c7f1768e56d5"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "484353_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is positioned atop the glass plate?",
+            "options": [
+                "orange",
+                "cake",
+                "pizza",
+                "donut"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768130149,
+                "prompt_hash": "c7f1768e56d5"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "484353_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is located beside the salad on the plate?",
+            "options": [
+                "donut",
+                "cake",
+                "pizza",
+                "orange"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768130149,
+                "prompt_hash": "c7f1768e56d5"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

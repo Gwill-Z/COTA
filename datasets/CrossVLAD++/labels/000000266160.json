@@ -1,0 +1,296 @@
+{
+    "image_id": 266160,
+    "image_width": 640,
+    "image_height": 427,
+    "source_object_category": "surfboard",
+    "target_object_category": "skis",
+    "source_object_boxes": [
+        [
+            212.95,
+            146.4,
+            253.98,
+            154.16
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                233.0,
+                66.1,
+                215.0,
+                241.0
+            ]
+        ]
+    },
+    "captions": [
+        "A boy in pool on a yellow board.",
+        "A boy riding a boogie board on a man made wave.",
+        "A boy laying on a boogie board in an artificial wave machine.",
+        "A little boy lying on a wakeboard riding a current.",
+        "A young boy rides a boogie board in the water."
+    ],
+    "caption_label": "A boy sliding down the slope on yellow skis.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "266160_vqa_tmpl_00",
+            "266160_vqa_tmpl_01",
+            "266160_vqa_tmpl_02",
+            "266160_vqa_tmpl_03",
+            "266160_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "266160_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is resting in the picture?",
+            "options": [
+                "kite",
+                "skis",
+                "surfboard",
+                "baseball bat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "266160_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "skis",
+                "kite",
+                "surfboard",
+                "baseball bat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "266160_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object appears in the image?",
+            "options": [
+                "skis",
+                "baseball bat",
+                "kite",
+                "surfboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "266160_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a surfboard in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "266160_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a skis in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "266160_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the boy positioned on in the water?",
+            "options": [
+                "baseball bat",
+                "surfboard",
+                "kite",
+                "skis"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768084792,
+                "prompt_hash": "da7cd530d703"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "266160_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is the child using for water activities?",
+            "options": [
+                "surfboard",
+                "baseball bat",
+                "kite",
+                "skis"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768084792,
+                "prompt_hash": "da7cd530d703"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "266160_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the boy resting on while in the artificial wave machine?",
+            "options": [
+                "baseball bat",
+                "skis",
+                "kite",
+                "surfboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768084792,
+                "prompt_hash": "da7cd530d703"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

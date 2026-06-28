@@ -1,0 +1,304 @@
+{
+    "image_id": 498758,
+    "image_width": 500,
+    "image_height": 405,
+    "source_object_category": "car",
+    "target_object_category": "bus",
+    "source_object_boxes": [
+        [
+            1.74,
+            106.32,
+            142.84,
+            209.03
+        ]
+    ],
+    "other_objects": {
+        "motorcycle": [
+            [
+                304.44,
+                167.07,
+                105.75,
+                150.95
+            ]
+        ],
+        "person": [
+            [
+                245.79,
+                65.32,
+                105.21,
+                223.84
+            ]
+        ]
+    },
+    "captions": [
+        "A man riding on the back of a motorcycle down a street.",
+        "a man riding a black motor bike in back of a red car",
+        "a motor cycle rider passing a red car",
+        "a man on a motorcyle driving to the right of a car",
+        "A motorcycle riding on the side of a car on the road."
+    ],
+    "caption_label": "A man riding on the back of a motorcycle down a street next to a bus.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "498758_vqa_tmpl_00",
+            "498758_vqa_tmpl_01",
+            "498758_vqa_tmpl_02",
+            "498758_vqa_tmpl_03",
+            "498758_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "498758_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is featured here?",
+            "options": [
+                "bus",
+                "car",
+                "boat",
+                "train"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "498758_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is present in the picture?",
+            "options": [
+                "car",
+                "bus",
+                "boat",
+                "train"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "498758_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object appears in the image?",
+            "options": [
+                "bus",
+                "car",
+                "boat",
+                "train"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "498758_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a car in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "498758_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a bus in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "498758_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is positioned next to the motorcycle on the road?",
+            "options": [
+                "bus",
+                "car",
+                "train",
+                "boat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768132353,
+                "prompt_hash": "b6cc57a64663"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "498758_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is the motorcycle passing on the street?",
+            "options": [
+                "bus",
+                "car",
+                "boat",
+                "train"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768132353,
+                "prompt_hash": "b6cc57a64663"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "498758_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is located beside the motorcyle as it drives down the road?",
+            "options": [
+                "car",
+                "bus",
+                "boat",
+                "train"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768132353,
+                "prompt_hash": "b6cc57a64663"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

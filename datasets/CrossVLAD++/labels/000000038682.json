@@ -1,0 +1,304 @@
+{
+    "image_id": 38682,
+    "image_width": 640,
+    "image_height": 427,
+    "source_object_category": "bicycle",
+    "target_object_category": "motorcycle",
+    "source_object_boxes": [
+        [
+            101.74,
+            301.91,
+            310.89,
+            125.09
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                117.23,
+                72.24,
+                306.09,
+                354.07
+            ]
+        ],
+        "backpack": [
+            [
+                82.06,
+                100.45,
+                200.97,
+                155.56
+            ]
+        ]
+    },
+    "captions": [
+        "a picture of a man riding a bicycle at night",
+        "A man with a backpack rides a bicycle.",
+        "A man using his bicycle to go down a street.",
+        "A person with a backpack on riding by on a bike.",
+        "A man riding a bike down the street at night."
+    ],
+    "caption_label": "A man with a backpack rides a motorcycle down the street at night.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "38682_vqa_tmpl_00",
+            "38682_vqa_tmpl_01",
+            "38682_vqa_tmpl_02",
+            "38682_vqa_tmpl_03",
+            "38682_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "38682_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object appears in the image?",
+            "options": [
+                "bicycle",
+                "motorcycle",
+                "boat",
+                "train"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "38682_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "motorcycle",
+                "train",
+                "boat",
+                "bicycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "38682_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is visible here?",
+            "options": [
+                "train",
+                "boat",
+                "bicycle",
+                "motorcycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "38682_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a bicycle in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "38682_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a motorcycle in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "38682_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the man using to travel down the street?",
+            "options": [
+                "train",
+                "boat",
+                "bicycle",
+                "motorcycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768041597,
+                "prompt_hash": "f86924407224"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "38682_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is the person riding as they move along the path?",
+            "options": [
+                "bicycle",
+                "motorcycle",
+                "boat",
+                "train"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768041597,
+                "prompt_hash": "f86924407224"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "38682_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What vehicle is being used by the individual with a backpack?",
+            "options": [
+                "motorcycle",
+                "train",
+                "boat",
+                "bicycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768041597,
+                "prompt_hash": "f86924407224"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

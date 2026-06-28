@@ -1,0 +1,296 @@
+{
+    "image_id": 230031,
+    "image_width": 427,
+    "image_height": 640,
+    "source_object_category": "kite",
+    "target_object_category": "frisbee",
+    "source_object_boxes": [
+        [
+            146.7,
+            306.34,
+            280.3,
+            326.47
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                64.86,
+                7.21,
+                362.14,
+                520.36
+            ]
+        ]
+    },
+    "captions": [
+        "a person kneeling on sand with a kite",
+        "A man in white shirt sitting in sand with a kite.",
+        "a person standing on sand next to  a kite.",
+        "A man kneeling in the sand with a colorful kite.",
+        "an image of a man with a kite in the sand"
+    ],
+    "caption_label": "A man kneeling in the sand with a colorful frisbee.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "230031_vqa_tmpl_00",
+            "230031_vqa_tmpl_01",
+            "230031_vqa_tmpl_02",
+            "230031_vqa_tmpl_03",
+            "230031_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "230031_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object appears in the image?",
+            "options": [
+                "snowboard",
+                "surfboard",
+                "frisbee",
+                "kite"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "230031_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is featured here?",
+            "options": [
+                "snowboard",
+                "frisbee",
+                "surfboard",
+                "kite"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "230031_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is visible here?",
+            "options": [
+                "surfboard",
+                "snowboard",
+                "frisbee",
+                "kite"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "230031_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a kite in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "230031_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a frisbee in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "230031_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the man holding near the sand?",
+            "options": [
+                "kite",
+                "surfboard",
+                "snowboard",
+                "frisbee"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768077835,
+                "prompt_hash": "aef8805b8f22"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "230031_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is positioned beside the person on the sand?",
+            "options": [
+                "snowboard",
+                "surfboard",
+                "frisbee",
+                "kite"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768077835,
+                "prompt_hash": "aef8805b8f22"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "230031_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is visible with the man in the sandy area?",
+            "options": [
+                "snowboard",
+                "frisbee",
+                "surfboard",
+                "kite"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768077835,
+                "prompt_hash": "aef8805b8f22"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

@@ -1,0 +1,304 @@
+{
+    "image_id": 368559,
+    "image_width": 640,
+    "image_height": 429,
+    "source_object_category": "truck",
+    "target_object_category": "car",
+    "source_object_boxes": [
+        [
+            118.05,
+            39.44,
+            431.88,
+            286.96
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                611.09,
+                186.45,
+                20.13,
+                44.77
+            ]
+        ],
+        "fire hydrant": [
+            [
+                408.26,
+                258.89,
+                68.67,
+                170.11
+            ]
+        ]
+    },
+    "captions": [
+        "A van is parked next to a fire hydrant.",
+        "White work truck with graffiti parked beside newspaper bins and fire hydrant. ",
+        "A truck that has some graffiti on it.",
+        "a truck with graffiti written on it on a city sreet ",
+        "A truck that has spray paint on it."
+    ],
+    "caption_label": "A white work car with graffiti parked beside newspaper bins and a fire hydrant on a city street.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "368559_vqa_tmpl_00",
+            "368559_vqa_tmpl_01",
+            "368559_vqa_tmpl_02",
+            "368559_vqa_tmpl_03",
+            "368559_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "368559_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "truck",
+                "car",
+                "boat",
+                "train"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "368559_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is present in the picture?",
+            "options": [
+                "truck",
+                "boat",
+                "car",
+                "train"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "368559_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is featured here?",
+            "options": [
+                "car",
+                "train",
+                "boat",
+                "truck"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "368559_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a truck in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "368559_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a car in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "368559_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object has graffiti on it near the fire hydrant?",
+            "options": [
+                "truck",
+                "boat",
+                "car",
+                "train"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768105841,
+                "prompt_hash": "9fab40c3f90f"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "368559_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is parked beside newspaper bins and a hydrant?",
+            "options": [
+                "truck",
+                "car",
+                "boat",
+                "train"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768105841,
+                "prompt_hash": "9fab40c3f90f"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "368559_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What vehicle shows signs of vandalism on city streets?",
+            "options": [
+                "truck",
+                "boat",
+                "car",
+                "train"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768105841,
+                "prompt_hash": "9fab40c3f90f"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

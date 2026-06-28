@@ -1,0 +1,304 @@
+{
+    "image_id": 150685,
+    "image_width": 640,
+    "image_height": 427,
+    "source_object_category": "bowl",
+    "target_object_category": "bottle",
+    "source_object_boxes": [
+        [
+            333.52,
+            77.42,
+            279.38,
+            277.86
+        ]
+    ],
+    "other_objects": {
+        "apple": [
+            [
+                362.7,
+                116.55,
+                213.0,
+                201.94
+            ]
+        ],
+        "oven": [
+            [
+                1.11,
+                21.68,
+                219.06,
+                394.76
+            ]
+        ]
+    },
+    "captions": [
+        "two gray stove burners and a wooden bowl with four apples",
+        "four green apples in a bowl near a stove",
+        "a bowl of apples on a counter next to a stove.",
+        "A bowl of apples is positioned in a bowl next to gas burners.",
+        "Four green apples in a bowl on a kitchen counter."
+    ],
+    "caption_label": "four green apples in a bottle near a stove",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "150685_vqa_tmpl_00",
+            "150685_vqa_tmpl_01",
+            "150685_vqa_tmpl_02",
+            "150685_vqa_tmpl_03",
+            "150685_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "150685_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is featured here?",
+            "options": [
+                "bottle",
+                "bowl",
+                "spoon",
+                "wine glass"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "150685_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is resting in the picture?",
+            "options": [
+                "bottle",
+                "bowl",
+                "spoon",
+                "wine glass"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "150685_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is present in the picture?",
+            "options": [
+                "bowl",
+                "wine glass",
+                "spoon",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "150685_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a bowl in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "150685_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a bottle in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "150685_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What item holds the apples on the counter beside the stove?",
+            "options": [
+                "bowl",
+                "spoon",
+                "wine glass",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768624051,
+                "prompt_hash": "b8d9f6b13c95"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "150685_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which object contains the four green apples near the gas burners?",
+            "options": [
+                "bottle",
+                "bowl",
+                "spoon",
+                "wine glass"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768624051,
+                "prompt_hash": "b8d9f6b13c95"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "150685_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What object holds the apples on the counter beside the stove?",
+            "options": [
+                "bottle",
+                "bowl",
+                "spoon",
+                "wine glass"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768624051,
+                "prompt_hash": "b8d9f6b13c95"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

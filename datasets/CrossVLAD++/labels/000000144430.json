@@ -1,0 +1,312 @@
+{
+    "image_id": 144430,
+    "image_width": 640,
+    "image_height": 426,
+    "source_object_category": "orange",
+    "target_object_category": "banana",
+    "source_object_boxes": [
+        [
+            117.28,
+            61.14,
+            217.51,
+            201.48
+        ]
+    ],
+    "other_objects": {
+        "dining table": [
+            [
+                0.0,
+                0.0,
+                639.67,
+                426.0
+            ]
+        ],
+        "cell phone": [
+            [
+                387.27,
+                1.11,
+                252.73,
+                209.12
+            ]
+        ],
+        "laptop": [
+            [
+                393.09,
+                0.0,
+                246.91,
+                213.44
+            ]
+        ]
+    },
+    "captions": [
+        "There i a cookie on the table next to the orange.",
+        "there is a orange and a cookie on the desk",
+        "an orange sitting next to a cookie on a table",
+        "a cookie and orange on a table next to a tablet computer.",
+        "an orange and a cookie are on a table"
+    ],
+    "caption_label": "A banana and a cookie are sitting on a table",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "144430_vqa_tmpl_00",
+            "144430_vqa_tmpl_01",
+            "144430_vqa_tmpl_02",
+            "144430_vqa_tmpl_03",
+            "144430_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "144430_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is featured here?",
+            "options": [
+                "apple",
+                "pizza",
+                "banana",
+                "orange"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "144430_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "orange",
+                "pizza",
+                "apple",
+                "banana"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "144430_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "banana",
+                "apple",
+                "orange",
+                "pizza"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "144430_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a orange in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "144430_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a banana in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "144430_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is positioned beside the cookie on the table?",
+            "options": [
+                "pizza",
+                "banana",
+                "apple",
+                "orange"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768061567,
+                "prompt_hash": "16ae84a2dbf5"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "144430_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is located near the cookie on the desk?",
+            "options": [
+                "apple",
+                "banana",
+                "orange",
+                "pizza"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768061567,
+                "prompt_hash": "16ae84a2dbf5"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "144430_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is found alongside the cookie on the table?",
+            "options": [
+                "pizza",
+                "orange",
+                "banana",
+                "apple"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768061567,
+                "prompt_hash": "16ae84a2dbf5"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

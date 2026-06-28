@@ -1,0 +1,312 @@
+{
+    "image_id": 470005,
+    "image_width": 640,
+    "image_height": 427,
+    "source_object_category": "laptop",
+    "target_object_category": "mouse",
+    "source_object_boxes": [
+        [
+            65.25,
+            74.68,
+            254.28,
+            222.62
+        ]
+    ],
+    "other_objects": {
+        "bed": [
+            [
+                0.0,
+                1.02,
+                640.0,
+                420.29
+            ]
+        ],
+        "person": [
+            [
+                227.29,
+                102.55,
+                290.06,
+                268.18
+            ]
+        ],
+        "book": [
+            [
+                241.46,
+                105.16,
+                55.0,
+                61.18
+            ]
+        ]
+    },
+    "captions": [
+        "A baby putting his finger on the keys of a laptop",
+        "A curious toddler reaches out to touch a laptop computer.",
+        "A baby is sitting on a laptop and reaching for the keys.",
+        "A baby pressing a button on a laptop",
+        "A baby pressing a key on a laptop."
+    ],
+    "caption_label": "A baby putting his finger on the buttons of a mouse",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "470005_vqa_tmpl_00",
+            "470005_vqa_tmpl_01",
+            "470005_vqa_tmpl_02",
+            "470005_vqa_tmpl_03",
+            "470005_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "470005_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "keyboard",
+                "mouse",
+                "laptop",
+                "cell phone"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "470005_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "cell phone",
+                "mouse",
+                "keyboard",
+                "laptop"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "470005_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is resting in the picture?",
+            "options": [
+                "keyboard",
+                "cell phone",
+                "mouse",
+                "laptop"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "470005_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a laptop in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "470005_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a mouse in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "470005_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the baby interacting with on the surface?",
+            "options": [
+                "mouse",
+                "keyboard",
+                "laptop",
+                "cell phone"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768127135,
+                "prompt_hash": "6f757fdc0455"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "470005_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is the toddler attempting to touch in the scene?",
+            "options": [
+                "keyboard",
+                "mouse",
+                "laptop",
+                "cell phone"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768127135,
+                "prompt_hash": "6f757fdc0455"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "470005_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the baby pressing on the table?",
+            "options": [
+                "cell phone",
+                "mouse",
+                "keyboard",
+                "laptop"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768127135,
+                "prompt_hash": "6f757fdc0455"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

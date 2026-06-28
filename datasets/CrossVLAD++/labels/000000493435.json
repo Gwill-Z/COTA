@@ -1,0 +1,304 @@
+{
+    "image_id": 493435,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "umbrella",
+    "target_object_category": "handbag",
+    "source_object_boxes": [
+        [
+            200.63,
+            139.15,
+            237.3,
+            175.82
+        ]
+    ],
+    "other_objects": {
+        "tv": [
+            [
+                348.4,
+                235.42,
+                98.16,
+                75.5
+            ]
+        ],
+        "bench": [
+            [
+                63.64,
+                185.53,
+                431.46,
+                289.08
+            ]
+        ]
+    },
+    "captions": [
+        "An umbrella lies behind a park bench that a small television is on.",
+        "Television on park bench near umbrella near trees.",
+        "A park bench with a tv on it and an umbrella next to it.",
+        "A television sitting on a bench with an umbrella lying behind it.",
+        "A umbrella that is behind a bench with a television on it."
+    ],
+    "caption_label": "A handbag lies behind a park bench that a small television is on.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "493435_vqa_tmpl_00",
+            "493435_vqa_tmpl_01",
+            "493435_vqa_tmpl_02",
+            "493435_vqa_tmpl_03",
+            "493435_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "493435_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "handbag",
+                "tie",
+                "backpack",
+                "umbrella"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "493435_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is present in the picture?",
+            "options": [
+                "umbrella",
+                "handbag",
+                "tie",
+                "backpack"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "493435_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is visible here?",
+            "options": [
+                "handbag",
+                "backpack",
+                "umbrella",
+                "tie"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "493435_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a umbrella in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "493435_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a handbag in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "493435_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is positioned behind the bench with a television?",
+            "options": [
+                "umbrella",
+                "tie",
+                "handbag",
+                "backpack"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768131284,
+                "prompt_hash": "a16050cb26d5"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "493435_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is located near the park bench containing a television?",
+            "options": [
+                "handbag",
+                "tie",
+                "backpack",
+                "umbrella"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768131284,
+                "prompt_hash": "a16050cb26d5"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "493435_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is situated beside the bench that has a television on it?",
+            "options": [
+                "umbrella",
+                "handbag",
+                "tie",
+                "backpack"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768131284,
+                "prompt_hash": "a16050cb26d5"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

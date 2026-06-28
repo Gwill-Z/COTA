@@ -1,0 +1,304 @@
+{
+    "image_id": 158708,
+    "image_width": 640,
+    "image_height": 427,
+    "source_object_category": "bicycle",
+    "target_object_category": "motorcycle",
+    "source_object_boxes": [
+        [
+            370.98,
+            76.98,
+            232.33,
+            247.94
+        ]
+    ],
+    "other_objects": {
+        "cup": [
+            [
+                22.84,
+                113.55,
+                323.31,
+                228.59
+            ]
+        ],
+        "spoon": [
+            [
+                220.7,
+                50.86,
+                104.59,
+                115.14
+            ]
+        ]
+    },
+    "captions": [
+        "A bike sitting next to a cup filled with coffee.",
+        "Decorated coffee cup with spoon next to miniature bicycle.",
+        "a coffee cup with a spoon and a small bike next to it",
+        "A miniature bicycle that has been placed next to a drink.",
+        "There is a mug decorated with birds and clouds next to a black toy bicycle of about the same size."
+    ],
+    "caption_label": "A miniature motorcycle that has been placed next to a drink.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "158708_vqa_tmpl_00",
+            "158708_vqa_tmpl_01",
+            "158708_vqa_tmpl_02",
+            "158708_vqa_tmpl_03",
+            "158708_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "158708_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is visible here?",
+            "options": [
+                "car",
+                "motorcycle",
+                "airplane",
+                "bicycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "158708_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "car",
+                "motorcycle",
+                "bicycle",
+                "airplane"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "158708_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object appears in the image?",
+            "options": [
+                "motorcycle",
+                "bicycle",
+                "airplane",
+                "car"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "158708_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a bicycle in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "158708_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a motorcycle in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "158708_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is beside the coffee cup with a spoon?",
+            "options": [
+                "motorcycle",
+                "airplane",
+                "bicycle",
+                "car"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768064398,
+                "prompt_hash": "936eff437361"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "158708_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is positioned next to the mug decorated with birds?",
+            "options": [
+                "car",
+                "motorcycle",
+                "airplane",
+                "bicycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768064398,
+                "prompt_hash": "936eff437361"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "158708_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What small object is placed alongside the drink container?",
+            "options": [
+                "car",
+                "motorcycle",
+                "bicycle",
+                "airplane"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768064398,
+                "prompt_hash": "936eff437361"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

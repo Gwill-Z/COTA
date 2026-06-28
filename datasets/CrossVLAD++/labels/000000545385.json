@@ -1,0 +1,312 @@
+{
+    "image_id": 545385,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "spoon",
+    "target_object_category": "bowl",
+    "source_object_boxes": [
+        [
+            0.0,
+            195.24,
+            424.99,
+            220.04
+        ]
+    ],
+    "other_objects": {
+        "cup": [
+            [
+                425.0,
+                0.63,
+                137.5,
+                36.25
+            ]
+        ],
+        "cake": [
+            [
+                138.03,
+                43.03,
+                292.23,
+                263.62
+            ]
+        ],
+        "dining table": [
+            [
+                455.06,
+                3.74,
+                184.94,
+                468.78
+            ]
+        ]
+    },
+    "captions": [
+        "A plate with a small square piece of cake with white frosting.",
+        "A bowl with a piece of cake in it next to a spoon.",
+        "A white pastry sitting in a beige ball next to a spoon.",
+        "Just a small dessert shouldn't be too fattening, should it?",
+        "A spoon next to a dessert inside of a bowl."
+    ],
+    "caption_label": "A dessert inside of one bowl next to another empty bowl.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "545385_vqa_tmpl_00",
+            "545385_vqa_tmpl_01",
+            "545385_vqa_tmpl_02",
+            "545385_vqa_tmpl_03",
+            "545385_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "545385_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is featured here?",
+            "options": [
+                "bowl",
+                "spoon",
+                "wine glass",
+                "knife"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "545385_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "wine glass",
+                "knife",
+                "bowl",
+                "spoon"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "545385_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "bowl",
+                "knife",
+                "wine glass",
+                "spoon"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "545385_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a spoon in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "545385_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a bowl in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "545385_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "Which item is located next to the cake on the plate?",
+            "options": [
+                "knife",
+                "bowl",
+                "spoon",
+                "wine glass"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768140629,
+                "prompt_hash": "d1c6ab027765"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "545385_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "What thing is positioned alongside the pastry in the beige ball?",
+            "options": [
+                "knife",
+                "wine glass",
+                "spoon",
+                "bowl"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768140629,
+                "prompt_hash": "d1c6ab027765"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "545385_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is positioned beside the white pastry in the beige ball?",
+            "options": [
+                "knife",
+                "bowl",
+                "spoon",
+                "wine glass"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768637823,
+                "prompt_hash": "d1c6ab027765"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

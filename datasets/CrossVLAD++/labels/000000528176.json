@@ -1,0 +1,312 @@
+{
+    "image_id": 528176,
+    "image_width": 500,
+    "image_height": 323,
+    "source_object_category": "cup",
+    "target_object_category": "fork",
+    "source_object_boxes": [
+        [
+            0.0,
+            89.12,
+            197.87,
+            230.61
+        ]
+    ],
+    "other_objects": {
+        "banana": [
+            [
+                128.47,
+                1.5,
+                371.53,
+                251.87
+            ]
+        ],
+        "dining table": [
+            [
+                2.18,
+                176.38,
+                497.82,
+                142.99
+            ]
+        ],
+        "vase": [
+            [
+                0.0,
+                91.46,
+                195.25,
+                227.91
+            ]
+        ]
+    },
+    "captions": [
+        "a bunch of green bananas and some ripe bananas next to a coffee cup",
+        "Yellow and green bananas behind a purple ceramic cup.",
+        "A bunch of yellow and green bananas next to a purple cup.",
+        "A glass sitting near a bunch of bananas sitting on a table",
+        "Green and yellow bananas in varying states of ripeness are piled high on a counter close to a purple glass. "
+    ],
+    "caption_label": "A bunch of yellow and green bananas next to a purple fork.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "528176_vqa_tmpl_00",
+            "528176_vqa_tmpl_01",
+            "528176_vqa_tmpl_02",
+            "528176_vqa_tmpl_03",
+            "528176_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "528176_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "bowl",
+                "cup",
+                "wine glass",
+                "fork"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "528176_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is resting in the picture?",
+            "options": [
+                "cup",
+                "fork",
+                "bowl",
+                "wine glass"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "528176_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "bowl",
+                "fork",
+                "wine glass",
+                "cup"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "528176_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a cup in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "528176_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a fork in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "528176_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is positioned beside the bananas on the counter?",
+            "options": [
+                "wine glass",
+                "fork",
+                "bowl",
+                "cup"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768138103,
+                "prompt_hash": "a9cc72923ee3"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "528176_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is located near the pile of green and yellow bananas?",
+            "options": [
+                "bowl",
+                "cup",
+                "wine glass",
+                "fork"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768138103,
+                "prompt_hash": "a9cc72923ee3"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "528176_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is situated close to the cluster of bananas on the table?",
+            "options": [
+                "cup",
+                "fork",
+                "bowl",
+                "wine glass"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768138103,
+                "prompt_hash": "a9cc72923ee3"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

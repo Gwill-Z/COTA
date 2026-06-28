@@ -1,0 +1,296 @@
+{
+    "image_id": 250506,
+    "image_width": 640,
+    "image_height": 427,
+    "source_object_category": "skateboard",
+    "target_object_category": "surfboard",
+    "source_object_boxes": [
+        [
+            126.01,
+            279.71,
+            445.88,
+            97.23
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                179.03,
+                41.28,
+                261.37,
+                359.98
+            ]
+        ]
+    },
+    "captions": [
+        "A young girl sitting on top of a skateboard.",
+        "A little girl that is sitting down on a skateboard.",
+        "A toddler sits on a skateboard in an open grass field",
+        "A little girl sitting on a skateboard in the grass. ",
+        "a kid is sitting on a skateboard outside"
+    ],
+    "caption_label": "A young girl sitting on top of a surfboard in an open grass field.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "250506_vqa_tmpl_00",
+            "250506_vqa_tmpl_01",
+            "250506_vqa_tmpl_02",
+            "250506_vqa_tmpl_03",
+            "250506_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "250506_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is present in the picture?",
+            "options": [
+                "sports ball",
+                "frisbee",
+                "surfboard",
+                "skateboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "250506_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "skateboard",
+                "sports ball",
+                "frisbee",
+                "surfboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "250506_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "frisbee",
+                "skateboard",
+                "surfboard",
+                "sports ball"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "250506_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a skateboard in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "250506_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a surfboard in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "250506_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the child riding in the outdoor scene?",
+            "options": [
+                "frisbee",
+                "surfboard",
+                "skateboard",
+                "sports ball"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768081669,
+                "prompt_hash": "69e9e5647851"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "250506_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is the toddler positioned on in the field?",
+            "options": [
+                "sports ball",
+                "frisbee",
+                "surfboard",
+                "skateboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768081669,
+                "prompt_hash": "69e9e5647851"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "250506_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is the girl sitting atop in the grassy area?",
+            "options": [
+                "skateboard",
+                "sports ball",
+                "frisbee",
+                "surfboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768081669,
+                "prompt_hash": "69e9e5647851"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

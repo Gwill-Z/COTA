@@ -1,0 +1,304 @@
+{
+    "image_id": 407313,
+    "image_width": 640,
+    "image_height": 426,
+    "source_object_category": "broccoli",
+    "target_object_category": "carrot",
+    "source_object_boxes": [
+        [
+            1.0,
+            0.0,
+            325.77,
+            285.36
+        ]
+    ],
+    "other_objects": {
+        "dining table": [
+            [
+                262.3,
+                27.76,
+                376.22,
+                392.5
+            ]
+        ],
+        "fork": [
+            [
+                338.59,
+                26.22,
+                301.41,
+                140.52
+            ]
+        ]
+    },
+    "captions": [
+        "Plate of pasta with broccoli and peppers near fork.",
+        "A plate with noodles, meat and broccoli in some sauce.",
+        "a pasta dish up close with yellow sauce and broccoli ",
+        "A close up of a sauce covered pasta with vegetables ",
+        "A plate with noodles and broccoli on a tile counter."
+    ],
+    "caption_label": "A plate of pasta with carrots and peppers near a fork.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "407313_vqa_tmpl_00",
+            "407313_vqa_tmpl_01",
+            "407313_vqa_tmpl_02",
+            "407313_vqa_tmpl_03",
+            "407313_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "407313_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is visible here?",
+            "options": [
+                "broccoli",
+                "pizza",
+                "carrot",
+                "cake"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "407313_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "pizza",
+                "broccoli",
+                "cake",
+                "carrot"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "407313_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "broccoli",
+                "cake",
+                "carrot",
+                "pizza"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "407313_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a broccoli in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "407313_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a carrot in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "407313_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What vegetable is on the plate with noodles and sauce?",
+            "options": [
+                "cake",
+                "broccoli",
+                "carrot",
+                "pizza"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768113938,
+                "prompt_hash": "1e3931b2f5ea"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "407313_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is covered in yellow sauce on the pasta dish?",
+            "options": [
+                "broccoli",
+                "pizza",
+                "carrot",
+                "cake"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768113938,
+                "prompt_hash": "1e3931b2f5ea"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "407313_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What object is placed on the tile counter with noodles?",
+            "options": [
+                "pizza",
+                "broccoli",
+                "cake",
+                "carrot"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768113938,
+                "prompt_hash": "1e3931b2f5ea"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

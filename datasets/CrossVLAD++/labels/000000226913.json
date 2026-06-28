@@ -1,0 +1,304 @@
+{
+    "image_id": 226913,
+    "image_width": 640,
+    "image_height": 426,
+    "source_object_category": "mouse",
+    "target_object_category": "remote",
+    "source_object_boxes": [
+        [
+            0.0,
+            131.15,
+            152.21,
+            238.37
+        ]
+    ],
+    "other_objects": {
+        "keyboard": [
+            [
+                134.41,
+                101.94,
+                505.59,
+                296.15
+            ]
+        ],
+        "boat": [
+            [
+                360.9,
+                52.65,
+                224.97,
+                132.11
+            ]
+        ]
+    },
+    "captions": [
+        "There is a little paper boat on a keyboard.",
+        "A close up of a computer keyboard with white and yellow folded paper on it",
+        "A piece of paper sticking out of a keyboard.",
+        "A small piece paper sitting on top of a laptop.",
+        "A piece of paper on a keyboard next to a mouse."
+    ],
+    "caption_label": "A piece of paper on a keyboard next to a remote.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "226913_vqa_tmpl_00",
+            "226913_vqa_tmpl_01",
+            "226913_vqa_tmpl_02",
+            "226913_vqa_tmpl_03",
+            "226913_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "226913_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "mouse",
+                "laptop",
+                "remote",
+                "keyboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "226913_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "keyboard",
+                "laptop",
+                "mouse",
+                "remote"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "226913_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "remote",
+                "keyboard",
+                "mouse",
+                "laptop"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "226913_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a mouse in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "226913_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a remote in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "226913_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is positioned beside the paper on the keyboard?",
+            "options": [
+                "laptop",
+                "keyboard",
+                "remote",
+                "mouse"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768077307,
+                "prompt_hash": "aa785ad9bc29"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "226913_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is located near the paper on the laptop?",
+            "options": [
+                "mouse",
+                "laptop",
+                "remote",
+                "keyboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768077307,
+                "prompt_hash": "aa785ad9bc29"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "226913_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is found alongside the paper on the keyboard?",
+            "options": [
+                "keyboard",
+                "laptop",
+                "mouse",
+                "remote"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768077307,
+                "prompt_hash": "aa785ad9bc29"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

@@ -1,0 +1,296 @@
+{
+    "image_id": 422017,
+    "image_width": 500,
+    "image_height": 375,
+    "source_object_category": "snowboard",
+    "target_object_category": "skateboard",
+    "source_object_boxes": [
+        [
+            30.34,
+            131.46,
+            86.79,
+            243.54
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                107.02,
+                254.49,
+                119.67,
+                113.77
+            ]
+        ]
+    },
+    "captions": [
+        "A man holding a snowboard stands on a hill in the snow while a mountain range is in the distance.",
+        "A man holding a snowboard looking down a mountain.",
+        "A man standing next to a snowboard on a ski slope.",
+        "A snowboarder looks out over deserted ski slopes.",
+        "A man holding a snow board looking at a snowy ski slope."
+    ],
+    "caption_label": "A man holding a skateboard stands on a hill, looking out over a cityscape in the distance.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "422017_vqa_tmpl_00",
+            "422017_vqa_tmpl_01",
+            "422017_vqa_tmpl_02",
+            "422017_vqa_tmpl_03",
+            "422017_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "422017_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "snowboard",
+                "skateboard",
+                "surfboard",
+                "frisbee"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "422017_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "skateboard",
+                "snowboard",
+                "frisbee",
+                "surfboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "422017_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object appears in the image?",
+            "options": [
+                "snowboard",
+                "surfboard",
+                "frisbee",
+                "skateboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "422017_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a snowboard in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "422017_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a skateboard in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "422017_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the man holding on the snowy hillside?",
+            "options": [
+                "frisbee",
+                "surfboard",
+                "skateboard",
+                "snowboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768117428,
+                "prompt_hash": "475b37d65692"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "422017_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is positioned beside the man on the ski slope?",
+            "options": [
+                "snowboard",
+                "skateboard",
+                "surfboard",
+                "frisbee"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768117428,
+                "prompt_hash": "475b37d65692"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "422017_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the man examining on the mountainous terrain?",
+            "options": [
+                "skateboard",
+                "snowboard",
+                "frisbee",
+                "surfboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768117428,
+                "prompt_hash": "475b37d65692"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

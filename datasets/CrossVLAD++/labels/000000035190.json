@@ -1,0 +1,296 @@
+{
+    "image_id": 35190,
+    "image_width": 640,
+    "image_height": 403,
+    "source_object_category": "bowl",
+    "target_object_category": "bottle",
+    "source_object_boxes": [
+        [
+            208.74,
+            134.39,
+            417.01,
+            133.59
+        ]
+    ],
+    "other_objects": {
+        "oven": [
+            [
+                69.09,
+                190.2,
+                570.48,
+                207.25
+            ]
+        ]
+    },
+    "captions": [
+        "Tomatoes in a frying pan on a stove top.",
+        "A frying pan full of red fruits, sitting on a metal shelf.\n",
+        "A metal bowl filled with berries sitting on a counter top.",
+        "A bowl on a counter with red fruit or vegetables in it.",
+        "A metal bowl filled with food sitting by itself."
+    ],
+    "caption_label": "A glass bottle filled with berries sitting on a counter top.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "35190_vqa_tmpl_00",
+            "35190_vqa_tmpl_01",
+            "35190_vqa_tmpl_02",
+            "35190_vqa_tmpl_03",
+            "35190_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "35190_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is resting in the picture?",
+            "options": [
+                "spoon",
+                "bowl",
+                "bottle",
+                "cup"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "35190_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is featured here?",
+            "options": [
+                "bowl",
+                "cup",
+                "spoon",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "35190_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object appears in the image?",
+            "options": [
+                "bottle",
+                "spoon",
+                "bowl",
+                "cup"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "35190_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a bowl in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "35190_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a bottle in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "35190_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What item holds the red fruits on the counter?",
+            "options": [
+                "cup",
+                "bowl",
+                "spoon",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768041040,
+                "prompt_hash": "adb409e6d706"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "35190_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which object contains the berries on the metal shelf?",
+            "options": [
+                "spoon",
+                "bowl",
+                "bottle",
+                "cup"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768041040,
+                "prompt_hash": "adb409e6d706"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "35190_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What container is placed on the counter with food?",
+            "options": [
+                "bowl",
+                "cup",
+                "spoon",
+                "bottle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768041040,
+                "prompt_hash": "adb409e6d706"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

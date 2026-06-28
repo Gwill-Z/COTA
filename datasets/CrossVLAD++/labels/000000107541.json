@@ -1,0 +1,296 @@
+{
+    "image_id": 107541,
+    "image_width": 500,
+    "image_height": 332,
+    "source_object_category": "skis",
+    "target_object_category": "snowboard",
+    "source_object_boxes": [
+        [
+            171.99,
+            6.68,
+            167.24,
+            269.12
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                311.95,
+                69.89,
+                182.71,
+                222.07
+            ]
+        ]
+    },
+    "captions": [
+        "A man standing on a snow covered field holding skis.",
+        "A person kneeling down with a set of ski's in their hands.",
+        "A person is kneeling down in the snow holding skis.",
+        "a snow skier in a blue jacket is kneeling down ",
+        "A skiier down on their knees with skis and poles."
+    ],
+    "caption_label": "A man standing on a snow covered field holding a snowboard.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "107541_vqa_tmpl_00",
+            "107541_vqa_tmpl_01",
+            "107541_vqa_tmpl_02",
+            "107541_vqa_tmpl_03",
+            "107541_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "107541_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "surfboard",
+                "snowboard",
+                "skis",
+                "tennis racket"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "107541_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "tennis racket",
+                "snowboard",
+                "skis",
+                "surfboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "107541_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "snowboard",
+                "surfboard",
+                "tennis racket",
+                "skis"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "107541_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a skis in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "107541_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a snowboard in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "107541_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the person holding while kneeling in the snow?",
+            "options": [
+                "surfboard",
+                "snowboard",
+                "tennis racket",
+                "skis"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768054331,
+                "prompt_hash": "063c49d77a05"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "107541_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is visible in the image of the snow skier?",
+            "options": [
+                "surfboard",
+                "snowboard",
+                "skis",
+                "tennis racket"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768054331,
+                "prompt_hash": "063c49d77a05"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "107541_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the person grasping in the snow-covered scene?",
+            "options": [
+                "tennis racket",
+                "snowboard",
+                "skis",
+                "surfboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768054331,
+                "prompt_hash": "063c49d77a05"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

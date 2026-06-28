@@ -1,0 +1,296 @@
+{
+    "image_id": 174711,
+    "image_width": 612,
+    "image_height": 612,
+    "source_object_category": "pizza",
+    "target_object_category": "donut",
+    "source_object_boxes": [
+        [
+            34.88,
+            256.22,
+            464.55,
+            355.78
+        ]
+    ],
+    "other_objects": {
+        "cup": [
+            [
+                389.7,
+                0.0,
+                198.97,
+                243.7
+            ]
+        ]
+    },
+    "captions": [
+        "A paper plate topped with a slice of pizza.",
+        "A slice of pizza on a plate and a drink.",
+        "A slice of pizza on a plate with a drink. ",
+        "A slice of pizza on a paper plate with a cup of beer.",
+        "A slice of pizza sits on a Bertucci's paper plate."
+    ],
+    "caption_label": "A paper plate topped with a donut.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "174711_vqa_tmpl_00",
+            "174711_vqa_tmpl_01",
+            "174711_vqa_tmpl_02",
+            "174711_vqa_tmpl_03",
+            "174711_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "174711_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is visible here?",
+            "options": [
+                "broccoli",
+                "carrot",
+                "pizza",
+                "donut"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "174711_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "donut",
+                "carrot",
+                "pizza",
+                "broccoli"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "174711_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is featured here?",
+            "options": [
+                "pizza",
+                "broccoli",
+                "donut",
+                "carrot"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "174711_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a pizza in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "174711_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a donut in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "174711_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is on the paper plate in the first image?",
+            "options": [
+                "donut",
+                "carrot",
+                "pizza",
+                "broccoli"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768068156,
+                "prompt_hash": "0e1e68445eed"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "174711_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is featured on the plate with a drink?",
+            "options": [
+                "broccoli",
+                "carrot",
+                "pizza",
+                "donut"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768068156,
+                "prompt_hash": "0e1e68445eed"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "174711_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the main thing placed on the paper plate?",
+            "options": [
+                "donut",
+                "carrot",
+                "pizza",
+                "broccoli"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768068156,
+                "prompt_hash": "0e1e68445eed"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

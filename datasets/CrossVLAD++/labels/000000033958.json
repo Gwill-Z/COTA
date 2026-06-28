@@ -1,0 +1,296 @@
+{
+    "image_id": 33958,
+    "image_width": 640,
+    "image_height": 427,
+    "source_object_category": "skis",
+    "target_object_category": "snowboard",
+    "source_object_boxes": [
+        [
+            280.15,
+            45.16,
+            192.65,
+            242.45
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                196.31,
+                155.27,
+                191.87,
+                222.93
+            ]
+        ]
+    },
+    "captions": [
+        "a person on skis doing a backflip high in the air.",
+        "A person on skis doing a flip in the air.",
+        "A skier is performing a trick in the air.",
+        "The skier with skis is upside down on a hill. ",
+        "A skier is in mid air doing a trick."
+    ],
+    "caption_label": "A person on a snowboard doing a backflip high in the air.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "33958_vqa_tmpl_00",
+            "33958_vqa_tmpl_01",
+            "33958_vqa_tmpl_02",
+            "33958_vqa_tmpl_03",
+            "33958_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "33958_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "skis",
+                "surfboard",
+                "sports ball",
+                "snowboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "33958_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is featured here?",
+            "options": [
+                "surfboard",
+                "sports ball",
+                "snowboard",
+                "skis"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "33958_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is resting in the picture?",
+            "options": [
+                "surfboard",
+                "skis",
+                "snowboard",
+                "sports ball"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "33958_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a skis in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "33958_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a snowboard in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "33958_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the person using while performing a mid-air trick?",
+            "options": [
+                "surfboard",
+                "sports ball",
+                "skis",
+                "snowboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768040894,
+                "prompt_hash": "eaed0ce977cc"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "33958_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item allows the skier to execute a flip in the air?",
+            "options": [
+                "surfboard",
+                "snowboard",
+                "skis",
+                "sports ball"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768040894,
+                "prompt_hash": "eaed0ce977cc"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "33958_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the main equipment featured in the mid-air maneuver?",
+            "options": [
+                "skis",
+                "sports ball",
+                "surfboard",
+                "snowboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768040894,
+                "prompt_hash": "eaed0ce977cc"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

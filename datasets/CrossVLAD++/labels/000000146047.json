@@ -1,0 +1,296 @@
+{
+    "image_id": 146047,
+    "image_width": 640,
+    "image_height": 403,
+    "source_object_category": "apple",
+    "target_object_category": "orange",
+    "source_object_boxes": [
+        [
+            86.49,
+            108.83,
+            445.77,
+            190.09
+        ]
+    ],
+    "other_objects": {
+        "bowl": [
+            [
+                80.6,
+                200.14,
+                475.45,
+                198.33
+            ]
+        ]
+    },
+    "captions": [
+        "A metal bowl filled with lots of red apples.",
+        "A metal bucket is filled with red apples.",
+        "A pile of red apples in a metal pail.",
+        "A small bowl holds many apples on the table",
+        "a bucket that is full of some kind of apples"
+    ],
+    "caption_label": "A metal bowl filled with lots of red oranges.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "146047_vqa_tmpl_00",
+            "146047_vqa_tmpl_01",
+            "146047_vqa_tmpl_02",
+            "146047_vqa_tmpl_03",
+            "146047_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "146047_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is resting in the picture?",
+            "options": [
+                "apple",
+                "orange",
+                "donut",
+                "pizza"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "146047_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "apple",
+                "pizza",
+                "donut",
+                "orange"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "146047_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is visible here?",
+            "options": [
+                "pizza",
+                "orange",
+                "donut",
+                "apple"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "146047_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a apple in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "146047_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a orange in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "146047_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is filled with red fruits in the bowl?",
+            "options": [
+                "donut",
+                "apple",
+                "pizza",
+                "orange"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768061908,
+                "prompt_hash": "0001d7b0c95d"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "146047_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is prominently displayed in the bucket?",
+            "options": [
+                "apple",
+                "donut",
+                "orange",
+                "pizza"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768061908,
+                "prompt_hash": "0001d7b0c95d"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "146047_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the main content of the metal container on the table?",
+            "options": [
+                "apple",
+                "pizza",
+                "donut",
+                "orange"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768061908,
+                "prompt_hash": "0001d7b0c95d"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

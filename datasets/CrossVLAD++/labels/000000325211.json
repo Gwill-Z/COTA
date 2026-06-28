@@ -1,0 +1,304 @@
+{
+    "image_id": 325211,
+    "image_width": 473,
+    "image_height": 640,
+    "source_object_category": "book",
+    "target_object_category": "clock",
+    "source_object_boxes": [
+        [
+            1.67,
+            404.17,
+            471.33,
+            221.66
+        ]
+    ],
+    "other_objects": {
+        "keyboard": [
+            [
+                2.88,
+                323.6,
+                470.12,
+                126.85
+            ]
+        ],
+        "laptop": [
+            [
+                0.0,
+                0.0,
+                473.0,
+                457.99
+            ]
+        ]
+    },
+    "captions": [
+        "I really cant see this image very well.",
+        "An open book in front of a keyboard and monitor ",
+        "A book is open in front of a keyboard. ",
+        "very blurry picture of what looks like 2 open books",
+        "Someone is taking notes or an open book test on the computer."
+    ],
+    "caption_label": "A clock is placed in front of a keyboard and monitor.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "325211_vqa_tmpl_00",
+            "325211_vqa_tmpl_01",
+            "325211_vqa_tmpl_02",
+            "325211_vqa_tmpl_03",
+            "325211_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "325211_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is featured here?",
+            "options": [
+                "book",
+                "clock",
+                "vase",
+                "toothbrush"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "325211_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object appears in the image?",
+            "options": [
+                "vase",
+                "toothbrush",
+                "clock",
+                "book"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "325211_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is present in the picture?",
+            "options": [
+                "clock",
+                "vase",
+                "book",
+                "toothbrush"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "325211_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a book in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "325211_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a clock in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "325211_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is visible on the desk near the keyboard?",
+            "options": [
+                "book",
+                "vase",
+                "toothbrush",
+                "clock"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768096731,
+                "prompt_hash": "0c4e1852d5b5"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "325211_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item shows text content on the screen display?",
+            "options": [
+                "book",
+                "clock",
+                "vase",
+                "toothbrush"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768096731,
+                "prompt_hash": "0c4e1852d5b5"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "325211_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What appears open and positioned beside the computer?",
+            "options": [
+                "vase",
+                "toothbrush",
+                "clock",
+                "book"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768096731,
+                "prompt_hash": "0c4e1852d5b5"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

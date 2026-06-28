@@ -1,0 +1,312 @@
+{
+    "image_id": 535013,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "banana",
+    "target_object_category": "apple",
+    "source_object_boxes": [
+        [
+            38.34,
+            89.82,
+            378.6,
+            315.53
+        ]
+    ],
+    "other_objects": {
+        "donut": [
+            [
+                168.8,
+                186.48,
+                218.21,
+                195.53
+            ]
+        ],
+        "cup": [
+            [
+                397.5,
+                40.63,
+                216.25,
+                212.5
+            ]
+        ],
+        "dining table": [
+            [
+                0.0,
+                1.25,
+                637.5,
+                472.5
+            ]
+        ]
+    },
+    "captions": [
+        "There is a banana and a donut on a white plate ",
+        "A banana, a glazed doughnut on a plate, and a cup of juice.",
+        "a plastic plate with a doughnut is next to a banana and a glass of orange juice",
+        "A white paper plate with a doughnut on top of it.",
+        "A doughnut on a plate and a banana."
+    ],
+    "caption_label": "There is an apple and a donut on a white plate",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "535013_vqa_tmpl_00",
+            "535013_vqa_tmpl_01",
+            "535013_vqa_tmpl_02",
+            "535013_vqa_tmpl_03",
+            "535013_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "535013_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "carrot",
+                "donut",
+                "apple",
+                "banana"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "535013_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object appears in the image?",
+            "options": [
+                "carrot",
+                "donut",
+                "banana",
+                "apple"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "535013_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "carrot",
+                "donut",
+                "banana",
+                "apple"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "535013_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a banana in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "535013_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a apple in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "535013_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is on the white plate with a doughnut?",
+            "options": [
+                "apple",
+                "carrot",
+                "banana",
+                "donut"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768139220,
+                "prompt_hash": "d4a6667dadf4"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "535013_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is beside the glass of orange juice?",
+            "options": [
+                "carrot",
+                "donut",
+                "apple",
+                "banana"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768139220,
+                "prompt_hash": "d4a6667dadf4"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "535013_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is placed next to the plastic plate with a doughnut?",
+            "options": [
+                "carrot",
+                "donut",
+                "banana",
+                "apple"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768139220,
+                "prompt_hash": "d4a6667dadf4"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

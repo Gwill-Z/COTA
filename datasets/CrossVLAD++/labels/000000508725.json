@@ -1,0 +1,304 @@
+{
+    "image_id": 508725,
+    "image_width": 640,
+    "image_height": 426,
+    "source_object_category": "bus",
+    "target_object_category": "truck",
+    "source_object_boxes": [
+        [
+            271.0,
+            195.6,
+            326.88,
+            88.58
+        ]
+    ],
+    "other_objects": {
+        "bench": [
+            [
+                202.6,
+                243.02,
+                26.49,
+                14.36
+            ]
+        ],
+        "train": [
+            [
+                267.17,
+                198.8,
+                332.39,
+                91.51
+            ]
+        ]
+    },
+    "captions": [
+        "An old train car on the tracks at a rural setting station.",
+        "Red and white train arriving at its train station.",
+        "A red and white train in front of a building.",
+        "A train parked on the tracks in front of a house",
+        "A red and yellow train is in front of a gray building."
+    ],
+    "caption_label": "A red and yellow truck is parked in front of a gray building.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "508725_vqa_tmpl_00",
+            "508725_vqa_tmpl_01",
+            "508725_vqa_tmpl_02",
+            "508725_vqa_tmpl_03",
+            "508725_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "508725_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is resting in the picture?",
+            "options": [
+                "boat",
+                "motorcycle",
+                "truck",
+                "bus"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "508725_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is present in the picture?",
+            "options": [
+                "bus",
+                "motorcycle",
+                "boat",
+                "truck"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "508725_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "truck",
+                "bus",
+                "boat",
+                "motorcycle"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "508725_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a bus in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "508725_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a truck in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "508725_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is parked on the tracks in front of a house?",
+            "options": [
+                "bus",
+                "motorcycle",
+                "boat",
+                "truck"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768636126,
+                "prompt_hash": "ae029f235d0c"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "508725_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is positioned in front of a gray building?",
+            "options": [
+                "boat",
+                "motorcycle",
+                "truck",
+                "bus"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768636126,
+                "prompt_hash": "ae029f235d0c"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "508725_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is located on the tracks near a rural station?",
+            "options": [
+                "bus",
+                "motorcycle",
+                "boat",
+                "truck"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768636126,
+                "prompt_hash": "ae029f235d0c"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

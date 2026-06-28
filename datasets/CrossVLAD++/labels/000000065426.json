@@ -1,0 +1,296 @@
+{
+    "image_id": 65426,
+    "image_width": 500,
+    "image_height": 334,
+    "source_object_category": "toothbrush",
+    "target_object_category": "book",
+    "source_object_boxes": [
+        [
+            150.49,
+            93.43,
+            349.51,
+            61.37
+        ]
+    ],
+    "other_objects": {
+        "sink": [
+            [
+                356.34,
+                172.94,
+                143.45,
+                161.06
+            ]
+        ]
+    },
+    "captions": [
+        "A toothbrush is sitting on a sink that has the words mystery toothbrush on it.",
+        "The toothbrush is left by the faucet by the sink in the bathroom.",
+        "A toothbrush labeled 'mystery toothbrush' sits beside a faucet handle.",
+        "A tootgbrush laying next to the how water faucet.",
+        "A toothbrush is sitting on a bathroom sink."
+    ],
+    "caption_label": "A book is sitting on a sink that has the words 'mystery book' on it.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "65426_vqa_tmpl_00",
+            "65426_vqa_tmpl_01",
+            "65426_vqa_tmpl_02",
+            "65426_vqa_tmpl_03",
+            "65426_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "65426_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "book",
+                "vase",
+                "hair drier",
+                "toothbrush"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "65426_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "hair drier",
+                "toothbrush",
+                "book",
+                "vase"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "65426_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "vase",
+                "book",
+                "toothbrush",
+                "hair drier"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "65426_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a toothbrush in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "65426_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a book in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "65426_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is placed next to the faucet handle in the bathroom?",
+            "options": [
+                "hair drier",
+                "book",
+                "toothbrush",
+                "vase"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768047258,
+                "prompt_hash": "44a724ad275a"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "65426_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "What thing is located on the bathroom sink in this image?",
+            "options": [
+                "book",
+                "vase",
+                "hair drier",
+                "toothbrush"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768047258,
+                "prompt_hash": "44a724ad275a"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "65426_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What object is positioned beside the faucet handle in the bathroom?",
+            "options": [
+                "hair drier",
+                "toothbrush",
+                "book",
+                "vase"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768047258,
+                "prompt_hash": "44a724ad275a"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

@@ -1,0 +1,296 @@
+{
+    "image_id": 482432,
+    "image_width": 480,
+    "image_height": 640,
+    "source_object_category": "toothbrush",
+    "target_object_category": "book",
+    "source_object_boxes": [
+        [
+            191.86,
+            300.94,
+            144.61,
+            339.06
+        ]
+    ],
+    "other_objects": {
+        "sink": [
+            [
+                291.96,
+                2.88,
+                188.04,
+                438.65
+            ]
+        ]
+    },
+    "captions": [
+        "A sink with a tooth brush and some other items.",
+        "the edge of a sink with a toothbrush floss and lotion",
+        "A container of scrub sitting next to a bathroom sink.",
+        "A toothbrush is sitting next to a tube on a counter",
+        "A closeup of a toothbrush, dental floss, and Aveeno daily scrub sitting next to a sink "
+    ],
+    "caption_label": "A closeup of a book, dental floss, and Aveeno daily scrub sitting next to a sink",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "482432_vqa_tmpl_00",
+            "482432_vqa_tmpl_01",
+            "482432_vqa_tmpl_02",
+            "482432_vqa_tmpl_03",
+            "482432_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "482432_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "toothbrush",
+                "book",
+                "scissors",
+                "clock"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "482432_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is present in the picture?",
+            "options": [
+                "scissors",
+                "toothbrush",
+                "clock",
+                "book"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "482432_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is featured here?",
+            "options": [
+                "toothbrush",
+                "book",
+                "clock",
+                "scissors"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "482432_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a toothbrush in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "482432_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a book in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "482432_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is visible on the sink's edge beside the floss?",
+            "options": [
+                "toothbrush",
+                "clock",
+                "book",
+                "scissors"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768129948,
+                "prompt_hash": "97fad1c323e1"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "482432_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is positioned near the sink with the lotion?",
+            "options": [
+                "book",
+                "toothbrush",
+                "scissors",
+                "clock"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768129948,
+                "prompt_hash": "97fad1c323e1"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "482432_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is located alongside the scrub container?",
+            "options": [
+                "scissors",
+                "clock",
+                "book",
+                "toothbrush"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768129948,
+                "prompt_hash": "97fad1c323e1"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

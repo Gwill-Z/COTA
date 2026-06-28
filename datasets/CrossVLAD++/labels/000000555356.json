@@ -1,0 +1,296 @@
+{
+    "image_id": 555356,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "oven",
+    "target_object_category": "toaster",
+    "source_object_boxes": [
+        [
+            1.08,
+            1.08,
+            312.81,
+            322.52
+        ]
+    ],
+    "other_objects": {
+        "refrigerator": [
+            [
+                312.81,
+                0.0,
+                273.98,
+                378.61
+            ]
+        ]
+    },
+    "captions": [
+        "some tin foil is wrapped around something in a kitchen",
+        "A foil wrapped item on a counter top.",
+        "a baking pan covered with aluminum foil ",
+        "A tray covered in tin foil on top of a counter.",
+        "A dish on the counter covered with aluminum foil. "
+    ],
+    "caption_label": "A dish on the counter next to a toaster, covered with aluminum foil.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "555356_vqa_tmpl_00",
+            "555356_vqa_tmpl_01",
+            "555356_vqa_tmpl_02",
+            "555356_vqa_tmpl_03",
+            "555356_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "555356_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "microwave",
+                "refrigerator",
+                "oven",
+                "toaster"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "555356_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is present in the picture?",
+            "options": [
+                "toaster",
+                "refrigerator",
+                "oven",
+                "microwave"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "555356_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is visible here?",
+            "options": [
+                "oven",
+                "refrigerator",
+                "toaster",
+                "microwave"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "555356_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a oven in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "555356_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a toaster in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "555356_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is wrapped in tin foil on the counter?",
+            "options": [
+                "microwave",
+                "refrigerator",
+                "toaster",
+                "oven"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768142883,
+                "prompt_hash": "61956569fe4a"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "555356_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is covered with aluminum foil on the countertop?",
+            "options": [
+                "microwave",
+                "refrigerator",
+                "oven",
+                "toaster"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768142883,
+                "prompt_hash": "61956569fe4a"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "555356_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is placed on the counter with a foil covering?",
+            "options": [
+                "toaster",
+                "refrigerator",
+                "oven",
+                "microwave"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768142883,
+                "prompt_hash": "61956569fe4a"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

@@ -1,0 +1,304 @@
+{
+    "image_id": 460666,
+    "image_width": 530,
+    "image_height": 640,
+    "source_object_category": "skateboard",
+    "target_object_category": "surfboard",
+    "source_object_boxes": [
+        [
+            43.15,
+            383.76,
+            316.4,
+            250.25
+        ]
+    ],
+    "other_objects": {
+        "backpack": [
+            [
+                129.54,
+                179.73,
+                251.02,
+                208.55
+            ]
+        ],
+        "person": [
+            [
+                129.07,
+                24.01,
+                305.32,
+                615.99
+            ]
+        ]
+    },
+    "captions": [
+        "A man carrying a skate board and looking in a shop window.",
+        "A red headed man holds his yellow skate board.",
+        "A man with a skateboard is standing on a sidewalk.",
+        "A long red haired bearded young man holds a skateboard under his arm. ",
+        "a man holding onto a skateboard as he stands next to a building "
+    ],
+    "caption_label": "A man carrying a surfboard and looking in a shop window.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "460666_vqa_tmpl_00",
+            "460666_vqa_tmpl_01",
+            "460666_vqa_tmpl_02",
+            "460666_vqa_tmpl_03",
+            "460666_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "460666_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "surfboard",
+                "tennis racket",
+                "sports ball",
+                "skateboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "460666_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object appears in the image?",
+            "options": [
+                "tennis racket",
+                "skateboard",
+                "surfboard",
+                "sports ball"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "460666_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "skateboard",
+                "surfboard",
+                "tennis racket",
+                "sports ball"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "460666_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a skateboard in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "460666_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a surfboard in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "460666_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the man holding in his hands?",
+            "options": [
+                "surfboard",
+                "tennis racket",
+                "skateboard",
+                "sports ball"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768125500,
+                "prompt_hash": "0d21842a9d50"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "460666_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is the red-haired man carrying?",
+            "options": [
+                "surfboard",
+                "tennis racket",
+                "sports ball",
+                "skateboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768125500,
+                "prompt_hash": "0d21842a9d50"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "460666_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the man holding under his arm?",
+            "options": [
+                "tennis racket",
+                "skateboard",
+                "surfboard",
+                "sports ball"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768125500,
+                "prompt_hash": "0d21842a9d50"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

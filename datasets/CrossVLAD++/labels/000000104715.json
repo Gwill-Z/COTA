@@ -1,0 +1,296 @@
+{
+    "image_id": 104715,
+    "image_width": 426,
+    "image_height": 640,
+    "source_object_category": "kite",
+    "target_object_category": "frisbee",
+    "source_object_boxes": [
+        [
+            29.31,
+            188.91,
+            396.69,
+            200.5
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                10.09,
+                236.4,
+                308.47,
+                400.72
+            ]
+        ]
+    },
+    "captions": [
+        "Man flying a colorful dragon kite in a blue sky",
+        "A person that is holding kite in a hand.",
+        "Man holds kite like object in his hands ",
+        "A person attempting to launch a kite into the wind.",
+        "A man flies a kite with a long length of tail."
+    ],
+    "caption_label": "A man throws a frisbee into the wind with a long length of tail.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "104715_vqa_tmpl_00",
+            "104715_vqa_tmpl_01",
+            "104715_vqa_tmpl_02",
+            "104715_vqa_tmpl_03",
+            "104715_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "104715_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "frisbee",
+                "baseball bat",
+                "skateboard",
+                "kite"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "104715_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "baseball bat",
+                "kite",
+                "skateboard",
+                "frisbee"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "104715_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "skateboard",
+                "kite",
+                "frisbee",
+                "baseball bat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "104715_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a kite in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "104715_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a frisbee in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "104715_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is being flown with a long tail in the sky?",
+            "options": [
+                "baseball bat",
+                "skateboard",
+                "frisbee",
+                "kite"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768053850,
+                "prompt_hash": "1739172716fb"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "104715_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is the man holding with both hands?",
+            "options": [
+                "frisbee",
+                "baseball bat",
+                "skateboard",
+                "kite"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768053850,
+                "prompt_hash": "1739172716fb"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "104715_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the person trying to send into the air with string?",
+            "options": [
+                "baseball bat",
+                "kite",
+                "skateboard",
+                "frisbee"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768053850,
+                "prompt_hash": "1739172716fb"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

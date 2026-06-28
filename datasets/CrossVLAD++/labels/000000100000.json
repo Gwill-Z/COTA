@@ -1,0 +1,296 @@
+{
+    "image_id": 100000,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "remote",
+    "target_object_category": "keyboard",
+    "source_object_boxes": [
+        [
+            217.89,
+            229.75,
+            261.03,
+            197.4
+        ]
+    ],
+    "other_objects": {
+        "cat": [
+            [
+                1.03,
+                0.0,
+                499.62,
+                307.61
+            ]
+        ]
+    },
+    "captions": [
+        "A cat sitting next to  a wii controller, upside down.",
+        "A cat laying on its back next to a Nintendo Wii controller.",
+        "The cat looks like he's played more than enough Nintendo Wii for now.",
+        "a cat lying on its back with a remote nearby",
+        "A cat leans his head on a Wii remote control."
+    ],
+    "caption_label": "A cat lounging next to a keyboard, seemingly done with typing for now.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "100000_vqa_tmpl_00",
+            "100000_vqa_tmpl_01",
+            "100000_vqa_tmpl_02",
+            "100000_vqa_tmpl_03",
+            "100000_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "100000_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is featured here?",
+            "options": [
+                "cell phone",
+                "tv",
+                "remote",
+                "keyboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "100000_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is resting in the picture?",
+            "options": [
+                "remote",
+                "keyboard",
+                "tv",
+                "cell phone"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "100000_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object appears in the image?",
+            "options": [
+                "cell phone",
+                "remote",
+                "tv",
+                "keyboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "100000_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a remote in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "100000_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a keyboard in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "100000_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the cat resting against in this scene?",
+            "options": [
+                "tv",
+                "cell phone",
+                "remote",
+                "keyboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768053117,
+                "prompt_hash": "132093cc552d"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "100000_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is positioned beside the cat on the floor?",
+            "options": [
+                "remote",
+                "cell phone",
+                "tv",
+                "keyboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768053117,
+                "prompt_hash": "132093cc552d"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "100000_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What device does the cat appear to be interacting with?",
+            "options": [
+                "tv",
+                "keyboard",
+                "remote",
+                "cell phone"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768053117,
+                "prompt_hash": "132093cc552d"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

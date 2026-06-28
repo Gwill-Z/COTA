@@ -1,0 +1,287 @@
+{
+    "image_id": 355088,
+    "image_width": 502,
+    "image_height": 640,
+    "source_object_category": "clock",
+    "target_object_category": "vase",
+    "source_object_boxes": [
+        [
+            263.45,
+            250.7,
+            211.9,
+            227.65
+        ]
+    ],
+    "other_objects": {},
+    "captions": [
+        "A clock on a post and a church spire in the background.",
+        "A large street clock next to a lamp post.",
+        "A clock shows 4:07 as it stands in the shadow of a church steeple and a light pole.",
+        "An old clock next to a light post in front of a steeple.",
+        "A large clock sitting in front of a building beneath a tower."
+    ],
+    "caption_label": "A large vase sitting in front of a building beneath a tower.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "355088_vqa_tmpl_00",
+            "355088_vqa_tmpl_01",
+            "355088_vqa_tmpl_02",
+            "355088_vqa_tmpl_03",
+            "355088_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "355088_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is visible here?",
+            "options": [
+                "vase",
+                "clock",
+                "toothbrush",
+                "teddy bear"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "355088_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "teddy bear",
+                "toothbrush",
+                "clock",
+                "vase"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "355088_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is featured here?",
+            "options": [
+                "vase",
+                "teddy bear",
+                "toothbrush",
+                "clock"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "355088_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a clock in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "355088_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a vase in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "355088_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is positioned beside a light pole in the image?",
+            "options": [
+                "clock",
+                "teddy bear",
+                "vase",
+                "toothbrush"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768630585,
+                "prompt_hash": "5984854d7131"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "355088_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is visible in the shadow of a church steeple?",
+            "options": [
+                "vase",
+                "clock",
+                "toothbrush",
+                "teddy bear"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768630585,
+                "prompt_hash": "5984854d7131"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "355088_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What stands in front of a building under a tower?",
+            "options": [
+                "teddy bear",
+                "toothbrush",
+                "clock",
+                "vase"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768630585,
+                "prompt_hash": "5984854d7131"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

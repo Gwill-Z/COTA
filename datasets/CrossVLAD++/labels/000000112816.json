@@ -1,0 +1,296 @@
+{
+    "image_id": 112816,
+    "image_width": 640,
+    "image_height": 428,
+    "source_object_category": "skis",
+    "target_object_category": "snowboard",
+    "source_object_boxes": [
+        [
+            157.06,
+            277.69,
+            348.51,
+            110.41
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                294.67,
+                50.0,
+                182.6,
+                260.86
+            ]
+        ]
+    },
+    "captions": [
+        "A man stands on skis on a snowy hill.",
+        "Someone wearing skis that is skiing in the snow",
+        "A person on skis goes down a snowy pass.",
+        "A man in a green snow suit skiing.",
+        "A young person skiing on a snow trail."
+    ],
+    "caption_label": "A man stands on a snowboard on a snowy hill.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "112816_vqa_tmpl_00",
+            "112816_vqa_tmpl_01",
+            "112816_vqa_tmpl_02",
+            "112816_vqa_tmpl_03",
+            "112816_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "112816_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is featured here?",
+            "options": [
+                "snowboard",
+                "skis",
+                "skateboard",
+                "baseball bat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "112816_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "skateboard",
+                "skis",
+                "snowboard",
+                "baseball bat"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "112816_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object appears in the image?",
+            "options": [
+                "baseball bat",
+                "snowboard",
+                "skis",
+                "skateboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "112816_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a skis in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "112816_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a snowboard in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "112816_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the person using to descend the snowy slope?",
+            "options": [
+                "baseball bat",
+                "snowboard",
+                "skis",
+                "skateboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768055323,
+                "prompt_hash": "839470028bdd"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "112816_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item allows movement on the icy terrain shown?",
+            "options": [
+                "baseball bat",
+                "snowboard",
+                "skateboard",
+                "skis"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768055323,
+                "prompt_hash": "839470028bdd"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "112816_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What equipment is featured in the snow-covered landscape?",
+            "options": [
+                "baseball bat",
+                "snowboard",
+                "skis",
+                "skateboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768055323,
+                "prompt_hash": "839470028bdd"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

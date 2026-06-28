@@ -1,0 +1,304 @@
+{
+    "image_id": 85802,
+    "image_width": 640,
+    "image_height": 427,
+    "source_object_category": "skis",
+    "target_object_category": "snowboard",
+    "source_object_boxes": [
+        [
+            31.71,
+            156.33,
+            603.3,
+            103.55
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                103.63,
+                118.02,
+                336.8,
+                303.22
+            ]
+        ],
+        "backpack": [
+            [
+                157.37,
+                228.37,
+                184.23,
+                197.67
+            ]
+        ]
+    },
+    "captions": [
+        "a person is wearing goggles while carrying his skiis",
+        "A man with his skis on his shoulder under a ski lift on the slopes",
+        "A man is pictured on a ski mountain holding his skis.",
+        "A man that has a ski over his shoulder.",
+        "The man is wearing goggles and carrying skis."
+    ],
+    "caption_label": "A man is wearing goggles while carrying his snowboard on a ski mountain.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "85802_vqa_tmpl_00",
+            "85802_vqa_tmpl_01",
+            "85802_vqa_tmpl_02",
+            "85802_vqa_tmpl_03",
+            "85802_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "85802_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is featured here?",
+            "options": [
+                "kite",
+                "baseball glove",
+                "skis",
+                "snowboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "85802_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "baseball glove",
+                "kite",
+                "snowboard",
+                "skis"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "85802_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "kite",
+                "baseball glove",
+                "skis",
+                "snowboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "85802_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a skis in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "85802_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a snowboard in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "85802_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the man carrying while wearing goggles?",
+            "options": [
+                "snowboard",
+                "skis",
+                "baseball glove",
+                "kite"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768051003,
+                "prompt_hash": "8148aef60cf2"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "85802_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is on the man's shoulder under the ski lift?",
+            "options": [
+                "kite",
+                "baseball glove",
+                "skis",
+                "snowboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768051003,
+                "prompt_hash": "8148aef60cf2"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "85802_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the man holding while on the ski mountain?",
+            "options": [
+                "baseball glove",
+                "kite",
+                "snowboard",
+                "skis"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768051003,
+                "prompt_hash": "8148aef60cf2"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

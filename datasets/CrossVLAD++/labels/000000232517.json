@@ -1,0 +1,296 @@
+{
+    "image_id": 232517,
+    "image_width": 449,
+    "image_height": 640,
+    "source_object_category": "suitcase",
+    "target_object_category": "backpack",
+    "source_object_boxes": [
+        [
+            17.26,
+            38.59,
+            421.39,
+            291.96
+        ]
+    ],
+    "other_objects": {
+        "book": [
+            [
+                63.28,
+                363.63,
+                212.85,
+                218.6
+            ]
+        ]
+    },
+    "captions": [
+        "A brown piece of luggage next to a few personal items.",
+        "Tan suitcase behind a match magazine and CD.",
+        "brown wooden suitcase next to a magazine and cds",
+        "A brown suitcase sits on a sidewalk near a magazine, an envelope and several other items.",
+        "Photos, a cd, an envelope, and a magazine are on the ground in front of a wooden brief case."
+    ],
+    "caption_label": "A brown backpack sits on a sidewalk near a magazine, an envelope and several other items.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "232517_vqa_tmpl_00",
+            "232517_vqa_tmpl_01",
+            "232517_vqa_tmpl_02",
+            "232517_vqa_tmpl_03",
+            "232517_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "232517_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is present in the picture?",
+            "options": [
+                "tie",
+                "suitcase",
+                "handbag",
+                "backpack"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "232517_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "suitcase",
+                "handbag",
+                "backpack",
+                "tie"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "232517_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "handbag",
+                "backpack",
+                "suitcase",
+                "tie"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "232517_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a suitcase in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "232517_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a backpack in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "232517_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is positioned behind the magazine and CD in the image?",
+            "options": [
+                "backpack",
+                "suitcase",
+                "tie",
+                "handbag"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768078316,
+                "prompt_hash": "d7b856aa2634"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "232517_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is located near the magazine and cds in the scene?",
+            "options": [
+                "backpack",
+                "suitcase",
+                "tie",
+                "handbag"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768078316,
+                "prompt_hash": "d7b856aa2634"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "232517_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is situated on the sidewalk along with a magazine and envelope?",
+            "options": [
+                "tie",
+                "backpack",
+                "suitcase",
+                "handbag"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768078316,
+                "prompt_hash": "d7b856aa2634"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

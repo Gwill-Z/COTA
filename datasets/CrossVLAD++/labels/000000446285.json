@@ -1,0 +1,296 @@
+{
+    "image_id": 446285,
+    "image_width": 426,
+    "image_height": 640,
+    "source_object_category": "skateboard",
+    "target_object_category": "surfboard",
+    "source_object_boxes": [
+        [
+            0.86,
+            327.0,
+            250.01,
+            225.24
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                13.0,
+                74.04,
+                384.29,
+                306.28
+            ]
+        ]
+    },
+    "captions": [
+        "Skateboarder sticks his tongue out while he rides his skateboard down the rail.",
+        "Man on skateboard concentrating while going down a pipe.",
+        "A skateboarder doing tricks on a skateboard at a indoor park.",
+        "Skateboarder wearing protective gear grinds his board on metal railing. ",
+        "a person riding a skate board on a vert ramp"
+    ],
+    "caption_label": "Surfer sticks his tongue out while he rides his surfboard down the wave.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "446285_vqa_tmpl_00",
+            "446285_vqa_tmpl_01",
+            "446285_vqa_tmpl_02",
+            "446285_vqa_tmpl_03",
+            "446285_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "446285_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "frisbee",
+                "skateboard",
+                "sports ball",
+                "surfboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "446285_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is visible here?",
+            "options": [
+                "skateboard",
+                "sports ball",
+                "surfboard",
+                "frisbee"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "446285_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object is featured here?",
+            "options": [
+                "skateboard",
+                "surfboard",
+                "frisbee",
+                "sports ball"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "446285_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a skateboard in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "446285_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a surfboard in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "446285_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the skateboarder grinding on the railing?",
+            "options": [
+                "frisbee",
+                "sports ball",
+                "surfboard",
+                "skateboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768122573,
+                "prompt_hash": "4c2cdc670a3f"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "446285_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is being used for tricks on the vert ramp?",
+            "options": [
+                "frisbee",
+                "skateboard",
+                "sports ball",
+                "surfboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768122573,
+                "prompt_hash": "4c2cdc670a3f"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "446285_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the person riding down the rail using?",
+            "options": [
+                "skateboard",
+                "sports ball",
+                "surfboard",
+                "frisbee"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768122573,
+                "prompt_hash": "4c2cdc670a3f"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

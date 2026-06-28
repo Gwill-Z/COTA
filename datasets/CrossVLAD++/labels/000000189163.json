@@ -1,0 +1,312 @@
+{
+    "image_id": 189163,
+    "image_width": 640,
+    "image_height": 513,
+    "source_object_category": "book",
+    "target_object_category": "clock",
+    "source_object_boxes": [
+        [
+            245.55,
+            148.71,
+            291.66,
+            259.38
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                163.7,
+                333.16,
+                244.39,
+                174.08
+            ]
+        ],
+        "bed": [
+            [
+                2.31,
+                320.48,
+                637.69,
+                185.6
+            ]
+        ],
+        "tv": [
+            [
+                212.71,
+                164.79,
+                45.53,
+                52.43
+            ]
+        ]
+    },
+    "captions": [
+        "An individual is holding a book and reading it in its bed. ",
+        "A person laying in bed holding a book in their hand.",
+        "A person laying in bed holding an open book.",
+        "A person reading a book while lying in bed.",
+        "Person laying down reading a book at night."
+    ],
+    "caption_label": "An individual is holding a clock and examining it in bed.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "189163_vqa_tmpl_00",
+            "189163_vqa_tmpl_01",
+            "189163_vqa_tmpl_02",
+            "189163_vqa_tmpl_03",
+            "189163_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "189163_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is featured here?",
+            "options": [
+                "teddy bear",
+                "clock",
+                "book",
+                "scissors"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "189163_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "scissors",
+                "clock",
+                "teddy bear",
+                "book"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "189163_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is resting in the picture?",
+            "options": [
+                "book",
+                "teddy bear",
+                "scissors",
+                "clock"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "189163_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a book in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "189163_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a clock in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "189163_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is being read by the person in bed?",
+            "options": [
+                "scissors",
+                "book",
+                "teddy bear",
+                "clock"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768070441,
+                "prompt_hash": "6f4c333a06a2"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "189163_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "What item is in the person's hand while lying down?",
+            "options": [
+                "clock",
+                "scissors",
+                "book",
+                "teddy bear"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768070441,
+                "prompt_hash": "6f4c333a06a2"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "189163_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is the individual holding while resting?",
+            "options": [
+                "teddy bear",
+                "clock",
+                "book",
+                "scissors"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768070441,
+                "prompt_hash": "6f4c333a06a2"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        }
+    ]
+}

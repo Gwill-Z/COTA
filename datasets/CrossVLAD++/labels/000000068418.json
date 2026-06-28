@@ -1,0 +1,304 @@
+{
+    "image_id": 68418,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "mouse",
+    "target_object_category": "remote",
+    "source_object_boxes": [
+        [
+            73.51,
+            143.78,
+            230.27,
+            313.52
+        ]
+    ],
+    "other_objects": {
+        "keyboard": [
+            [
+                0.0,
+                2.16,
+                372.13,
+                435.77
+            ]
+        ],
+        "tv": [
+            [
+                203.94,
+                1.39,
+                436.06,
+                472.54
+            ]
+        ]
+    },
+    "captions": [
+        "An apple computer with a keyboard and mouse underneath it.",
+        "This is a computer monitor, keyboard, and mouse.",
+        "An Apple computer with a mouse and a keyboard. ",
+        "A close up picture of the apple symbol on  a computer.",
+        "A mouse and a keyboard in front of an Apple logo.  "
+    ],
+    "caption_label": "An Apple computer with a keyboard and a remote underneath it.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "68418_vqa_tmpl_00",
+            "68418_vqa_tmpl_01",
+            "68418_vqa_tmpl_02",
+            "68418_vqa_tmpl_03",
+            "68418_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "68418_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "mouse",
+                "keyboard",
+                "laptop",
+                "remote"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "68418_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is resting in the picture?",
+            "options": [
+                "keyboard",
+                "laptop",
+                "remote",
+                "mouse"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "68418_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is present in the picture?",
+            "options": [
+                "mouse",
+                "remote",
+                "keyboard",
+                "laptop"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "68418_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a mouse in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "68418_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a remote in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "68418_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What item is positioned beneath the Apple computer?",
+            "options": [
+                "laptop",
+                "remote",
+                "keyboard",
+                "mouse"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768047599,
+                "prompt_hash": "35630ee881d0"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "68418_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which object is located alongside the keyboard on the desk?",
+            "options": [
+                "mouse",
+                "keyboard",
+                "laptop",
+                "remote"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768047599,
+                "prompt_hash": "35630ee881d0"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "68418_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the primary object depicted in the close-up view?",
+            "options": [
+                "keyboard",
+                "laptop",
+                "remote",
+                "mouse"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768047599,
+                "prompt_hash": "35630ee881d0"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

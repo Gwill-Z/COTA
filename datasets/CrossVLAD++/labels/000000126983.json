@@ -1,0 +1,296 @@
+{
+    "image_id": 126983,
+    "image_width": 640,
+    "image_height": 480,
+    "source_object_category": "refrigerator",
+    "target_object_category": "microwave",
+    "source_object_boxes": [
+        [
+            148.85,
+            2.43,
+            129.44,
+            469.21
+        ]
+    ],
+    "other_objects": {
+        "oven": [
+            [
+                321.44,
+                52.85,
+                182.29,
+                266.43
+            ]
+        ]
+    },
+    "captions": [
+        "A kitchen that has a checkered pattern floor.",
+        "A kitchen with a stove, oven, refrigerator and sink.",
+        "a black stove is in a checkered floored room",
+        "A white refrigerator in a small kitchen next to a black stove.",
+        "a kitchen with a checkerboard floor and a black counter"
+    ],
+    "caption_label": "A white microwave in a small kitchen next to a black stove.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "126983_vqa_tmpl_00",
+            "126983_vqa_tmpl_01",
+            "126983_vqa_tmpl_02",
+            "126983_vqa_tmpl_03",
+            "126983_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "126983_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "microwave",
+                "oven",
+                "toaster",
+                "refrigerator"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "126983_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "oven",
+                "refrigerator",
+                "microwave",
+                "toaster"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "126983_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is resting in the picture?",
+            "options": [
+                "microwave",
+                "oven",
+                "refrigerator",
+                "toaster"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "126983_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a refrigerator in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "126983_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a microwave in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "126983_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What white object is positioned beside the black stove?",
+            "options": [
+                "toaster",
+                "refrigerator",
+                "microwave",
+                "oven"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768622773,
+                "prompt_hash": "e5aafe597e19"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "126983_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which appliance is located in the small kitchen area?",
+            "options": [
+                "microwave",
+                "oven",
+                "toaster",
+                "refrigerator"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768622773,
+                "prompt_hash": "e5aafe597e19"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "126983_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What item is placed next to the stove in this setup?",
+            "options": [
+                "oven",
+                "refrigerator",
+                "microwave",
+                "toaster"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768622773,
+                "prompt_hash": "e5aafe597e19"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}

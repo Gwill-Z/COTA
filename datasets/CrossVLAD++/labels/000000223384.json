@@ -1,0 +1,296 @@
+{
+    "image_id": 223384,
+    "image_width": 640,
+    "image_height": 425,
+    "source_object_category": "orange",
+    "target_object_category": "banana",
+    "source_object_boxes": [
+        [
+            323.0,
+            82.0,
+            222.0,
+            229.0
+        ]
+    ],
+    "other_objects": {
+        "cake": [
+            [
+                66.55,
+                183.59,
+                263.37,
+                230.09
+            ]
+        ]
+    },
+    "captions": [
+        "An orange is on the container beside chocolate cake.",
+        "Wrapped in parchment paper, an orange and a chocolate topped yellow cake.",
+        "A piece of cake and an orange sit in wax paper.",
+        "Half eaten piece of cake with chocolate frosting and an orange in a white plastic bag.",
+        "A partial piece of cake and an orange in some wrapping."
+    ],
+    "caption_label": "A banana is on the container beside a chocolate cake.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "223384_vqa_tmpl_00",
+            "223384_vqa_tmpl_01",
+            "223384_vqa_tmpl_02",
+            "223384_vqa_tmpl_03",
+            "223384_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "223384_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is resting in the picture?",
+            "options": [
+                "carrot",
+                "orange",
+                "banana",
+                "pizza"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "223384_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "pizza",
+                "banana",
+                "orange",
+                "carrot"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "223384_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What item is displayed in this image?",
+            "options": [
+                "orange",
+                "pizza",
+                "carrot",
+                "banana"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "223384_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a orange in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "223384_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a banana in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "223384_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is resting beside the chocolate cake?",
+            "options": [
+                "pizza",
+                "orange",
+                "carrot",
+                "banana"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768076609,
+                "prompt_hash": "82b2eabb24d2"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "223384_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "What item is wrapped in parchment paper with a yellow cake?",
+            "options": [
+                "orange",
+                "pizza",
+                "carrot",
+                "banana"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768076609,
+                "prompt_hash": "82b2eabb24d2"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "223384_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is placed in wax paper along with a piece of cake?",
+            "options": [
+                "banana",
+                "orange",
+                "pizza",
+                "carrot"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768076609,
+                "prompt_hash": "82b2eabb24d2"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

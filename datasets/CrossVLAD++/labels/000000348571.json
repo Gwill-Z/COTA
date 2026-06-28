@@ -1,0 +1,296 @@
+{
+    "image_id": 348571,
+    "image_width": 640,
+    "image_height": 454,
+    "source_object_category": "oven",
+    "target_object_category": "toaster",
+    "source_object_boxes": [
+        [
+            7.13,
+            0.1,
+            276.87,
+            240.23
+        ]
+    ],
+    "other_objects": {
+        "person": [
+            [
+                71.1,
+                7.21,
+                488.53,
+                438.76
+            ]
+        ]
+    },
+    "captions": [
+        "a close up of a person covered in snow sitting on the ground next to an oven",
+        "A woman sitting in the snow in front of a oven.",
+        "A young woman in a nightgown sitting in front of an oven.",
+        "a woman covered in ice and snow is sitting next to an oven",
+        "a person sitting on the floor covered in white dust"
+    ],
+    "caption_label": "A woman, covered in snow, is sitting next to a toaster.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "348571_vqa_tmpl_00",
+            "348571_vqa_tmpl_01",
+            "348571_vqa_tmpl_02",
+            "348571_vqa_tmpl_03",
+            "348571_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "348571_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is resting in the picture?",
+            "options": [
+                "oven",
+                "microwave",
+                "toaster",
+                "sink"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "348571_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "toaster",
+                "microwave",
+                "sink",
+                "oven"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "348571_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "oven",
+                "sink",
+                "microwave",
+                "toaster"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "348571_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a oven in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "348571_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a toaster in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "348571_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is located beside the person in the snow?",
+            "options": [
+                "microwave",
+                "sink",
+                "oven",
+                "toaster"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768100346,
+                "prompt_hash": "00d697bad4bd"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "348571_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is positioned near the individual sitting in the cold?",
+            "options": [
+                "oven",
+                "microwave",
+                "toaster",
+                "sink"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768100346,
+                "prompt_hash": "00d697bad4bd"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "348571_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing is situated alongside the person covered in snow?",
+            "options": [
+                "toaster",
+                "microwave",
+                "sink",
+                "oven"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768100346,
+                "prompt_hash": "00d697bad4bd"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        }
+    ]
+}

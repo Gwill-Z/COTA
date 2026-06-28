@@ -1,0 +1,296 @@
+{
+    "image_id": 551896,
+    "image_width": 640,
+    "image_height": 426,
+    "source_object_category": "orange",
+    "target_object_category": "banana",
+    "source_object_boxes": [
+        [
+            28.07,
+            287.68,
+            382.89,
+            133.31
+        ]
+    ],
+    "other_objects": {
+        "bowl": [
+            [
+                1.91,
+                204.86,
+                638.09,
+                203.91
+            ]
+        ]
+    },
+    "captions": [
+        "A moth eating an orange cut in half on a pink plate.",
+        "A multicolored butterfly with it's wings straight up, standing on an orange slice that is on a plate.",
+        "A moth on the top of some tropical fruit sitting in a bowl.",
+        "Brown butterfly standing on top of an orange. ",
+        "A butterfly sits on an open orange. "
+    ],
+    "caption_label": "A moth eating a banana cut in half on a pink plate.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "551896_vqa_tmpl_00",
+            "551896_vqa_tmpl_01",
+            "551896_vqa_tmpl_02",
+            "551896_vqa_tmpl_03",
+            "551896_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "551896_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What object is placed on the surface?",
+            "options": [
+                "apple",
+                "banana",
+                "orange",
+                "donut"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "551896_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "donut",
+                "apple",
+                "orange",
+                "banana"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "551896_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is resting in the picture?",
+            "options": [
+                "apple",
+                "orange",
+                "donut",
+                "banana"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "551896_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a orange in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "551896_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a banana in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "551896_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is the butterfly standing on in the bowl?",
+            "options": [
+                "apple",
+                "donut",
+                "banana",
+                "orange"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768142403,
+                "prompt_hash": "60eade501a85"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "551896_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is the moth interacting with on the plate?",
+            "options": [
+                "apple",
+                "banana",
+                "orange",
+                "donut"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768142403,
+                "prompt_hash": "60eade501a85"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "551896_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the butterfly positioned atop in this scene?",
+            "options": [
+                "donut",
+                "apple",
+                "orange",
+                "banana"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768142403,
+                "prompt_hash": "60eade501a85"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

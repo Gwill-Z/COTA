@@ -1,0 +1,296 @@
+{
+    "image_id": 48795,
+    "image_width": 640,
+    "image_height": 427,
+    "source_object_category": "book",
+    "target_object_category": "clock",
+    "source_object_boxes": [
+        [
+            77.72,
+            62.37,
+            224.54,
+            302.26
+        ]
+    ],
+    "other_objects": {
+        "bench": [
+            [
+                2.22,
+                2.22,
+                637.78,
+                420.34
+            ]
+        ]
+    },
+    "captions": [
+        "a close up of a box wit ha sign on it on a bench",
+        "A book lays against the back of a gray bench.",
+        "a book called our crowd sitting on a white bench",
+        "A book called Our Crowd sitting on a bench.",
+        "There is a book with paper folded inside and a post it on it. "
+    ],
+    "caption_label": "A clock called Our Crowd sitting on a bench.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "48795_vqa_tmpl_00",
+            "48795_vqa_tmpl_01",
+            "48795_vqa_tmpl_02",
+            "48795_vqa_tmpl_03",
+            "48795_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "48795_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is resting in the picture?",
+            "options": [
+                "clock",
+                "hair drier",
+                "scissors",
+                "book"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "48795_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What object can be seen in the photo?",
+            "options": [
+                "book",
+                "scissors",
+                "hair drier",
+                "clock"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "48795_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "hair drier",
+                "clock",
+                "scissors",
+                "book"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 3,
+            "correct_option_label": "D",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "48795_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a book in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "48795_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a clock in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "48795_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is positioned on the white bench in the image?",
+            "options": [
+                "book",
+                "scissors",
+                "hair drier",
+                "clock"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768044094,
+                "prompt_hash": "d56d022d55fc"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        },
+        {
+            "question_id": "48795_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is displayed on the bench with a sign in the close-up view?",
+            "options": [
+                "clock",
+                "book",
+                "scissors",
+                "hair drier"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768044094,
+                "prompt_hash": "d56d022d55fc"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "48795_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What is the item resting on the bench with folded paper and a post-it note?",
+            "options": [
+                "scissors",
+                "hair drier",
+                "book",
+                "clock"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768044094,
+                "prompt_hash": "d56d022d55fc"
+            },
+            "target_option_index": 3,
+            "target_option_label": "D"
+        }
+    ]
+}

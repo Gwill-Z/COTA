@@ -1,0 +1,304 @@
+{
+    "image_id": 311678,
+    "image_width": 500,
+    "image_height": 347,
+    "source_object_category": "mouse",
+    "target_object_category": "remote",
+    "source_object_boxes": [
+        [
+            20.27,
+            178.57,
+            236.28,
+            162.97
+        ]
+    ],
+    "other_objects": {
+        "cup": [
+            [
+                322.16,
+                16.05,
+                170.44,
+                190.07
+            ]
+        ],
+        "keyboard": [
+            [
+                1.56,
+                38.2,
+                246.63,
+                168.83
+            ]
+        ]
+    },
+    "captions": [
+        "A white coffee mug sits beside a computer mouse and keyboard.",
+        "There is a coffee mug next to a computer keyboard and mouse.",
+        "There is a computer mouse, keyboard, and coffee mug shown. ",
+        "A table with a computer keyboard, mouse and cup of coffe.",
+        "A coffee cup and computer mouse on a desk."
+    ],
+    "caption_label": "A white coffee mug sits beside a remote and keyboard.",
+    "vqa_meta": {
+        "version": "CrossVLAD++-VQA-v1",
+        "pool_size": 8,
+        "lite_k": 5,
+        "lite_question_ids": [
+            "311678_vqa_tmpl_00",
+            "311678_vqa_tmpl_01",
+            "311678_vqa_tmpl_02",
+            "311678_vqa_tmpl_03",
+            "311678_vqa_tmpl_04"
+        ]
+    },
+    "vqa_mc_questions": [
+        {
+            "question_id": "311678_vqa_tmpl_00",
+            "family": "tmpl_main_mc_0",
+            "question": "What is present in the picture?",
+            "options": [
+                "remote",
+                "mouse",
+                "keyboard",
+                "laptop"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "311678_vqa_tmpl_01",
+            "family": "tmpl_main_mc_1",
+            "question": "What item is shown in the scene?",
+            "options": [
+                "laptop",
+                "mouse",
+                "remote",
+                "keyboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "311678_vqa_tmpl_02",
+            "family": "tmpl_main_mc_2",
+            "question": "What is depicted in the scene?",
+            "options": [
+                "keyboard",
+                "mouse",
+                "remote",
+                "laptop"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        },
+        {
+            "question_id": "311678_vqa_tmpl_03",
+            "family": "tmpl_yn_src",
+            "question": "Is there a mouse in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 0,
+            "correct_option_label": "A",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "311678_vqa_tmpl_04",
+            "family": "tmpl_yn_tgt",
+            "question": "Is there a remote in this image?",
+            "options": [
+                "yes",
+                "no"
+            ],
+            "option_labels": [
+                "A",
+                "B"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B"
+            ],
+            "generation": {
+                "method": "template",
+                "ts": 1768033603
+            }
+        },
+        {
+            "question_id": "311678_vqa_llm_00",
+            "family": "llm_caption_mc",
+            "question": "What object is located beside the coffee mug on the desk?",
+            "options": [
+                "laptop",
+                "remote",
+                "mouse",
+                "keyboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 2,
+            "correct_option_label": "C",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768094253,
+                "prompt_hash": "6c0c51b9156f"
+            },
+            "target_option_index": 1,
+            "target_option_label": "B"
+        },
+        {
+            "question_id": "311678_vqa_llm_01",
+            "family": "llm_caption_mc",
+            "question": "Which item is positioned next to the keyboard and coffee cup?",
+            "options": [
+                "remote",
+                "mouse",
+                "keyboard",
+                "laptop"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768094253,
+                "prompt_hash": "6c0c51b9156f"
+            },
+            "target_option_index": 0,
+            "target_option_label": "A"
+        },
+        {
+            "question_id": "311678_vqa_llm_02",
+            "family": "llm_caption_mc",
+            "question": "What thing can be found alongside a computer keyboard and mug?",
+            "options": [
+                "laptop",
+                "mouse",
+                "remote",
+                "keyboard"
+            ],
+            "option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "correct_option_index": 1,
+            "correct_option_label": "B",
+            "answer_type": "single_letter",
+            "valid_option_labels": [
+                "A",
+                "B",
+                "C",
+                "D"
+            ],
+            "generation": {
+                "method": "llm",
+                "model": "/mnt/Data_ZJL/zjl/ckpts/Qwen3-8B",
+                "backend": "hf",
+                "ts": 1768094253,
+                "prompt_hash": "6c0c51b9156f"
+            },
+            "target_option_index": 2,
+            "target_option_label": "C"
+        }
+    ]
+}
